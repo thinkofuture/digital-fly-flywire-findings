@@ -1,0 +1,15 @@
+{
+  "success": true,
+  "backend": "Brian2 Cython CPU runtime, Experiment 2 complete RNG snapshot fix",
+  "python": "3.10.21 | packaged by conda-forge | (main, Aug 21 2026, 22:37:53) [Clang 19.1.7 ]",
+  "brian2": "2.8.0.4",
+  "neurons": 138639,
+  "connections": 15091983,
+  "timings": {
+    "data_load": 0.4743294999934733,
+    "neuron_creation": 0.0029970838222652674,
+    "synapse_creation": 0.20959933288395405,
+    "network_creation_total": 0.6884590839035809,
+    "burn_compile_and_run_seconds": 0.49187829089351
+  }
+}

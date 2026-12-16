@@ -1,0 +1,8 @@
+{
+  "success": true,
+  "trial_parquets_checked": 340,
+  "identical_forks_checked": 2,
+  "timeline_rows": 17000,
+  "protocol_and_snapshot_hashes_verified": true,
+  "script_sha256": "0c82cf9778192494a36b1f72a2c46349fe65e67534e9a4d18099a2e15ef46c71"
+}

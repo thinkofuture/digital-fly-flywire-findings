@@ -1,0 +1,16 @@
+{
+  "success": true,
+  "feature_row_count": 43,
+  "model_row_count": 36,
+  "model_group_count": 18,
+  "choice_flip_any_count": 5,
+  "no_flip_count": 31,
+  "reverse_flip_count": 1,
+  "all_feature_cutoffs_pre_perturbation": true,
+  "future_events_excluded": true,
+  "snapshot_group_split": true,
+  "final_choice_features_excluded": true,
+  "seed_and_input_features_excluded_from_state_models": true,
+  "d_na11_timing_model_excluded_for_small_sample": true,
+  "elapsed_seconds": 48.7710492501501
+}

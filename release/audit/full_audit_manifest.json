@@ -1,0 +1,2765 @@
+{
+  "schema_version": "1.0.0",
+  "generated_utc": "2026-12-11T02:31:52.874013+00:00",
+  "python_executable": "$CONDA_PREFIX/bin/python",
+  "python_version": "3.10.21",
+  "overall_status": "PASS_WITH_DOCUMENTED_METADATA_NOTES",
+  "global_integrity": {
+    "data_sha256": {
+      "source_file": "experiments/data.sha256",
+      "all_verified": true,
+      "files": [
+        {
+          "line": 1,
+          "file": "data/2025_Completeness_783.csv",
+          "expected_sha256": "52b0ac6094cd32c546f8d4c341e094376f48f4e791f8db9b166de5dff8199ea4",
+          "actual_sha256": "52b0ac6094cd32c546f8d4c341e094376f48f4e791f8db9b166de5dff8199ea4",
+          "bytes": 3465987,
+          "match": true
+        },
+        {
+          "line": 2,
+          "file": "data/2025_Connectivity_783.parquet",
+          "expected_sha256": "efeb23fb99098e9c390f6869969b2a121a2ee92c833cfc45ecb2c1d8e1af0347",
+          "actual_sha256": "efeb23fb99098e9c390f6869969b2a121a2ee92c833cfc45ecb2c1d8e1af0347",
+          "bytes": 100804642,
+          "match": true
+        }
+      ]
+    },
+    "annotations_manifest": {
+      "source_file": "data/annotations/manifest.json",
+      "all_verified": true,
+      "versions": {
+        "v2.1.0": {
+          "path": "data/annotations/v2.1.0/Supplemental_file1_neuron_annotations.tsv",
+          "expected_sha256": "30be6c73975a70c56d930e27911f36455d3886e15abf383b78edd2a5d679e0b6",
+          "actual_sha256": "30be6c73975a70c56d930e27911f36455d3886e15abf383b78edd2a5d679e0b6",
+          "expected_bytes": 27015208,
+          "actual_bytes": 27015208,
+          "expected_rows": 139255,
+          "tag_commit": "ebd66db2596fcc39c6950fb54ea3efa00f7fe8a0",
+          "match": true
+        },
+        "v3.1.0": {
+          "path": "data/annotations/v3.1.0/Supplemental_file1_neuron_annotations.tsv",
+          "expected_sha256": "9a4f8b2f843196074431ebd7cd883536afa1be86c8a4ce90970441e8be81d1be",
+          "actual_sha256": "9a4f8b2f843196074431ebd7cd883536afa1be86c8a4ce90970441e8be81d1be",
+          "expected_bytes": 31718505,
+          "actual_bytes": 31718505,
+          "expected_rows": 139248,
+          "tag_commit": "8587524c1748ce5ef2080822a2fc890fc03bf597",
+          "match": true
+        }
+      }
+    },
+    "poisson_bug_audit": {
+      "status": "CLEAN",
+      "markdown_report": "experiments/results/poisson_bug_audit.md",
+      "markdown_sha256": "92a2695af1a713775e34182cffda1dc9a30f654c8eab2406d7b5f0df3bdadd1f",
+      "json_report": "experiments/results/audit/fixed/poisson_registration_audit.json",
+      "json_sha256": "42f09732c99f04a9a3cee1e070a6636853e3a3e4f3246126f761bd40217a2e23",
+      "exp3b_to_exp7_all_not_affected": true,
+      "exp8_corrected": true,
+      "exp9_continuation_disables_poisson_input": true,
+      "exp10_inherits_fixed_replay_no_poisson_input": true,
+      "exp10b_poisson_exclusivity_verified": true,
+      "experiment_statuses": {
+        "Exp3B": "NOT AFFECTED",
+        "Exp3C": "NOT AFFECTED",
+        "Exp4": "NOT AFFECTED",
+        "Exp5": "NOT AFFECTED",
+        "Exp6": "NOT AFFECTED",
+        "Exp7": "NOT AFFECTED",
+        "Exp8": "CORRECTED",
+        "Exp9": "FIXED_EVENT_TICK_REPLAY (PoissonInput disabled during continuation)",
+        "Exp10": "FIXED_EVENT_TICK_REPLAY (inherits Exp9 ReplayExperiment; PoissonInput disabled)",
+        "Exp10b": "FIXED_EVENT_TICK_REPLAY (PoissonInput exclusivity asserted; zero cross-trajectory sharing)"
+      },
+      "markdown_contains_clean_header": true,
+      "all_verified": true
+    },
+    "rng_buffer_selfchecks": {
+      "count": 23,
+      "all_exact_equality_true": true,
+      "exp9_log_selfcheck_confirmed": true,
+      "exp2_rng_selfcheck_sha256": "33f25e0d5bab6cfa33252cfb1fa99917ad3a2b35e7ee94a93a31c779538b3aa9",
+      "exp2_rng_selfcheck_untouched": true,
+      "note": "Exp 9 and Exp 10 inherit base.Experiment.__init__(), which executes install_complete_rng_snapshot() and rng_checkpoint_selfcheck() on startup (writing to base.OUT = experiments/results/exp2/rng_buffer_selfcheck.json); Exp 10b writes its own isolated experiments/results/exp10b/rng_buffer_selfcheck.json without touching Exp 2.",
+      "records": [
+        {
+          "file": "experiments/results/exp10b/rng_buffer_selfcheck.json",
+          "sha256": "8d45c6885554f56db7f0808dc462eda8df0ad452c646c05d43d9dd3de75639c4",
+          "exact_equality": true,
+          "uniform_draws_after_snapshot": 30000,
+          "normal_draws_after_snapshot": 30000,
+          "checkpoint_serialized_roundtrip": true,
+          "ok": true
+        },
+        {
+          "file": "experiments/results/exp2/rng_buffer_selfcheck.json",
+          "sha256": "33f25e0d5bab6cfa33252cfb1fa99917ad3a2b35e7ee94a93a31c779538b3aa9",
+          "exact_equality": true,
+          "uniform_draws_after_snapshot": 30000,
+          "normal_draws_after_snapshot": 30000,
+          "checkpoint_serialized_roundtrip": true,
+          "ok": true
+        },
+        {
+          "file": "experiments/results/exp3/pilots/jo_300/rng_buffer_selfcheck.json",
+          "sha256": "33f25e0d5bab6cfa33252cfb1fa99917ad3a2b35e7ee94a93a31c779538b3aa9",
+          "exact_equality": true,
+          "uniform_draws_after_snapshot": 30000,
+          "normal_draws_after_snapshot": 30000,
+          "checkpoint_serialized_roundtrip": true,
+          "ok": true
+        },
+        {
+          "file": "experiments/results/exp3/pilots/lc4_200/rng_buffer_selfcheck.json",
+          "sha256": "33f25e0d5bab6cfa33252cfb1fa99917ad3a2b35e7ee94a93a31c779538b3aa9",
+          "exact_equality": true,
+          "uniform_draws_after_snapshot": 30000,
+          "normal_draws_after_snapshot": 30000,
+          "checkpoint_serialized_roundtrip": true,
+          "ok": true
+        },
+        {
+          "file": "experiments/results/exp3/pilots/odor_250/rng_buffer_selfcheck.json",
+          "sha256": "33f25e0d5bab6cfa33252cfb1fa99917ad3a2b35e7ee94a93a31c779538b3aa9",
+          "exact_equality": true,
+          "uniform_draws_after_snapshot": 30000,
+          "normal_draws_after_snapshot": 30000,
+          "checkpoint_serialized_roundtrip": true,
+          "ok": true
+        },
+        {
+          "file": "experiments/results/exp3/pilots/p9_0/rng_buffer_selfcheck.json",
+          "sha256": "33f25e0d5bab6cfa33252cfb1fa99917ad3a2b35e7ee94a93a31c779538b3aa9",
+          "exact_equality": true,
+          "uniform_draws_after_snapshot": 30000,
+          "normal_draws_after_snapshot": 30000,
+          "checkpoint_serialized_roundtrip": true,
+          "ok": true
+        },
+        {
+          "file": "experiments/results/exp3/pilots/p9_150/rng_buffer_selfcheck.json",
+          "sha256": "33f25e0d5bab6cfa33252cfb1fa99917ad3a2b35e7ee94a93a31c779538b3aa9",
+          "exact_equality": true,
+          "uniform_draws_after_snapshot": 30000,
+          "normal_draws_after_snapshot": 30000,
+          "checkpoint_serialized_roundtrip": true,
+          "ok": true
+        },
+        {
+          "file": "experiments/results/exp3/pilots/p9_180/rng_buffer_selfcheck.json",
+          "sha256": "33f25e0d5bab6cfa33252cfb1fa99917ad3a2b35e7ee94a93a31c779538b3aa9",
+          "exact_equality": true,
+          "uniform_draws_after_snapshot": 30000,
+          "normal_draws_after_snapshot": 30000,
+          "checkpoint_serialized_roundtrip": true,
+          "ok": true
+        },
+        {
+          "file": "experiments/results/exp3/pilots/p9_200/rng_buffer_selfcheck.json",
+          "sha256": "33f25e0d5bab6cfa33252cfb1fa99917ad3a2b35e7ee94a93a31c779538b3aa9",
+          "exact_equality": true,
+          "uniform_draws_after_snapshot": 30000,
+          "normal_draws_after_snapshot": 30000,
+          "checkpoint_serialized_roundtrip": true,
+          "ok": true
+        },
+        {
+          "file": "experiments/results/exp3/pilots/p9_220/rng_buffer_selfcheck.json",
+          "sha256": "33f25e0d5bab6cfa33252cfb1fa99917ad3a2b35e7ee94a93a31c779538b3aa9",
+          "exact_equality": true,
+          "uniform_draws_after_snapshot": 30000,
+          "normal_draws_after_snapshot": 30000,
+          "checkpoint_serialized_roundtrip": true,
+          "ok": true
+        },
+        {
+          "file": "experiments/results/exp3/pilots/p9_250/rng_buffer_selfcheck.json",
+          "sha256": "33f25e0d5bab6cfa33252cfb1fa99917ad3a2b35e7ee94a93a31c779538b3aa9",
+          "exact_equality": true,
+          "uniform_draws_after_snapshot": 30000,
+          "normal_draws_after_snapshot": 30000,
+          "checkpoint_serialized_roundtrip": true,
+          "ok": true
+        },
+        {
+          "file": "experiments/results/exp3/pilots/p9_300/rng_buffer_selfcheck.json",
+          "sha256": "33f25e0d5bab6cfa33252cfb1fa99917ad3a2b35e7ee94a93a31c779538b3aa9",
+          "exact_equality": true,
+          "uniform_draws_after_snapshot": 30000,
+          "normal_draws_after_snapshot": 30000,
+          "checkpoint_serialized_roundtrip": true,
+          "ok": true
+        },
+        {
+          "file": "experiments/results/exp3b/rng_buffer_selfcheck.json",
+          "sha256": "33f25e0d5bab6cfa33252cfb1fa99917ad3a2b35e7ee94a93a31c779538b3aa9",
+          "exact_equality": true,
+          "uniform_draws_after_snapshot": 30000,
+          "normal_draws_after_snapshot": 30000,
+          "checkpoint_serialized_roundtrip": true,
+          "ok": true
+        },
+        {
+          "file": "experiments/results/exp3b_smoke/rng_buffer_selfcheck.json",
+          "sha256": "33f25e0d5bab6cfa33252cfb1fa99917ad3a2b35e7ee94a93a31c779538b3aa9",
+          "exact_equality": true,
+          "uniform_draws_after_snapshot": 30000,
+          "normal_draws_after_snapshot": 30000,
+          "checkpoint_serialized_roundtrip": true,
+          "ok": true
+        },
+        {
+          "file": "experiments/results/exp3c/rng_buffer_selfcheck.json",
+          "sha256": "33f25e0d5bab6cfa33252cfb1fa99917ad3a2b35e7ee94a93a31c779538b3aa9",
+          "exact_equality": true,
+          "uniform_draws_after_snapshot": 30000,
+          "normal_draws_after_snapshot": 30000,
+          "checkpoint_serialized_roundtrip": true,
+          "ok": true
+        },
+        {
+          "file": "experiments/results/exp4/rng_buffer_selfcheck.json",
+          "sha256": "33f25e0d5bab6cfa33252cfb1fa99917ad3a2b35e7ee94a93a31c779538b3aa9",
+          "exact_equality": true,
+          "uniform_draws_after_snapshot": 30000,
+          "normal_draws_after_snapshot": 30000,
+          "checkpoint_serialized_roundtrip": true,
+          "ok": true
+        },
+        {
+          "file": "experiments/results/exp5/rng_buffer_selfcheck.json",
+          "sha256": "33f25e0d5bab6cfa33252cfb1fa99917ad3a2b35e7ee94a93a31c779538b3aa9",
+          "exact_equality": true,
+          "uniform_draws_after_snapshot": 30000,
+          "normal_draws_after_snapshot": 30000,
+          "checkpoint_serialized_roundtrip": true,
+          "ok": true
+        },
+        {
+          "file": "experiments/results/exp6/rng_buffer_selfcheck.json",
+          "sha256": "33f25e0d5bab6cfa33252cfb1fa99917ad3a2b35e7ee94a93a31c779538b3aa9",
+          "exact_equality": true,
+          "uniform_draws_after_snapshot": 30000,
+          "normal_draws_after_snapshot": 30000,
+          "checkpoint_serialized_roundtrip": true,
+          "ok": true
+        },
+        {
+          "file": "experiments/results/exp7/rng_buffer_selfcheck.json",
+          "sha256": "33f25e0d5bab6cfa33252cfb1fa99917ad3a2b35e7ee94a93a31c779538b3aa9",
+          "exact_equality": true,
+          "uniform_draws_after_snapshot": 30000,
+          "normal_draws_after_snapshot": 30000,
+          "checkpoint_serialized_roundtrip": true,
+          "ok": true
+        },
+        {
+          "file": "experiments/results/exp8/rng_buffer_selfcheck.json",
+          "sha256": "33f25e0d5bab6cfa33252cfb1fa99917ad3a2b35e7ee94a93a31c779538b3aa9",
+          "exact_equality": true,
+          "uniform_draws_after_snapshot": 30000,
+          "normal_draws_after_snapshot": 30000,
+          "checkpoint_serialized_roundtrip": true,
+          "ok": true
+        },
+        {
+          "file": "experiments/results/exp8_test_batch/rng_buffer_selfcheck.json",
+          "sha256": "33f25e0d5bab6cfa33252cfb1fa99917ad3a2b35e7ee94a93a31c779538b3aa9",
+          "exact_equality": true,
+          "uniform_draws_after_snapshot": 30000,
+          "normal_draws_after_snapshot": 30000,
+          "checkpoint_serialized_roundtrip": true,
+          "ok": true
+        },
+        {
+          "file": "experiments/results/exp8_test_batch_fixed/rng_buffer_selfcheck.json",
+          "sha256": "33f25e0d5bab6cfa33252cfb1fa99917ad3a2b35e7ee94a93a31c779538b3aa9",
+          "exact_equality": true,
+          "uniform_draws_after_snapshot": 30000,
+          "normal_draws_after_snapshot": 30000,
+          "checkpoint_serialized_roundtrip": true,
+          "ok": true
+        },
+        {
+          "file": "experiments/results/exp8_test_one/rng_buffer_selfcheck.json",
+          "sha256": "33f25e0d5bab6cfa33252cfb1fa99917ad3a2b35e7ee94a93a31c779538b3aa9",
+          "exact_equality": true,
+          "uniform_draws_after_snapshot": 30000,
+          "normal_draws_after_snapshot": 30000,
+          "checkpoint_serialized_roundtrip": true,
+          "ok": true
+        }
+      ]
+    }
+  },
+  "all_discrepancies": [
+    {
+      "experiment": "Exp 7",
+      "id": "EXP7-META-001",
+      "severity": "LOW (narrative warning typo)",
+      "field": "experiments/results/exp7/prediction_results.json :: exploratory_warning",
+      "reported_value": "Only six choice-flip rows are available in the primary model...",
+      "true_value": 5,
+      "ground_truth_source": "experiments/results/exp7/context_features.csv (filtered by model_eligible == True); also confirmed by prediction_results.json :: sample_counts.choice_flip_any == 5 and output_verification.json :: choice_flip_any_count == 5",
+      "root_cause": "Hardcoded warning string in experiments/context_sensitivity_analysis.py:1543 ('Only six choice-flip rows') not updated when primary model positive count was 5 (4 same-direction + 1 reverse-direction).",
+      "canonical_reporting_rule": "Report 5 model-eligible choice flips (4 R->L + 1 L->R) out of 36 model rows (18 snapshot groups), and 8 flips across all 43 rows (including 7 exploratory DNa11-L timing rows)."
+    },
+    {
+      "experiment": "Exp 8",
+      "id": "EXP8-META-001",
+      "severity": "MEDIUM (stale verification metadata after dedup re-analysis)",
+      "field": "experiments/results/exp8/output_verification.json & run_metadata.json :: context_pair_count, matched_applied_count",
+      "reported_value": {
+        "output_verification.context_pair_count": 1840,
+        "output_verification.matched_applied_count": 1722,
+        "run_metadata.verification.context_pair_count": 1840
+      },
+      "true_value": {
+        "context_pairs.csv_rows": 928,
+        "matched_applied_rows": 868,
+        "prestate_features.csv_rows": 866,
+        "insensitive_control_rows": 60
+      },
+      "ground_truth_source": "experiments/results/exp8/context_pairs.csv (928 deduplicated rows), experiments/results/exp8/prestate_features.csv (866 rows), and experiments/results/exp8/prediction_results.json :: sample_counts",
+      "root_cause": "During --analyze-only refresh (experiments/logs/exp8_analyze.log), analyze() deduplicated context_pairs.csv to 928 rows and updated prediction_results.json, but did not overwrite output_verification.json or run_metadata.json (which retained pre-dedup counts 1840 / 1722).",
+      "canonical_reporting_rule": "Use deduplicated CSV ground truth: 928 context_pairs rows (868 matched APPLIED + 60 insensitive_neuron APPLIED) and 866 prestate_features modeling rows across 14 snapshot families."
+    },
+    {
+      "experiment": "Exp 8",
+      "id": "EXP8-META-002",
+      "severity": "MEDIUM (misnamed metric summing both flip directions)",
+      "field": "experiments/results/exp8/prediction_results.json :: phenomena_checks.reverse_flip_count",
+      "reported_value": 7,
+      "true_value": {
+        "total_flips": 7,
+        "right_to_left_flips": 4,
+        "left_to_right_flips": 3
+      },
+      "ground_truth_source": "experiments/results/exp8/prestate_features.csv (7 rows with choice_flip == True: 4 RIGHT->LEFT + 3 LEFT->RIGHT)",
+      "root_cause": "experiments/matched_context_sensitivity.py:931-940 computes reverse_flip_count as (RIGHT->LEFT).sum() + (LEFT->RIGHT).sum(), i.e., total bidirectional definite flips rather than strictly reverse-direction (LEFT->RIGHT) flips.",
+      "canonical_reporting_rule": "Report 7 total flips out of 866 matched pre-state rows (0.81%), consisting of 4 RIGHT->LEFT (canonical direction) and 3 LEFT->RIGHT (reverse direction)."
+    }
+  ],
+  "experiments": [
+    {
+      "experiment": "Exp 1",
+      "title": "Determinism & Baseline Sugar GRN Perturbation (0.1 s / 1.0 s, C++ standalone)",
+      "status": "PASS",
+      "metrics": [
+        {
+          "key": "a1_total_spikes",
+          "value": 1700,
+          "source_file": "experiments/results/A1.parquet",
+          "source_locator": "len(df)",
+          "status": "VERIFIED",
+          "cross_check": "experiment_comparison.json A.baseline_spikes=1700",
+          "note": ""
+        },
+        {
+          "key": "a2_total_spikes",
+          "value": 1700,
+          "source_file": "experiments/results/A2.parquet",
+          "source_locator": "len(df)",
+          "status": "VERIFIED",
+          "cross_check": "experiment_comparison.json A.other_spikes=1700",
+          "note": ""
+        },
+        {
+          "key": "a1_a2_exact_spike_equality",
+          "value": true,
+          "source_file": "experiments/results/A1.parquet; experiments/results/A2.parquet",
+          "source_locator": "array_equal(time_ms, neuron_index)",
+          "status": "VERIFIED",
+          "cross_check": "experiment_comparison.json A.exact_spike_train_equality=True",
+          "note": ""
+        },
+        {
+          "key": "a1_active_neurons",
+          "value": 339,
+          "source_file": "experiments/results/A1.parquet",
+          "source_locator": "neuron_index.nunique()",
+          "status": "VERIFIED",
+          "cross_check": "experiment_comparison.json A.baseline_active=339",
+          "note": ""
+        },
+        {
+          "key": "b_perturbed_total_spikes",
+          "value": 472,
+          "source_file": "experiments/results/B.parquet",
+          "source_locator": "len(df)",
+          "status": "VERIFIED",
+          "cross_check": "experiment_comparison.json B.other_spikes=472 (diff=-1228)",
+          "note": ""
+        },
+        {
+          "key": "b_perturbed_active_neurons",
+          "value": 21,
+          "source_file": "experiments/results/B.parquet",
+          "source_locator": "neuron_index.nunique()",
+          "status": "VERIFIED",
+          "cross_check": "experiment_comparison.json B.other_active=21",
+          "note": ""
+        },
+        {
+          "key": "b_active_neuron_jaccard",
+          "value": 0.061947,
+          "source_file": "experiments/results/A1.parquet; experiments/results/B.parquet",
+          "source_locator": "|A1 & B| / |A1 | B|",
+          "status": "VERIFIED",
+          "cross_check": "experiment_comparison.json B.active_neuron_jaccard=0.061947",
+          "note": ""
+        },
+        {
+          "key": "smoke_0p1s_total_spikes",
+          "value": 1475,
+          "source_file": "experiments/results/smoke_test_summary.json",
+          "source_locator": "total_spikes",
+          "status": "VERIFIED",
+          "cross_check": "active_neurons=316",
+          "note": ""
+        },
+        {
+          "key": "extension_1s_total_spikes",
+          "value": 17058,
+          "source_file": "experiments/results/extension_1s_summary.json",
+          "source_locator": "total_spikes",
+          "status": "VERIFIED",
+          "cross_check": "active_neurons=408, sim_time=2.14s",
+          "note": ""
+        },
+        {
+          "key": "reproduction_sha256_all_match",
+          "value": true,
+          "source_file": "experiments/results/reproduction_success.json",
+          "source_locator": "sha256 (15 files)",
+          "status": "VERIFIED",
+          "cross_check": "checked=15, mismatches=0, acceptance=READY",
+          "note": ""
+        }
+      ],
+      "discrepancies": [],
+      "seed_audit_ok": true,
+      "file_hashes": {
+        "experiments/results/A1.parquet": {
+          "bytes": 23878,
+          "sha256": "fa62b96c16b9ab56a1992ffea7c66d0b385cc413165c9df6f092fa0376143ab6"
+        },
+        "experiments/results/A2.parquet": {
+          "bytes": 23878,
+          "sha256": "801c593a8d40494c368a69dea2f7d5cbd568b25426e98446930c445526a97ec9"
+        },
+        "experiments/results/B.parquet": {
+          "bytes": 10041,
+          "sha256": "7b4b3e8e50226e56be668452007127097a2f4f5d42f975309ca713bcefb0a356"
+        },
+        "experiments/results/experiment_comparison.json": {
+          "bytes": 3759,
+          "sha256": "4e8c7de087978a72a4ad443e19152fdb822e3338a4a479dcedd4b40b468580d7"
+        },
+        "experiments/results/reproduction_success.json": {
+          "bytes": 1910,
+          "sha256": "f93b09e3b8788e053efe3b6e91797bf8e439d5726883d1a7fccead754c2111cf"
+        },
+        "experiments/results/acceptance.json": {
+          "bytes": 785,
+          "sha256": "96cddc6504a0feede57b1609989859b4bda56ce78622e6b00e595c9f3a945960"
+        },
+        "experiments/results/seed_audit.json": {
+          "bytes": 662,
+          "sha256": "8d46f5e063eaf9a2e2dfcd6aac910f2fdac3f39d7f5f9c0ca5edfdfd39232e43"
+        },
+        "experiments/results/extension_1s_summary.json": {
+          "bytes": 1394,
+          "sha256": "1e00066c5ca2091fe4c4806cc9e005e3bd5d3d2f3b784c404444fff3e507642f"
+        }
+      }
+    },
+    {
+      "experiment": "Exp 2",
+      "title": "Initial-State Micro-Voltage Perturbation Sensitivity (30 neurons x 10 ΔV, Sugar 200 Hz)",
+      "status": "PASS",
+      "metrics": [
+        {
+          "key": "trial_count",
+          "value": 300,
+          "source_file": "experiments/results/exp2/trial_summary.csv",
+          "source_locator": "len(df)",
+          "status": "VERIFIED",
+          "cross_check": "summary.json trials=300",
+          "note": ""
+        },
+        {
+          "key": "neuron_count",
+          "value": 30,
+          "source_file": "experiments/results/exp2/trial_summary.csv",
+          "source_locator": "neuron_index.nunique()",
+          "status": "VERIFIED",
+          "cross_check": "summary.json neurons=30",
+          "note": ""
+        },
+        {
+          "key": "marked_divergence_trials",
+          "value": 55,
+          "source_file": "experiments/results/exp2/trial_summary.csv",
+          "source_locator": "marked_divergence.sum()",
+          "status": "VERIFIED",
+          "cross_check": "summary.json=55 (18.3333%)",
+          "note": ""
+        },
+        {
+          "key": "spike_no_effect_trials",
+          "value": 206,
+          "source_file": "experiments/results/exp2/trial_summary.csv",
+          "source_locator": "exact_spike_equality.sum()",
+          "status": "VERIFIED",
+          "cross_check": "summary.json=206 (68.6667%)",
+          "note": ""
+        },
+        {
+          "key": "activity_recovery_trials",
+          "value": 39,
+          "source_file": "experiments/results/exp2/trial_summary.csv",
+          "source_locator": "activity_recovery_last100ms.sum()",
+          "status": "VERIFIED",
+          "cross_check": "summary.json=39",
+          "note": ""
+        },
+        {
+          "key": "near_state_recovery_trials",
+          "value": 39,
+          "source_file": "experiments/results/exp2/trial_summary.csv",
+          "source_locator": "near_state_recovery.sum()",
+          "status": "VERIFIED",
+          "cross_check": "summary.json=39",
+          "note": ""
+        },
+        {
+          "key": "delayed_downstream_trials",
+          "value": 22,
+          "source_file": "experiments/results/exp2/trial_summary.csv",
+          "source_locator": "delayed_downstream_case.sum()",
+          "status": "VERIFIED",
+          "cross_check": "summary.json=22",
+          "note": ""
+        },
+        {
+          "key": "direct_threshold_crossing_trials",
+          "value": 0,
+          "source_file": "experiments/results/exp2/trial_summary.csv",
+          "source_locator": "direct_threshold_crossing.sum()",
+          "status": "VERIFIED",
+          "cross_check": "summary.json=0",
+          "note": ""
+        },
+        {
+          "key": "min_abs_delta_any_spike_effect_mV",
+          "value": 0.0001,
+          "source_file": "experiments/results/exp2/trial_summary.csv",
+          "source_locator": "min(|delta_v_mV|) where ~exact_spike_equality",
+          "status": "VERIFIED",
+          "cross_check": "summary.json=0.0001",
+          "note": ""
+        },
+        {
+          "key": "min_abs_delta_marked_divergence_mV",
+          "value": 0.01,
+          "source_file": "experiments/results/exp2/trial_summary.csv",
+          "source_locator": "min(|delta_v_mV|) where marked_divergence",
+          "status": "VERIFIED",
+          "cross_check": "summary.json=0.01",
+          "note": ""
+        },
+        {
+          "key": "noise_control_trials",
+          "value": 3,
+          "source_file": "experiments/results/exp2/noise_control.csv",
+          "source_locator": "len(df)",
+          "status": "VERIFIED",
+          "cross_check": "summary.json noise_controls=3",
+          "note": ""
+        },
+        {
+          "key": "snapshot_validation_exact",
+          "value": true,
+          "source_file": "experiments/results/exp2/snapshot_validation.json",
+          "source_locator": "checks[*].exact_spike_equality & all_51_population_samples_identical & final_rng_identical",
+          "status": "VERIFIED",
+          "cross_check": "n_checks=2, baseline_spikes=8351",
+          "note": ""
+        }
+      ],
+      "discrepancies": [],
+      "file_hashes": {
+        "experiments/results/exp2/trial_summary.csv": {
+          "bytes": 104719,
+          "sha256": "97599b1d4a48474b0fe8039b6a9b7a03f4840f244dfdc6d2e26f1944ec20c60f"
+        },
+        "experiments/results/exp2/noise_control.csv": {
+          "bytes": 1977,
+          "sha256": "704254fe02957ed2f657c724c9ec392dc9d9d2e1767c39af75dd44ce7af18401"
+        },
+        "experiments/results/exp2/summary.json": {
+          "bytes": 15321,
+          "sha256": "7b0c7d771ea2417a639be0e288e1bcad5545678493403ddf68e1ac52c62a803a"
+        },
+        "experiments/results/exp2/snapshot_validation.json": {
+          "bytes": 2389,
+          "sha256": "89bb7c0e8392df3f52e95e80175ccdf5a1965529d5817a56f4436127b695bed9"
+        },
+        "experiments/results/exp2/output_verification.json": {
+          "bytes": 149,
+          "sha256": "c39fb44d41fd5522d037e532994e1e38a1338e6b87aed86a645b3b7bdc1458e9"
+        },
+        "experiments/results/exp2/rng_buffer_selfcheck.json": {
+          "bytes": 171,
+          "sha256": "33f25e0d5bab6cfa33252cfb1fa99917ad3a2b35e7ee94a93a31c779538b3aa9"
+        }
+      }
+    },
+    {
+      "experiment": "Exp 3",
+      "title": "Symmetric P9 Decision-Flip Voltage Perturbation (40 neurons x 8 ΔV, P9 200/200 Hz)",
+      "status": "PASS",
+      "metrics": [
+        {
+          "key": "trial_count",
+          "value": 320,
+          "source_file": "experiments/results/exp3/trial_summary.csv",
+          "source_locator": "len(df)",
+          "status": "VERIFIED",
+          "cross_check": "summary.json=320",
+          "note": ""
+        },
+        {
+          "key": "neuron_count",
+          "value": 40,
+          "source_file": "experiments/results/exp3/trial_summary.csv",
+          "source_locator": "neuron_index.nunique()",
+          "status": "VERIFIED",
+          "cross_check": "summary.json=40",
+          "note": ""
+        },
+        {
+          "key": "choice_flip_count",
+          "value": 0,
+          "source_file": "experiments/results/exp3/trial_summary.csv",
+          "source_locator": "choice_flip.sum()",
+          "status": "VERIFIED",
+          "cross_check": "summary.json=0",
+          "note": ""
+        },
+        {
+          "key": "neural_effect_trials",
+          "value": 13,
+          "source_file": "experiments/results/exp3/trial_summary.csv",
+          "source_locator": "(~exact_spike_equality).sum()",
+          "status": "VERIFIED",
+          "cross_check": "summary.json=13",
+          "note": ""
+        },
+        {
+          "key": "undecided_perturbation_trials",
+          "value": 0,
+          "source_file": "experiments/results/exp3/trial_summary.csv",
+          "source_locator": "(perturbed_choice=='UNDECIDED').sum()",
+          "status": "VERIFIED",
+          "cross_check": "summary.json=0",
+          "note": ""
+        },
+        {
+          "key": "noise_control_trials_and_flips",
+          "value": "20 trials / 0 flips",
+          "source_file": "experiments/results/exp3/noise_control.csv",
+          "source_locator": "len(df), choice_flip.sum()",
+          "status": "VERIFIED",
+          "cross_check": "summary.json noise_trials=20, noise_flips=0",
+          "note": ""
+        },
+        {
+          "key": "baseline_dna02_choice",
+          "value": "RIGHT (L=13, R=16)",
+          "source_file": "experiments/results/exp3/summary.json",
+          "source_locator": "baseline",
+          "status": "VERIFIED",
+          "cross_check": "official v783 sides (DNa02 L=720575940629327659, R=720575940604737708)",
+          "note": ""
+        },
+        {
+          "key": "snapshot_validation_exact",
+          "value": true,
+          "source_file": "experiments/results/exp3/snapshot_validation.json",
+          "source_locator": "checks[*].exact_spike_equality & all_51_population_samples_identical & final_rng_identical",
+          "status": "VERIFIED",
+          "cross_check": "n_checks=2, baseline_spikes=1075",
+          "note": ""
+        }
+      ],
+      "discrepancies": [],
+      "file_hashes": {
+        "experiments/results/exp3/trial_summary.csv": {
+          "bytes": 134764,
+          "sha256": "fe2f28041255734351538dd32c4af324f3f069c60be3e10ca539257c453fb9cf"
+        },
+        "experiments/results/exp3/noise_control.csv": {
+          "bytes": 9762,
+          "sha256": "3204535512c47f63c32696a6fe3cf3a344faca3867e79c207338bf7d6f9042a2"
+        },
+        "experiments/results/exp3/summary.json": {
+          "bytes": 7614,
+          "sha256": "ab3fe9a9b4d988a38ce45c95bbacdb8f61122a28b21b7305d4d67609e433f588"
+        },
+        "experiments/results/exp3/snapshot_validation.json": {
+          "bytes": 2388,
+          "sha256": "ed1fb435c4652a1caccf6d4dc7b5e95b1ac431b3ea7f023d3888a260b8427ead"
+        },
+        "experiments/results/exp3/output_verification.json": {
+          "bytes": 248,
+          "sha256": "d0d473773d84ac084fc00a73e268e03d4d8d8b63a1f2d83e3bc0c2e47d9acb4d"
+        },
+        "experiments/results/exp3/readout_annotation.csv": {
+          "bytes": 1099,
+          "sha256": "b8445de7240d58c65dfa7b2b77d9594888c0f1dada19c8e33be84cdf2ace2b05"
+        }
+      }
+    },
+    {
+      "experiment": "Exp 3B",
+      "title": "Asymmetric P9 L/R Decision Boundary Scan & Seed Stability",
+      "status": "PASS",
+      "metrics": [
+        {
+          "key": "boundary_scan_rows",
+          "value": 541,
+          "source_file": "experiments/results/exp3b/boundary_scan.csv",
+          "source_locator": "len(df)",
+          "status": "VERIFIED",
+          "cross_check": "coarse=289, fine=247, control=5",
+          "note": ""
+        },
+        {
+          "key": "decision_distribution",
+          "value": {
+            "LEFT": 67,
+            "RIGHT": 335,
+            "UNDECIDED": 139
+          },
+          "source_file": "experiments/results/exp3b/boundary_scan.csv",
+          "source_locator": "decision.value_counts()",
+          "status": "VERIFIED",
+          "cross_check": "UNDECIDED_rate=25.6932%",
+          "note": ""
+        },
+        {
+          "key": "dna02_total_spikes_L_R",
+          "value": {
+            "left": 5586,
+            "right": 9067
+          },
+          "source_file": "experiments/results/exp3b/boundary_scan.csv",
+          "source_locator": "sum(d_na02_left_spikes), sum(d_na02_right_spikes)",
+          "status": "VERIFIED",
+          "cross_check": "matches poisson_registration_audit.json",
+          "note": ""
+        },
+        {
+          "key": "min_input_change_for_flip_hz",
+          "value": 1.0,
+          "source_file": "experiments/results/exp3b/selected_boundary_conditions.json",
+          "source_locator": "minimum_input_change_for_left_right_flip",
+          "status": "VERIFIED",
+          "cross_check": "LEFT (223.5, 180) margin=-2 -> RIGHT (224.5, 180) margin=+2",
+          "note": ""
+        },
+        {
+          "key": "seed_stability_rows_and_conditions",
+          "value": {
+            "rows": 276,
+            "conditions": 23
+          },
+          "source_file": "experiments/results/exp3b/seed_stability.csv",
+          "source_locator": "len(df), input_condition_id.nunique()",
+          "status": "VERIFIED",
+          "cross_check": "23 conditions x 12 seeds = 276 rows",
+          "note": ""
+        }
+      ],
+      "discrepancies": [],
+      "file_hashes": {
+        "experiments/results/exp3b/boundary_scan.csv": {
+          "bytes": 82492,
+          "sha256": "a199794b7cc4eac283150fc83596d3b4e58bcd046844988c4227e9111cf5dbf6"
+        },
+        "experiments/results/exp3b/seed_stability.csv": {
+          "bytes": 72904,
+          "sha256": "64067d1c110fcd5884a73d948f7c6ee7fed223dd01f7ab5c3e6eb2e8471e4eb0"
+        },
+        "experiments/results/exp3b/selected_boundary_conditions.json": {
+          "bytes": 7117,
+          "sha256": "850876085ed85d30f14bf4f19d448136b360a61b64d28aa272a8ed52f732d825"
+        },
+        "experiments/results/exp3b/rng_buffer_selfcheck.json": {
+          "bytes": 171,
+          "sha256": "33f25e0d5bab6cfa33252cfb1fa99917ad3a2b35e7ee94a93a31c779538b3aa9"
+        }
+      }
+    },
+    {
+      "experiment": "Exp 3C",
+      "title": "Near-Boundary Micro-Voltage Perturbation Test (33 neurons x 8 ΔV x 5 conditions)",
+      "status": "PASS",
+      "metrics": [
+        {
+          "key": "trial_count",
+          "value": 1320,
+          "source_file": "experiments/results/exp3c/trial_summary.csv",
+          "source_locator": "len(df)",
+          "status": "VERIFIED",
+          "cross_check": "groups={'near_boundary': 792, 'stable_left_control': 264, 'stable_right_control': 264}",
+          "note": ""
+        },
+        {
+          "key": "target_count",
+          "value": 33,
+          "source_file": "experiments/results/exp3c/trial_summary.csv",
+          "source_locator": "neuron_index.nunique()",
+          "status": "VERIFIED",
+          "cross_check": "output_verification=33",
+          "note": ""
+        },
+        {
+          "key": "choice_flip_count",
+          "value": 0,
+          "source_file": "experiments/results/exp3c/trial_summary.csv",
+          "source_locator": "choice_flip.sum()",
+          "status": "VERIFIED",
+          "cross_check": "0/1320 ΔV choice flips",
+          "note": ""
+        },
+        {
+          "key": "direct_threshold_crossing_count",
+          "value": 0,
+          "source_file": "experiments/results/exp3c/trial_summary.csv",
+          "source_locator": "direct_threshold_crossing.sum()",
+          "status": "VERIFIED",
+          "cross_check": "",
+          "note": ""
+        },
+        {
+          "key": "seed_only_control",
+          "value": {
+            "trials": 36,
+            "flips": 11,
+            "flip_rate": 0.305556
+          },
+          "source_file": "experiments/results/exp3c/output_verification.json",
+          "source_locator": "seed_only_trials, seed_only_flip_count",
+          "status": "VERIFIED",
+          "cross_check": "11/36 = 30.56% seed-only flips",
+          "note": ""
+        },
+        {
+          "key": "baseline_dna02_total_spikes_L_R",
+          "value": {
+            "left": 13464,
+            "right": 19536
+          },
+          "source_file": "experiments/results/exp3c/trial_summary.csv",
+          "source_locator": "sum(baseline_d_na02_left/right_spikes)",
+          "status": "VERIFIED",
+          "cross_check": "matches poisson_registration_audit.json",
+          "note": ""
+        }
+      ],
+      "discrepancies": [],
+      "file_hashes": {
+        "experiments/results/exp3c/trial_summary.csv": {
+          "bytes": 397374,
+          "sha256": "a837e4a059cbf845e971f642203eca2c0ce49c215c7569beb8a9168edef76963"
+        },
+        "experiments/results/exp3c/control_summary.csv": {
+          "bytes": 15421,
+          "sha256": "0a636e3bb2d1e573944e64727ab10b43fa225c98ef34298b98170a1482941656"
+        },
+        "experiments/results/exp3c/output_verification.json": {
+          "bytes": 303,
+          "sha256": "a20b7d044798d96753eabd12ec741f9f2959da3907960fc62b346b7fb7a341a6"
+        },
+        "experiments/results/exp3c/run_metadata.json": {
+          "bytes": 2202,
+          "sha256": "281ed7306002f03e70150ed8d9ac38900be96be4319f097fa51ce193fad70196"
+        },
+        "experiments/results/exp3c/rng_buffer_selfcheck.json": {
+          "bytes": 171,
+          "sha256": "33f25e0d5bab6cfa33252cfb1fa99917ad3a2b35e7ee94a93a31c779538b3aa9"
+        }
+      }
+    },
+    {
+      "experiment": "Exp 4",
+      "title": "Decision Causal Map (Silence & +1 Spike Activation Across 113 Candidates + Micro-ΔV)",
+      "status": "PASS",
+      "metrics": [
+        {
+          "key": "candidate_count",
+          "value": 113,
+          "source_file": "experiments/results/exp4/candidate_neurons.csv",
+          "source_locator": "len(df)",
+          "status": "VERIFIED",
+          "cross_check": "output_verification=113",
+          "note": ""
+        },
+        {
+          "key": "causal_trial_count",
+          "value": 1130,
+          "source_file": "experiments/results/exp4/intervention_results.csv",
+          "source_locator": "len(df)",
+          "status": "VERIFIED",
+          "cross_check": "output_verification=1130",
+          "note": ""
+        },
+        {
+          "key": "causal_choice_flip_count",
+          "value": 26,
+          "source_file": "experiments/results/exp4/intervention_results.csv",
+          "source_locator": "choice_flip.sum()",
+          "status": "VERIFIED",
+          "cross_check": "rate=2.3009%, transitions={'RIGHT_TO_LEFT': 24, 'LEFT_TO_RIGHT': 2}",
+          "note": ""
+        },
+        {
+          "key": "decision_sensitive_neuron_count",
+          "value": 88,
+          "source_file": "experiments/results/exp4/decision_sensitive_neurons.csv",
+          "source_locator": "len(df)",
+          "status": "VERIFIED",
+          "cross_check": "output_verification=88",
+          "note": ""
+        },
+        {
+          "key": "microperturbation_trials_and_flips",
+          "value": {
+            "trials": 400,
+            "flips": 0
+          },
+          "source_file": "experiments/results/exp4/microperturbation_results.csv",
+          "source_locator": "len(df), choice_flip.sum()",
+          "status": "VERIFIED",
+          "cross_check": "10 top decision-sensitive targets x 8 ΔV x 5 conditions = 400, 0 flips",
+          "note": ""
+        }
+      ],
+      "discrepancies": [],
+      "file_hashes": {
+        "experiments/results/exp4/candidate_neurons.csv": {
+          "bytes": 50372,
+          "sha256": "0dd95762b940bf1fca6ce78e360f8b9a8f68672f1449ac6442aeaf5cfd453c77"
+        },
+        "experiments/results/exp4/decision_sensitive_neurons.csv": {
+          "bytes": 44900,
+          "sha256": "af33bc2f703f66c73b915d733f7a7807634ffe73f6d18cfc04389f36197deef7"
+        },
+        "experiments/results/exp4/intervention_results.csv": {
+          "bytes": 299827,
+          "sha256": "f1a5adee5de065d0fd9967af1d4b6430706c75814040dbea24eae1da9d336d62"
+        },
+        "experiments/results/exp4/microperturbation_results.csv": {
+          "bytes": 105196,
+          "sha256": "f520081866ccd8112f35ca5580478b90b3b2cbf4af598399f5bbe2bbdf8b0a2f"
+        },
+        "experiments/results/exp4/output_verification.json": {
+          "bytes": 244,
+          "sha256": "8e8b368bc60c445798394c52c408d216d63be865166871a3befeab11cd2e2836"
+        },
+        "experiments/results/exp4/run_metadata.json": {
+          "bytes": 2479,
+          "sha256": "a5fd1fd473b6d3c6b0e882e5b0995cfcf09029cd07d49eaa754d6538a6dade54"
+        },
+        "experiments/results/exp4/rng_buffer_selfcheck.json": {
+          "bytes": 171,
+          "sha256": "33f25e0d5bab6cfa33252cfb1fa99917ad3a2b35e7ee94a93a31c779538b3aa9"
+        }
+      }
+    },
+    {
+      "experiment": "Exp 5",
+      "title": "Minimal Single-Spike Perturbation (Add / Delete / Timing Shift)",
+      "status": "PASS",
+      "metrics": [
+        {
+          "key": "trial_count",
+          "value": 520,
+          "source_file": "experiments/results/exp5/trial_summary.csv",
+          "source_locator": "len(df)",
+          "status": "VERIFIED",
+          "cross_check": "single_spike_trials=515, applied=520",
+          "note": ""
+        },
+        {
+          "key": "choice_flip_count",
+          "value": 17,
+          "source_file": "experiments/results/exp5/trial_summary.csv",
+          "source_locator": "choice_flip.sum()",
+          "status": "VERIFIED",
+          "cross_check": "rate=3.2692%, R->L=17, L->R=0, timing_only=1",
+          "note": ""
+        },
+        {
+          "key": "minimal_changed_spike_count",
+          "value": 1,
+          "source_file": "experiments/results/exp5/output_verification.json",
+          "source_locator": "minimal_changed_spike_count",
+          "status": "VERIFIED",
+          "cross_check": "flip cell types={'DNa11': 5, 'DNpe024': 4, 'CB0757': 2, 'LAL015': 2, 'LAL046': 2, 'PS059': 1, 'LAL074,LAL084': 1}",
+          "note": ""
+        },
+        {
+          "key": "control_flips_all_zero",
+          "value": true,
+          "source_file": "experiments/results/exp5/output_verification.json",
+          "source_locator": "stable/insensitive/random_control_flip_count",
+          "status": "VERIFIED",
+          "cross_check": "0 flips across all controls",
+          "note": ""
+        },
+        {
+          "key": "baseline_dna02_total_spikes_L_R",
+          "value": {
+            "left": 5340,
+            "right": 7539
+          },
+          "source_file": "experiments/results/exp5/trial_summary.csv",
+          "source_locator": "sum(baseline_d_na02_left/right_spikes)",
+          "status": "VERIFIED",
+          "cross_check": "matches poisson_registration_audit.json",
+          "note": ""
+        }
+      ],
+      "discrepancies": [],
+      "file_hashes": {
+        "experiments/results/exp5/trial_summary.csv": {
+          "bytes": 234063,
+          "sha256": "04f5ca2d808efff40b477285bdbfad7b1b4175fd98baf58dd6d0dbb0f90f6f50"
+        },
+        "experiments/results/exp5/choice_flip_cases.csv": {
+          "bytes": 8265,
+          "sha256": "abaec526dd957ba3b00c56a425c96f813b303a4357f9565a1983fda56f7806fb"
+        },
+        "experiments/results/exp5/minimal_effective_perturbations.csv": {
+          "bytes": 8265,
+          "sha256": "9fccea182fa59793a5c482e2c29652783864e127ee8ecd8897baf341e80a54eb"
+        },
+        "experiments/results/exp5/output_verification.json": {
+          "bytes": 576,
+          "sha256": "b0a125e8f641f8b3c67a88137f033a09fc99427c3b430086f07c2c15e59291af"
+        },
+        "experiments/results/exp5/run_metadata.json": {
+          "bytes": 1232,
+          "sha256": "c72c38f23dddbea6e1bec57220460dbd5eb2dff988c74d53c067cb8f89472e00"
+        },
+        "experiments/results/exp5/rng_buffer_selfcheck.json": {
+          "bytes": 171,
+          "sha256": "33f25e0d5bab6cfa33252cfb1fa99917ad3a2b35e7ee94a93a31c779538b3aa9"
+        }
+      }
+    },
+    {
+      "experiment": "Exp 6",
+      "title": "Single-Spike Flip Robustness Across Contexts, Seeds, and Timing Windows",
+      "status": "PASS",
+      "metrics": [
+        {
+          "key": "trial_count",
+          "value": 744,
+          "source_file": "experiments/results/exp6/trial_summary.csv",
+          "source_locator": "len(df)",
+          "status": "VERIFIED",
+          "cross_check": "applied=366, skipped=378",
+          "note": ""
+        },
+        {
+          "key": "applied_trial_count",
+          "value": 366,
+          "source_file": "experiments/results/exp6/trial_summary.csv",
+          "source_locator": "(trial_status=='APPLIED').sum()",
+          "status": "VERIFIED",
+          "cross_check": "skipped breakdown: original_spike_missing=270, baseline_undecided=108",
+          "note": ""
+        },
+        {
+          "key": "choice_flip_count",
+          "value": 25,
+          "source_file": "experiments/results/exp6/trial_summary.csv",
+          "source_locator": "choice_flip.sum()",
+          "status": "VERIFIED",
+          "cross_check": "rate_all=3.3602%, rate_applied=6.8306%, same_dir=23 (R->L), reverse_dir=2 (L->R)",
+          "note": ""
+        },
+        {
+          "key": "choice_transitions",
+          "value": {
+            "NOT_APPLIED": 378,
+            "NO_CHOICE_CHANGE": 288,
+            "LEFT_TO_UNDECIDED": 41,
+            "RIGHT_TO_LEFT": 23,
+            "RIGHT_TO_UNDECIDED": 12,
+            "LEFT_TO_RIGHT": 2
+          },
+          "source_file": "experiments/results/exp6/trial_summary.csv",
+          "source_locator": "choice_transition.value_counts()",
+          "status": "VERIFIED",
+          "cross_check": "includes 41 LEFT_TO_UNDECIDED and 12 RIGHT_TO_UNDECIDED",
+          "note": ""
+        },
+        {
+          "key": "canonical_cases_reproduced",
+          "value": "17/17",
+          "source_file": "experiments/results/exp6/output_verification.json",
+          "source_locator": "canonical_cases_with_same_direction_flip / canonical_case_count",
+          "status": "VERIFIED",
+          "cross_check": "17/17 canonical Exp 5 cases reproduce; 0 flips across all controls",
+          "note": ""
+        }
+      ],
+      "discrepancies": [],
+      "file_hashes": {
+        "experiments/results/exp6/trial_summary.csv": {
+          "bytes": 347063,
+          "sha256": "9938f9b8285d31bb15e96f51541dd872ccd680fc69a25d17527872d2d874bd30"
+        },
+        "experiments/results/exp6/case_robustness.csv": {
+          "bytes": 5665,
+          "sha256": "19328b19592e6c9d6f88341620b868934f548b7b209285fb9377b5a9c555ffce"
+        },
+        "experiments/results/exp6/timing_window.csv": {
+          "bytes": 911,
+          "sha256": "25298cb4f531ac4f2621b0113be30b525ac63e6c29982fbd1bda425df077df3e"
+        },
+        "experiments/results/exp6/output_verification.json": {
+          "bytes": 535,
+          "sha256": "b1361680b0959612cfa334aef52005fe5566243551d321cf2f54f3ef3f1edaf7"
+        },
+        "experiments/results/exp6/run_metadata.json": {
+          "bytes": 870,
+          "sha256": "5cfe39ea7aa900bfdb046bb66a8ef8e93938615a1e64debb44b4edf10f340196"
+        },
+        "experiments/results/exp6/rng_buffer_selfcheck.json": {
+          "bytes": 171,
+          "sha256": "33f25e0d5bab6cfa33252cfb1fa99917ad3a2b35e7ee94a93a31c779538b3aa9"
+        }
+      }
+    },
+    {
+      "experiment": "Exp 7",
+      "title": "Exploratory Pre-State Predictability of Single-Spike Flip (DNpe024-R)",
+      "status": "PASS_WITH_DOCUMENTED_METADATA_NOTES",
+      "metrics": [
+        {
+          "key": "feature_row_count_total",
+          "value": 43,
+          "source_file": "experiments/results/exp7/context_features.csv",
+          "source_locator": "len(df)",
+          "status": "VERIFIED",
+          "cross_check": "all_rows_flips=8, perturbed_UNDECIDED=10/43",
+          "note": ""
+        },
+        {
+          "key": "model_eligible_rows_and_groups",
+          "value": {
+            "rows": 36,
+            "snapshot_groups": 18
+          },
+          "source_file": "experiments/results/exp7/context_features.csv",
+          "source_locator": "model_eligible==True",
+          "status": "VERIFIED",
+          "cross_check": "d_na11_timing_exploratory_rows=7",
+          "note": ""
+        },
+        {
+          "key": "model_eligible_choice_flips",
+          "value": {
+            "flips": 5,
+            "no_flip": 31,
+            "same_dir": 4,
+            "reverse_dir": 1
+          },
+          "source_file": "experiments/results/exp7/context_features.csv",
+          "source_locator": "model_eligible==True -> choice_flip_any/same/reverse",
+          "status": "VERIFIED_WITH_METADATA_NOTE",
+          "cross_check": "matches sample_counts & output_verification (5 flips); exploratory_warning text erroneously says 'six'",
+          "note": "See discrepancy EXP7-META-001"
+        },
+        {
+          "key": "small_decision_tree_cv",
+          "value": {
+            "roc_auc": 0.677419,
+            "balanced_accuracy": 0.683871
+          },
+          "source_file": "experiments/results/exp7/prediction_results.json",
+          "source_locator": "cross_validation.models.small_decision_tree.metrics",
+          "status": "VERIFIED",
+          "cross_check": "best simple state model (exploratory)",
+          "note": ""
+        },
+        {
+          "key": "logistic_regression_cv",
+          "value": {
+            "roc_auc": 0.070968,
+            "balanced_accuracy": 0.467742
+          },
+          "source_file": "experiments/results/exp7/prediction_results.json",
+          "source_locator": "cross_validation.models.logistic_regression.metrics",
+          "status": "VERIFIED",
+          "cross_check": "",
+          "note": ""
+        },
+        {
+          "key": "random_forest_cv",
+          "value": {
+            "roc_auc": 0.258065,
+            "balanced_accuracy": 0.5
+          },
+          "source_file": "experiments/results/exp7/prediction_results.json",
+          "source_locator": "cross_validation.models.random_forest.metrics",
+          "status": "VERIFIED",
+          "cross_check": "",
+          "note": ""
+        },
+        {
+          "key": "identifier_only_logistic_cv",
+          "value": {
+            "roc_auc": 0.803226,
+            "balanced_accuracy": 0.719355
+          },
+          "source_file": "experiments/results/exp7/prediction_results.json",
+          "source_locator": "cross_validation.models.identifier_only_logistic.metrics",
+          "status": "VERIFIED",
+          "cross_check": "exceeds state models -> seed/condition confounding warning motivates Exp 8",
+          "note": ""
+        }
+      ],
+      "discrepancies": [
+        {
+          "id": "EXP7-META-001",
+          "severity": "LOW (narrative warning typo)",
+          "field": "experiments/results/exp7/prediction_results.json :: exploratory_warning",
+          "reported_value": "Only six choice-flip rows are available in the primary model...",
+          "true_value": 5,
+          "ground_truth_source": "experiments/results/exp7/context_features.csv (filtered by model_eligible == True); also confirmed by prediction_results.json :: sample_counts.choice_flip_any == 5 and output_verification.json :: choice_flip_any_count == 5",
+          "root_cause": "Hardcoded warning string in experiments/context_sensitivity_analysis.py:1543 ('Only six choice-flip rows') not updated when primary model positive count was 5 (4 same-direction + 1 reverse-direction).",
+          "canonical_reporting_rule": "Report 5 model-eligible choice flips (4 R->L + 1 L->R) out of 36 model rows (18 snapshot groups), and 8 flips across all 43 rows (including 7 exploratory DNa11-L timing rows)."
+        }
+      ],
+      "file_hashes": {
+        "experiments/results/exp7/context_features.csv": {
+          "bytes": 80994,
+          "sha256": "7b4f15e266d01e21de79a0cf8c341275e413c8e40b6119f86d9ab56640567971"
+        },
+        "experiments/results/exp7/feature_statistics.csv": {
+          "bytes": 69351,
+          "sha256": "00c40872d2a4f1352e8ab6dee5cedcfebc798ee48eeb0c8d0f46acb649e94123"
+        },
+        "experiments/results/exp7/feature_importance.csv": {
+          "bytes": 39130,
+          "sha256": "4571e6f7f7ab502f9714cb8ea51ff084d030901ea627c02bf02d684be6ae9fb2"
+        },
+        "experiments/results/exp7/prediction_results.json": {
+          "bytes": 23118,
+          "sha256": "8b5ea4ece8d59c3e4e6a908c01d1775b79e9bfe16a6312b2bef98dbb7b714fd6"
+        },
+        "experiments/results/exp7/output_verification.json": {
+          "bytes": 495,
+          "sha256": "6672d24a19f5c1d1e4575f0ae1063832247d23545dc0f0985caedd3974a927bb"
+        },
+        "experiments/results/exp7/run_metadata.json": {
+          "bytes": 5569,
+          "sha256": "628518d89be81557590cfadb47f6e58c00bd78869709d4e2beb43f2e5b7c5ed7"
+        },
+        "experiments/results/exp7/rng_buffer_selfcheck.json": {
+          "bytes": 171,
+          "sha256": "33f25e0d5bab6cfa33252cfb1fa99917ad3a2b35e7ee94a93a31c779538b3aa9"
+        }
+      }
+    },
+    {
+      "experiment": "Exp 8",
+      "title": "Matched-Context Mid-Trajectory Pre-State Predictability (DNpe024-R, Poisson-Fixed)",
+      "status": "PASS_WITH_DOCUMENTED_METADATA_NOTES",
+      "metrics": [
+        {
+          "key": "context_pairs_dedup_rows",
+          "value": 928,
+          "source_file": "experiments/results/exp8/context_pairs.csv",
+          "source_locator": "len(df)",
+          "status": "VERIFIED_WITH_METADATA_NOTE",
+          "cross_check": "matches prediction_results.json (928); stale output_verification.json says 1840",
+          "note": "See discrepancy EXP8-META-001"
+        },
+        {
+          "key": "matched_applied_contexts",
+          "value": 868,
+          "source_file": "experiments/results/exp8/context_pairs.csv",
+          "source_locator": "control_type=='matched' & trial_status=='APPLIED'",
+          "status": "VERIFIED_WITH_METADATA_NOTE",
+          "cross_check": "matches prediction_results.json (868); insensitive_control=60; 2 snap_90ms rows absent from prestate_features (['near_225p5_183__seed_783__snap_90ms__add_0ms', 'near_225p5_183__seed_783__snap_90ms__add_2p2ms'])",
+          "note": "See discrepancy EXP8-META-001"
+        },
+        {
+          "key": "prestate_feature_rows_and_families",
+          "value": {
+            "rows": 866,
+            "snapshot_families": 14
+          },
+          "source_file": "experiments/results/exp8/prestate_features.csv",
+          "source_locator": "len(df), snapshot_family_id.nunique()",
+          "status": "VERIFIED",
+          "cross_check": "baseline_UNDECIDED=97/866 (11.20%), perturbed_UNDECIDED=123/866 (14.20%)",
+          "note": ""
+        },
+        {
+          "key": "choice_flips_and_directions",
+          "value": {
+            "total_flips": 7,
+            "no_flip": 859,
+            "flip_rate": 0.008083,
+            "right_to_left": 4,
+            "left_to_right": 3
+          },
+          "source_file": "experiments/results/exp8/prestate_features.csv",
+          "source_locator": "choice_flip==True grouped by baseline_choice->perturbed_choice",
+          "status": "VERIFIED_WITH_METADATA_NOTE",
+          "cross_check": "total=7 (4 R->L + 3 L->R); phenomena_checks.reverse_flip_count=7 sums both directions",
+          "note": "See discrepancy EXP8-META-002"
+        },
+        {
+          "key": "logistic_regression_cv",
+          "value": {
+            "roc_auc": 0.411774,
+            "balanced_accuracy": 0.493015
+          },
+          "source_file": "experiments/results/exp8/prediction_results.json",
+          "source_locator": "cross_validation.models.logistic_regression.metrics",
+          "status": "VERIFIED",
+          "cross_check": "",
+          "note": ""
+        },
+        {
+          "key": "small_decision_tree_cv",
+          "value": {
+            "roc_auc": 0.482538,
+            "balanced_accuracy": 0.482538
+          },
+          "source_file": "experiments/results/exp8/prediction_results.json",
+          "source_locator": "cross_validation.models.small_decision_tree.metrics",
+          "status": "VERIFIED",
+          "cross_check": "",
+          "note": ""
+        },
+        {
+          "key": "random_forest_cv",
+          "value": {
+            "roc_auc": 0.448445,
+            "balanced_accuracy": 0.5
+          },
+          "source_file": "experiments/results/exp8/prediction_results.json",
+          "source_locator": "cross_validation.models.random_forest.metrics",
+          "status": "VERIFIED",
+          "cross_check": "",
+          "note": ""
+        },
+        {
+          "key": "identifier_only_logistic_cv",
+          "value": {
+            "roc_auc": 0.227424,
+            "balanced_accuracy": 0.319558
+          },
+          "source_file": "experiments/results/exp8/prediction_results.json",
+          "source_locator": "cross_validation.models.identifier_only_logistic.metrics",
+          "status": "VERIFIED",
+          "cross_check": "below chance after matched-context control",
+          "note": ""
+        }
+      ],
+      "discrepancies": [
+        {
+          "id": "EXP8-META-001",
+          "severity": "MEDIUM (stale verification metadata after dedup re-analysis)",
+          "field": "experiments/results/exp8/output_verification.json & run_metadata.json :: context_pair_count, matched_applied_count",
+          "reported_value": {
+            "output_verification.context_pair_count": 1840,
+            "output_verification.matched_applied_count": 1722,
+            "run_metadata.verification.context_pair_count": 1840
+          },
+          "true_value": {
+            "context_pairs.csv_rows": 928,
+            "matched_applied_rows": 868,
+            "prestate_features.csv_rows": 866,
+            "insensitive_control_rows": 60
+          },
+          "ground_truth_source": "experiments/results/exp8/context_pairs.csv (928 deduplicated rows), experiments/results/exp8/prestate_features.csv (866 rows), and experiments/results/exp8/prediction_results.json :: sample_counts",
+          "root_cause": "During --analyze-only refresh (experiments/logs/exp8_analyze.log), analyze() deduplicated context_pairs.csv to 928 rows and updated prediction_results.json, but did not overwrite output_verification.json or run_metadata.json (which retained pre-dedup counts 1840 / 1722).",
+          "canonical_reporting_rule": "Use deduplicated CSV ground truth: 928 context_pairs rows (868 matched APPLIED + 60 insensitive_neuron APPLIED) and 866 prestate_features modeling rows across 14 snapshot families."
+        },
+        {
+          "id": "EXP8-META-002",
+          "severity": "MEDIUM (misnamed metric summing both flip directions)",
+          "field": "experiments/results/exp8/prediction_results.json :: phenomena_checks.reverse_flip_count",
+          "reported_value": 7,
+          "true_value": {
+            "total_flips": 7,
+            "right_to_left_flips": 4,
+            "left_to_right_flips": 3
+          },
+          "ground_truth_source": "experiments/results/exp8/prestate_features.csv (7 rows with choice_flip == True: 4 RIGHT->LEFT + 3 LEFT->RIGHT)",
+          "root_cause": "experiments/matched_context_sensitivity.py:931-940 computes reverse_flip_count as (RIGHT->LEFT).sum() + (LEFT->RIGHT).sum(), i.e., total bidirectional definite flips rather than strictly reverse-direction (LEFT->RIGHT) flips.",
+          "canonical_reporting_rule": "Report 7 total flips out of 866 matched pre-state rows (0.81%), consisting of 4 RIGHT->LEFT (canonical direction) and 3 LEFT->RIGHT (reverse direction)."
+        }
+      ],
+      "file_hashes": {
+        "experiments/results/exp8/context_pairs.csv": {
+          "bytes": 398468,
+          "sha256": "f7e550f8f4d3c9e23aa60aaaf80f4b9ee0fe802edb4a37cecbb887c9ee53dfc8"
+        },
+        "experiments/results/exp8/prestate_features.csv": {
+          "bytes": 1657411,
+          "sha256": "13171dd3543ce3295109080e2d8bea0fd5b2b118146f01c15c78845d96e68d96"
+        },
+        "experiments/results/exp8/feature_statistics.csv": {
+          "bytes": 165365,
+          "sha256": "eaed7e3bba42c0ed61282c3e012ab578c9853355c28ecceddbcceeeca3e546f2"
+        },
+        "experiments/results/exp8/prediction_results.json": {
+          "bytes": 16349,
+          "sha256": "95b1f16e59998225b6fd571b59481e4d0192a146341f353e8b25ede2b3cc26f6"
+        },
+        "experiments/results/exp8/output_verification.json": {
+          "bytes": 338,
+          "sha256": "735280ee6cebd1551f944e8e1236b29e68f71eed88327923a4ab25bc83b0b456"
+        },
+        "experiments/results/exp8/run_metadata.json": {
+          "bytes": 4510,
+          "sha256": "59ce80305c29545f8a88b4dbebc3cac3ab3b050c6eb1a190ccf30cfdbdd91ce1"
+        },
+        "experiments/results/exp8/rng_buffer_selfcheck.json": {
+          "bytes": 171,
+          "sha256": "33f25e0d5bab6cfa33252cfb1fa99917ad3a2b35e7ee94a93a31c779538b3aa9"
+        }
+      }
+    },
+    {
+      "experiment": "Exp 9",
+      "title": "Choice Variability Decomposition (A/B/C/D Exact Event-Tick Replay & 4-Layer Ladder)",
+      "status": "PASS",
+      "metrics": [
+        {
+          "key": "total_replay_rows",
+          "value": 545,
+          "source_file": "experiments/results/exp9/replay_results.csv",
+          "source_locator": "len(df)",
+          "status": "VERIFIED",
+          "cross_check": "groups={'C': 150, 'D': 150, 'B': 145, 'A': 100}, future_input_replay_exact=100% (545/545)",
+          "note": ""
+        },
+        {
+          "key": "group_A_exact_determinism",
+          "value": {
+            "count": 100,
+            "choice_consistent": true,
+            "event_hash_consistent": true
+          },
+          "source_file": "experiments/results/exp9/replay_results.csv",
+          "source_locator": "comparison_group=='A'",
+          "status": "VERIFIED",
+          "cross_check": "100/100 bit-identical replay",
+          "note": ""
+        },
+        {
+          "key": "group_B_same_state_diff_future",
+          "value": {
+            "count": 145,
+            "LEFT": 16,
+            "RIGHT": 110,
+            "UNDECIDED": 19,
+            "undecided_rate": 0.131034,
+            "definite_count": 126,
+            "definite_flip_rate": 0.126984,
+            "choice_change_rate": 0.241379
+          },
+          "source_file": "experiments/results/exp9/replay_results.csv",
+          "source_locator": "comparison_group=='B'",
+          "status": "VERIFIED",
+          "cross_check": "stochastic future input variability",
+          "note": ""
+        },
+        {
+          "key": "group_C_diff_state_same_future",
+          "value": {
+            "count": 150,
+            "LEFT": 20,
+            "RIGHT": 130,
+            "UNDECIDED": 0,
+            "undecided_rate": 0.0,
+            "definite_count": 150,
+            "definite_flip_rate": 0.133333,
+            "choice_change_rate": 0.133333
+          },
+          "source_file": "experiments/results/exp9/replay_results.csv",
+          "source_locator": "comparison_group=='C'",
+          "status": "VERIFIED",
+          "cross_check": "brain-state variability with fixed future input",
+          "note": ""
+        },
+        {
+          "key": "group_D_diff_state_diff_future",
+          "value": {
+            "count": 150,
+            "LEFT": 16,
+            "RIGHT": 110,
+            "UNDECIDED": 24,
+            "undecided_rate": 0.16,
+            "definite_count": 126,
+            "definite_flip_rate": 0.126984,
+            "choice_change_rate": 0.266667
+          },
+          "source_file": "experiments/results/exp9/replay_results.csv",
+          "source_locator": "comparison_group=='D'",
+          "status": "VERIFIED",
+          "cross_check": "combined variability",
+          "note": ""
+        },
+        {
+          "key": "predictability_ladder_eligible_rows",
+          "value": 502,
+          "source_file": "experiments/results/exp9/replay_results.csv",
+          "source_locator": "decision in {LEFT, RIGHT}",
+          "status": "VERIFIED",
+          "cross_check": "502 definite rows (450 RIGHT, 52 LEFT) across 155 snapshot groups",
+          "note": ""
+        },
+        {
+          "key": "predictability_ladder_4_layers",
+          "value": [
+            {
+              "layer": "environment_only",
+              "feature_count": 4,
+              "sample_count": 502,
+              "roc_auc": 0.458333,
+              "balanced_accuracy": 0.537949
+            },
+            {
+              "layer": "recent_neural_activity",
+              "feature_count": 24,
+              "sample_count": 502,
+              "roc_auc": 0.54594,
+              "balanced_accuracy": 0.52953
+            },
+            {
+              "layer": "decision_pathways",
+              "feature_count": 194,
+              "sample_count": 502,
+              "roc_auc": 0.496496,
+              "balanced_accuracy": 0.505641
+            },
+            {
+              "layer": "broader_brain_state",
+              "feature_count": 271,
+              "sample_count": 502,
+              "roc_auc": 0.570641,
+              "balanced_accuracy": 0.591154
+            }
+          ],
+          "source_file": "experiments/results/exp9/predictability_ladder.csv",
+          "source_locator": "rows 0-3",
+          "status": "VERIFIED",
+          "cross_check": "env 0.4583 -> recent 0.5459 -> pathway 0.4965 -> broader 0.5706",
+          "note": ""
+        },
+        {
+          "key": "future_input_trains_sha256",
+          "value": "58d721b09023354e3231f61357513571d8550683146d7008e74a1f39fe3cf0a1",
+          "source_file": "experiments/results/exp9/future_input_trains.npz",
+          "source_locator": "sha256",
+          "status": "VERIFIED",
+          "cross_check": "matches output_verification.json (58d721b09023...)",
+          "note": ""
+        }
+      ],
+      "discrepancies": [],
+      "file_hashes": {
+        "experiments/results/exp9/replay_results.csv": {
+          "bytes": 1807125,
+          "sha256": "b390ed98d529c8b75bbbd27532854ac7513a63aa9de4bffe40e46caa9ae0e940"
+        },
+        "experiments/results/exp9/predictability_ladder.csv": {
+          "bytes": 21285,
+          "sha256": "38daa797e570ec46b9ef8b8954d7379feadc6cdebb8bfc145d6650a265080c81"
+        },
+        "experiments/results/exp9/future_input_metadata.csv": {
+          "bytes": 22308,
+          "sha256": "1ef5679ece4ec1d26ead20fd2e0e953bad1e648feea369ba03320ac61ae34a3d"
+        },
+        "experiments/results/exp9/future_input_trains.npz": {
+          "bytes": 53381,
+          "sha256": "58d721b09023354e3231f61357513571d8550683146d7008e74a1f39fe3cf0a1"
+        },
+        "experiments/results/exp9/variability_summary.json": {
+          "bytes": 5084,
+          "sha256": "015564a917372e142a770a8b3cb9219cb42adc9f379de19051876f79c43e389d"
+        },
+        "experiments/results/exp9/output_verification.json": {
+          "bytes": 1335,
+          "sha256": "dfac6cc8e73f734a3eb760be933af92f0429189923c0b18488ce53461e491b0a"
+        },
+        "experiments/results/exp9/run_metadata.json": {
+          "bytes": 3214,
+          "sha256": "72ca742a893a7640bc12108132716e16a03bdbe1910cb971bdbc6fa83a5a1551"
+        }
+      }
+    },
+    {
+      "experiment": "Exp 10",
+      "title": "Whole-Brain State Completeness & Predictability Curve (L0-L6, 1210 Replays / 1000 Balanced)",
+      "status": "PASS",
+      "metrics": [
+        {
+          "key": "all_replay_rows_and_conditions",
+          "value": {
+            "rows": 1210,
+            "conditions": 7,
+            "trajectories": 121
+          },
+          "source_file": "experiments/results/exp10/dataset_manifest.csv",
+          "source_locator": "len(df), condition_id.nunique(), snapshot_id.nunique()",
+          "status": "VERIFIED",
+          "cross_check": "exact_replay=100% (True), no_future_leak=True",
+          "note": ""
+        },
+        {
+          "key": "all_rows_decision_distribution",
+          "value": {
+            "LEFT": 501,
+            "RIGHT": 549,
+            "UNDECIDED": 160,
+            "undecided_rate": 0.132231
+          },
+          "source_file": "experiments/results/exp10/dataset_manifest.csv",
+          "source_locator": "decision.value_counts()",
+          "status": "VERIFIED",
+          "cross_check": "160/1210 UNDECIDED (13.22%) preserved",
+          "note": ""
+        },
+        {
+          "key": "balanced_binary_subset",
+          "value": {
+            "total": 1000,
+            "LEFT": 500,
+            "RIGHT": 500
+          },
+          "source_file": "experiments/results/exp10/output_verification.json",
+          "source_locator": "binary_sample_count / binary_left_count / binary_right_count",
+          "status": "VERIFIED",
+          "cross_check": "exact 500/500 balance across 121 trajectories",
+          "note": ""
+        },
+        {
+          "key": "predictability_curve_12_layers",
+          "value": [
+            {
+              "layer": "L0",
+              "label": "Environment only",
+              "brain_state_fraction": 0.0,
+              "raw_feature_count": 2,
+              "model_feature_count": 2,
+              "sample_count": 1000,
+              "roc_auc": 0.867616,
+              "balanced_accuracy": 0.875,
+              "left_recall": 0.86,
+              "right_recall": 0.89,
+              "brier_score": 0.110053,
+              "matches_model_results_json": true
+            },
+            {
+              "layer": "L1",
+              "label": "Macro brain state",
+              "brain_state_fraction": 0.0,
+              "raw_feature_count": 36,
+              "model_feature_count": 36,
+              "sample_count": 1000,
+              "roc_auc": 0.8786,
+              "balanced_accuracy": 0.875,
+              "left_recall": 0.86,
+              "right_recall": 0.89,
+              "brier_score": 0.111314,
+              "matches_model_results_json": true
+            },
+            {
+              "layer": "L2",
+              "label": "Decision network",
+              "brain_state_fraction": 0.010199,
+              "raw_feature_count": 14176,
+              "model_feature_count": 14176,
+              "sample_count": 1000,
+              "roc_auc": 0.590444,
+              "balanced_accuracy": 0.566,
+              "left_recall": 0.582,
+              "right_recall": 0.55,
+              "brier_score": 0.353082,
+              "matches_model_results_json": true
+            },
+            {
+              "layer": "L3",
+              "label": "Local extended network",
+              "brain_state_fraction": 0.036065,
+              "raw_feature_count": 50036,
+              "model_feature_count": 50036,
+              "sample_count": 1000,
+              "roc_auc": 0.568202,
+              "balanced_accuracy": 0.553,
+              "left_recall": 0.52,
+              "right_recall": 0.586,
+              "brier_score": 0.374021,
+              "matches_model_results_json": true
+            },
+            {
+              "layer": "L4_001pct",
+              "label": "Whole-brain fraction 1%",
+              "brain_state_fraction": 0.010004,
+              "raw_feature_count": 13906,
+              "model_feature_count": 1060,
+              "sample_count": 1000,
+              "roc_auc": 0.679592,
+              "balanced_accuracy": 0.664,
+              "left_recall": 0.672,
+              "right_recall": 0.656,
+              "brier_score": 0.261043,
+              "matches_model_results_json": true
+            },
+            {
+              "layer": "L4_005pct",
+              "label": "Whole-brain fraction 5%",
+              "brain_state_fraction": 0.05,
+              "raw_feature_count": 69356,
+              "model_feature_count": 1060,
+              "sample_count": 1000,
+              "roc_auc": 0.715792,
+              "balanced_accuracy": 0.677,
+              "left_recall": 0.666,
+              "right_recall": 0.688,
+              "brier_score": 0.234445,
+              "matches_model_results_json": true
+            },
+            {
+              "layer": "L4_010pct",
+              "label": "Whole-brain fraction 10%",
+              "brain_state_fraction": 0.100001,
+              "raw_feature_count": 138676,
+              "model_feature_count": 1060,
+              "sample_count": 1000,
+              "roc_auc": 0.675338,
+              "balanced_accuracy": 0.652,
+              "left_recall": 0.652,
+              "right_recall": 0.652,
+              "brier_score": 0.261415,
+              "matches_model_results_json": true
+            },
+            {
+              "layer": "L4_025pct",
+              "label": "Whole-brain fraction 25%",
+              "brain_state_fraction": 0.250002,
+              "raw_feature_count": 346636,
+              "model_feature_count": 1060,
+              "sample_count": 1000,
+              "roc_auc": 0.719618,
+              "balanced_accuracy": 0.68,
+              "left_recall": 0.626,
+              "right_recall": 0.734,
+              "brier_score": 0.233877,
+              "matches_model_results_json": true
+            },
+            {
+              "layer": "L4_050pct",
+              "label": "Whole-brain fraction 50%",
+              "brain_state_fraction": 0.500004,
+              "raw_feature_count": 693236,
+              "model_feature_count": 1060,
+              "sample_count": 1000,
+              "roc_auc": 0.739072,
+              "balanced_accuracy": 0.697,
+              "left_recall": 0.682,
+              "right_recall": 0.712,
+              "brier_score": 0.2223,
+              "matches_model_results_json": true
+            },
+            {
+              "layer": "L4_100pct",
+              "label": "Whole-brain fraction 100%",
+              "brain_state_fraction": 1.0,
+              "raw_feature_count": 1386426,
+              "model_feature_count": 1060,
+              "sample_count": 1000,
+              "roc_auc": 0.772334,
+              "balanced_accuracy": 0.735,
+              "left_recall": 0.742,
+              "right_recall": 0.728,
+              "brier_score": 0.203068,
+              "matches_model_results_json": true
+            },
+            {
+              "layer": "L5",
+              "label": "Full current brain state",
+              "brain_state_fraction": 1.0,
+              "raw_feature_count": 1386426,
+              "model_feature_count": 1060,
+              "sample_count": 1000,
+              "roc_auc": 0.772334,
+              "balanced_accuracy": 0.735,
+              "left_recall": 0.742,
+              "right_recall": 0.728,
+              "brier_score": 0.203068,
+              "matches_model_results_json": true
+            },
+            {
+              "layer": "L6",
+              "label": "Full state + exact future input",
+              "brain_state_fraction": 1.0,
+              "raw_feature_count": 1396426,
+              "model_feature_count": 1396426,
+              "sample_count": 121,
+              "roc_auc": 1.0,
+              "balanced_accuracy": 1.0,
+              "left_recall": 1.0,
+              "right_recall": 1.0,
+              "brier_score": 0.0,
+              "matches_model_results_json": true
+            }
+          ],
+          "source_file": "experiments/results/exp10/predictability_curve.csv",
+          "source_locator": "rows 0-11 (L0..L6)",
+          "status": "VERIFIED",
+          "cross_check": "100% numeric agreement between predictability_curve.csv and model_results.json",
+          "note": ""
+        },
+        {
+          "key": "l5_vs_l6_gap",
+          "value": {
+            "L5_roc_auc": 0.772334,
+            "L5_balanced_accuracy": 0.735,
+            "L5_brier_score": 0.203068,
+            "L6_oracle_roc_auc": 1.0,
+            "L6_oracle_balanced_accuracy": 1.0,
+            "L5_to_L6_balanced_accuracy_gain": 0.265
+          },
+          "source_file": "experiments/results/exp10/predictability_curve.csv",
+          "source_locator": "L5 vs L6",
+          "status": "VERIFIED",
+          "cross_check": "oracle_replay_control=True",
+          "note": ""
+        },
+        {
+          "key": "future_input_trains_sha256",
+          "value": "1a8ae4c1154a18d18854245b4bf3b8c5da9970f3cb069f2ceba9a92ed3b24f5d",
+          "source_file": "experiments/results/exp10/future_input_trains.npz",
+          "source_locator": "sha256",
+          "status": "VERIFIED",
+          "cross_check": "matches output_verification.json (1a8ae4c1154a...)",
+          "note": ""
+        }
+      ],
+      "discrepancies": [],
+      "file_hashes": {
+        "experiments/results/exp10/dataset_manifest.csv": {
+          "bytes": 6339587,
+          "sha256": "7c9f15c4710a5a4ac653025327f6033d8c577f1879889b00d3da1657a97825f2"
+        },
+        "experiments/results/exp10/predictability_curve.csv": {
+          "bytes": 16780,
+          "sha256": "3d0b7ad1d8f21e59464256699571e60839ac5c406718a74e81c8d29026eadf10"
+        },
+        "experiments/results/exp10/pilot_condition_summary.csv": {
+          "bytes": 184,
+          "sha256": "5524d1a02d54caa24552353d6b0457ee1c941627ff121a1f516048812cd91b90"
+        },
+        "experiments/results/exp10/future_input_metadata.csv": {
+          "bytes": 10405,
+          "sha256": "f524e5a87f7549d2919a3aa753ea2631ce4f28e9715741eb0135f1f45079bb40"
+        },
+        "experiments/results/exp10/future_input_trains.npz": {
+          "bytes": 26618,
+          "sha256": "1a8ae4c1154a18d18854245b4bf3b8c5da9970f3cb069f2ceba9a92ed3b24f5d"
+        },
+        "experiments/results/exp10/model_results.json": {
+          "bytes": 377440,
+          "sha256": "c7d541f232fd29e4bbee47bdb9cc7a416ea44019ef20b81521e50009eccb944b"
+        },
+        "experiments/results/exp10/output_verification.json": {
+          "bytes": 1866,
+          "sha256": "9c90c42d11c1c12b250f6387ef5ed7f6b38851fc46904d4767d8afe02c197549"
+        },
+        "experiments/results/exp10/run_metadata.json": {
+          "bytes": 2243,
+          "sha256": "f5a0bd43cbc638f52f4cc3dc0e8d4046517e9bd377a2109bb41913aca841c1b3"
+        }
+      }
+    },
+    {
+      "experiment": "Exp 10b",
+      "title": "Direct Bayes Optimal Predictability Bound (121 Trajectories x K=30 = 3,630 Independent Fresh Replays)",
+      "status": "PASS",
+      "metrics": [
+        {
+          "key": "verification_gate_12_of_12",
+          "value": {
+            "passed": true,
+            "checks_passed": "12/12",
+            "rng_selfcheck_ok": true,
+            "exp2_rng_untouched": true
+          },
+          "source_file": "experiments/results/exp10b/output_verification.json",
+          "source_locator": "passed, checks (12), exp2_rng_selfcheck_audit",
+          "status": "VERIFIED",
+          "cross_check": "12/12 checks green; exp10b/rng_buffer_selfcheck.json exact_equality=True (30k/30k); exp2/rng_buffer_selfcheck.json SHA256 untouched (33f25e0d5bab...)",
+          "note": ""
+        },
+        {
+          "key": "l6_reconstruction_bit_exact",
+          "value": {
+            "trajectories": 121,
+            "state_hash_match": 121,
+            "ref_event_hash_match": 121,
+            "ref_replay_exact": 121,
+            "ref_decision_match": true
+          },
+          "source_file": "experiments/results/exp10b/reconstruction_verification.csv",
+          "source_locator": "len(df), state_hash_match, ref_event_hash_match, ref_replay_exact",
+          "status": "VERIFIED",
+          "cross_check": "121/121 Exp 10 trajectories reconstructed bit-identically (57 L / 53 R / 11 U)",
+          "note": ""
+        },
+        {
+          "key": "fresh_replay_trials_and_outcomes",
+          "value": {
+            "total_trials": 3630,
+            "trajectories": 121,
+            "k_fresh": 30,
+            "LEFT": 1628,
+            "RIGHT": 1477,
+            "UNDECIDED": 525,
+            "definite": 3105,
+            "undecided_rate": 0.144628,
+            "unique_fresh_input_hashes": 3630,
+            "unique_brain_event_hashes": 3630,
+            "exact_replay_all": true
+          },
+          "source_file": "experiments/results/exp10b/fresh_replay_trials.csv",
+          "source_locator": "len(df), decision.value_counts(), fresh_input_hash.nunique()",
+          "status": "VERIFIED",
+          "cross_check": "3630=121x30; L/R/U=1628/1477/525 (UNDECIDED=14.46%); 3630/3630 unique fresh_input_hash; matches output_verification.json",
+          "note": ""
+        },
+        {
+          "key": "trajectory_posterior_recomputation_check",
+          "value": {
+            "trajectories": 121,
+            "recomputed_loo_acc": 0.881804,
+            "recomputed_loo_bal_acc": 0.884082,
+            "recomputed_loo_brier": 0.104188,
+            "matches_bayes_bound_summary": true
+          },
+          "source_file": "experiments/results/exp10b/trajectory_posterior_summary.csv",
+          "source_locator": "sum(loo_correct_right/left_sum) / sum(k_definite)",
+          "status": "VERIFIED",
+          "cross_check": "direct recomputation from 121-trajectory posterior table matches bayes_bound_summary.json to 1e-12",
+          "note": ""
+        },
+        {
+          "key": "scope_all7_bayes_bound_and_95ci",
+          "value": {
+            "loo_acc": 0.8818035426731079,
+            "loo_acc_95ci": [
+              0.8653488531352594,
+              0.8981240476242554
+            ],
+            "loo_bal_acc": 0.8840823420207307,
+            "loo_bal_acc_95ci": [
+              0.8622417478271752,
+              0.9000675832139211
+            ],
+            "loo_auc": 0.8986613329030391,
+            "loo_auc_95ci": [
+              0.875724668936334,
+              0.9138819506317805
+            ],
+            "loo_brier": 0.10418754375864311,
+            "loo_brier_95ci": [
+              0.09193197015734444,
+              0.11640638834811562
+            ],
+            "loo_3class_acc": 0.7542699724517906
+          },
+          "source_file": "experiments/results/exp10b/bayes_bound_summary.json",
+          "source_locator": "scopes.all_7_conditions (fresh_binary_regimes + cluster_bootstrap_95ci)",
+          "status": "VERIFIED",
+          "cross_check": "121 trajs / 3105 definite trials; 2000-rep trajectory-cluster bootstrap 95% CIs",
+          "note": ""
+        },
+        {
+          "key": "scope_near6_bayes_bound_and_95ci",
+          "value": {
+            "n_trajectories": 66,
+            "total_trials": 1980,
+            "n_definite": 1640,
+            "undecided_rate": 0.1717171717171717,
+            "loo_acc": 0.8384146341463414,
+            "loo_acc_95ci": [
+              0.8156409279931451,
+              0.8594930467945651
+            ],
+            "loo_bal_acc": 0.5,
+            "loo_auc": 0.5711313893653517,
+            "loo_auc_95ci": [
+              0.5019143305097913,
+              0.6159726097370831
+            ],
+            "loo_brier": 0.1378651627066008,
+            "loo_brier_95ci": [
+              0.122606468472027,
+              0.15314394188874794
+            ]
+          },
+          "source_file": "experiments/results/exp10b/bayes_bound_summary.json",
+          "source_locator": "scopes.near_boundary_6_conditions",
+          "status": "VERIFIED",
+          "cross_check": "6 near-boundary conditions (66 trajs / 1640 definite: 265 L, 1375 R, 340 U=17.17%)",
+          "note": ""
+        },
+        {
+          "key": "exp10_1000_strict_holdout_evaluation",
+          "value": {
+            "n_samples": 1000,
+            "L0_fresh_bal_acc": 0.875,
+            "L0_fresh_auc": 0.875694,
+            "L0_fresh_brier": 0.110881,
+            "L5_Bayes_fresh_bal_acc": 0.875,
+            "L5_Bayes_fresh_auc": 0.877198,
+            "L5_Bayes_fresh_brier": 0.115605,
+            "L5_Bayes_prior_cal_brier": 0.114962,
+            "delta_L5_minus_L0_bal_acc": 0.0,
+            "delta_L5_minus_L0_auc": 0.001504
+          },
+          "source_file": "experiments/results/exp10b/bayes_bound_summary.json",
+          "source_locator": "scopes.all_7_conditions.exp10_holdout_evaluation",
+          "status": "VERIFIED",
+          "cross_check": "Strict independent holdout on Exp 10 balanced 1000 samples (500 L / 500 R): ΔBalAcc=0.000, ΔAUC=+0.001504",
+          "note": ""
+        },
+        {
+          "key": "miller_madow_entropy_and_mi_decomposition",
+          "value": [
+            {
+              "scope": "all_7_conditions",
+              "n_trajectories": 121,
+              "n_conditions": 7,
+              "total_fresh_trials": 3630,
+              "n_definite_trials": 3105,
+              "n_left": 1628,
+              "n_right": 1477,
+              "n_undecided": 525,
+              "undecided_rate": 0.1446280991735537,
+              "loo_acc": 0.8818035426731079,
+              "loo_acc_95ci": [
+                0.8653488531352594,
+                0.8981240476242554
+              ],
+              "loo_bal_acc": 0.8840823420207307,
+              "loo_bal_acc_95ci": [
+                0.8622417478271752,
+                0.9000675832139211
+              ],
+              "loo_auc": 0.8986613329030391,
+              "loo_auc_95ci": [
+                0.875724668936334,
+                0.9138819506317805
+              ],
+              "loo_brier": 0.10418754375864311,
+              "loo_brier_95ci": [
+                0.09193197015734444,
+                0.11640638834811562
+              ],
+              "loo_3class_acc": 0.7542699724517906,
+              "H2_Y_bits": 0.9982933418405189,
+              "H2_given_L0_mm_bits": 0.5092465376595948,
+              "H2_given_S100_mm_bits": 0.48965527020399763,
+              "H2_given_S100_mm_95ci": [
+                0.44136853894561323,
+                0.53711694249128
+              ],
+              "I2_Y_L0_mm_bits": 0.48904680418092406,
+              "I2_S100_given_L0_mm_bits": 0.019591267455597194,
+              "I2_S100_given_L0_mm_95ci": [
+                0.007468451388821075,
+                0.02725659634629776
+              ],
+              "frac_H_from_L0_mm": 0.48988286677269166,
+              "frac_H_from_S100_beyond_L0_mm": 0.01962476021274213,
+              "frac_H_irreducible_future_mm": 0.4904923730145662,
+              "H3_Y_bits": 1.4501442949834922,
+              "H3_given_S100_mm_bits": 1.0072627375386047,
+              "I3_S100_given_L0_mm_bits": 0.020078069718354685,
+              "exp10_holdout_n": 1000,
+              "exp10_holdout_l0_bal_acc": 0.875,
+              "exp10_holdout_l0_auc": 0.8756940000000001,
+              "exp10_holdout_l0_brier": 0.11088100343451095,
+              "exp10_holdout_l5_bal_acc": 0.875,
+              "exp10_holdout_l5_auc": 0.877198,
+              "exp10_holdout_l5_brier": 0.11560528365426558,
+              "exp10_holdout_delta_bal_acc": 0.0,
+              "exp10_holdout_delta_auc": 0.0015039999999999498
+            },
+            {
+              "scope": "near_boundary_6_conditions",
+              "n_trajectories": 66,
+              "n_conditions": 6,
+              "total_fresh_trials": 1980,
+              "n_definite_trials": 1640,
+              "n_left": 265,
+              "n_right": 1375,
+              "n_undecided": 340,
+              "undecided_rate": 0.1717171717171717,
+              "loo_acc": 0.8384146341463414,
+              "loo_acc_95ci": [
+                0.8156409279931451,
+                0.8594930467945651
+              ],
+              "loo_bal_acc": 0.5,
+              "loo_bal_acc_95ci": [
+                0.5,
+                0.5
+              ],
+              "loo_auc": 0.5711313893653517,
+              "loo_auc_95ci": [
+                0.5019143305097913,
+                0.6159726097370831
+              ],
+              "loo_brier": 0.1378651627066008,
+              "loo_brier_95ci": [
+                0.122606468472027,
+                0.15314394188874794
+              ],
+              "loo_3class_acc": 0.6944444444444444,
+              "H2_Y_bits": 0.6380887991145605,
+              "H2_given_L0_mm_bits": 0.6380888946650071,
+              "H2_given_S100_mm_bits": 0.6193509867743193,
+              "H2_given_S100_mm_95ci": [
+                0.5669909550756459,
+                0.6722121384435409
+              ],
+              "I2_Y_L0_mm_bits": -9.555044655495948e-08,
+              "I2_S100_given_L0_mm_bits": 0.018737907890687744,
+              "I2_S100_given_L0_mm_95ci": [
+                0.002322447626170757,
+                0.028121452628524262
+              ],
+              "frac_H_from_L0_mm": -1.4974474820361897e-07,
+              "frac_H_from_S100_beyond_L0_mm": 0.029365674364899168,
+              "frac_H_irreducible_future_mm": 0.970634475379849,
+              "H3_Y_bits": 1.1901359013670372,
+              "H3_given_S100_mm_bits": 1.1656160463402658,
+              "I3_S100_given_L0_mm_bits": 0.025503691793188787,
+              "exp10_holdout_n": 515,
+              "exp10_holdout_l0_bal_acc": 0.5,
+              "exp10_holdout_l0_auc": 0.5055698234349919,
+              "exp10_holdout_l0_brier": 0.11881287303954054,
+              "exp10_holdout_l5_bal_acc": 0.5,
+              "exp10_holdout_l5_auc": 0.5302247191011237,
+              "exp10_holdout_l5_brier": 0.12406298876415545,
+              "exp10_holdout_delta_bal_acc": 0.0,
+              "exp10_holdout_delta_auc": 0.02465489566613177
+            },
+            {
+              "scope": "control_near_300_180",
+              "n_trajectories": 55,
+              "n_conditions": 1,
+              "total_fresh_trials": 1650,
+              "n_definite_trials": 1465,
+              "n_left": 1363,
+              "n_right": 102,
+              "n_undecided": 185,
+              "undecided_rate": 0.11212121212121212,
+              "loo_acc": 0.9303754266211605,
+              "loo_acc_95ci": [
+                0.9147602411415509,
+                0.9448239563243991
+              ],
+              "loo_bal_acc": 0.5,
+              "loo_bal_acc_95ci": [
+                0.5,
+                0.5
+              ],
+              "loo_auc": 0.5657251161653216,
+              "loo_auc_95ci": [
+                0.4737569716726128,
+                0.6316708791206328
+              ],
+              "loo_brier": 0.06648700104557101,
+              "loo_brier_95ci": [
+                0.05326324494744012,
+                0.08015638357088331
+              ],
+              "loo_3class_acc": 0.826060606060606,
+              "H2_Y_bits": 0.3645210680286594,
+              "H2_given_L0_mm_bits": 0.36501345541462815,
+              "H2_given_S100_mm_bits": 0.3444668912447298,
+              "H2_given_S100_mm_95ci": [
+                0.28462230503576536,
+                0.4064462050338273
+              ],
+              "I2_Y_L0_mm_bits": -0.00049238738596874,
+              "I2_S100_given_L0_mm_bits": 0.020546564169898363,
+              "I2_S100_given_L0_mm_95ci": [
+                0.006136259976670157,
+                0.03421981535319302
+              ],
+              "frac_H_from_L0_mm": -0.0013507789512183352,
+              "frac_H_from_S100_beyond_L0_mm": 0.05636591673840632,
+              "frac_H_irreducible_future_mm": 0.944984862212812,
+              "H3_Y_bits": 0.8299317295743232,
+              "H3_given_S100_mm_bits": 0.8172387669766114,
+              "I3_S100_given_L0_mm_bits": 0.013567323228553585,
+              "exp10_holdout_n": 485,
+              "exp10_holdout_l0_bal_acc": 0.5,
+              "exp10_holdout_l0_auc": 0.5,
+              "exp10_holdout_l0_brier": 0.10245850271989188,
+              "exp10_holdout_l5_bal_acc": 0.5,
+              "exp10_holdout_l5_auc": 0.48342494714587736,
+              "exp10_holdout_l5_brier": 0.1066244215272691,
+              "exp10_holdout_delta_bal_acc": 0.0,
+              "exp10_holdout_delta_auc": -0.01657505285412264
+            }
+          ],
+          "source_file": "experiments/results/exp10b/bayes_bound_summary.json",
+          "source_locator": "scopes.*.entropy_decomposition_natural",
+          "status": "VERIFIED",
+          "cross_check": "all7: 48.99% L0 / 1.96% S100|L0 (0.0196 bits) / 49.05% irreducible; near6: 2.94% S100|L0 (0.0187 bits) / 97.06% irreducible",
+          "note": ""
+        },
+        {
+          "key": "per_condition_7rows_and_heterogeneity_tests",
+          "value": [
+            {
+              "condition_id": "near_223p5_180",
+              "role": "near_boundary",
+              "left_input_hz": 223.5,
+              "right_input_hz": 180.0,
+              "n_trajectories": 11,
+              "total_trials": 330,
+              "n_left": 43,
+              "n_right": 223,
+              "n_undecided": 64,
+              "n_definite": 266,
+              "undecided_rate": 0.1939393939393939,
+              "pooled_p_right": 0.8383458646616542,
+              "l0_loto_acc": 0.8383458646616542,
+              "l5_bayes_loo_acc_natural": 0.8383458646616542,
+              "I2_S100_given_L0_mm_bits": 0.0162556579427542,
+              "betabinom_lrt_stat": 0.0090869349931992,
+              "betabinom_lrt_pvalue": 0.4620281776425038,
+              "perm_chi2_pvalue": 0.3058694130586941,
+              "betabinom_mle_sigma_traj": 0.016459982697579,
+              "mom_sigma_traj": 0.0322870167457079,
+              "matches_fresh_trials_csv": true
+            },
+            {
+              "condition_id": "near_224p5_180",
+              "role": "near_boundary",
+              "left_input_hz": 224.5,
+              "right_input_hz": 180.0,
+              "n_trajectories": 11,
+              "total_trials": 330,
+              "n_left": 43,
+              "n_right": 225,
+              "n_undecided": 62,
+              "n_definite": 268,
+              "undecided_rate": 0.1878787878787878,
+              "pooled_p_right": 0.8395522388059702,
+              "l0_loto_acc": 0.8395522388059702,
+              "l5_bayes_loo_acc_natural": 0.8395522388059702,
+              "I2_S100_given_L0_mm_bits": 0.0191176117273325,
+              "betabinom_lrt_stat": 1.5956561320726763,
+              "betabinom_lrt_pvalue": 0.1032599440371027,
+              "perm_chi2_pvalue": 0.0476952304769523,
+              "betabinom_mle_sigma_traj": 0.056624522734025,
+              "mom_sigma_traj": 0.0683905610259591,
+              "matches_fresh_trials_csv": true
+            },
+            {
+              "condition_id": "near_227p5_190",
+              "role": "near_boundary",
+              "left_input_hz": 227.5,
+              "right_input_hz": 190.0,
+              "n_trajectories": 11,
+              "total_trials": 330,
+              "n_left": 34,
+              "n_right": 243,
+              "n_undecided": 53,
+              "n_definite": 277,
+              "undecided_rate": 0.1606060606060606,
+              "pooled_p_right": 0.8772563176895307,
+              "l0_loto_acc": 0.8772563176895307,
+              "l5_bayes_loo_acc_natural": 0.8772563176895307,
+              "I2_S100_given_L0_mm_bits": 0.0046807921788757,
+              "betabinom_lrt_stat": 0.0216637046323597,
+              "betabinom_lrt_pvalue": 0.4414926240336908,
+              "perm_chi2_pvalue": 0.3450654934506549,
+              "betabinom_mle_sigma_traj": 0.0164478208827388,
+              "mom_sigma_traj": 0.0237039068211513,
+              "matches_fresh_trials_csv": true
+            },
+            {
+              "condition_id": "near_225p5_183",
+              "role": "near_boundary",
+              "left_input_hz": 225.5,
+              "right_input_hz": 183.0,
+              "n_trajectories": 11,
+              "total_trials": 330,
+              "n_left": 53,
+              "n_right": 227,
+              "n_undecided": 50,
+              "n_definite": 280,
+              "undecided_rate": 0.1515151515151515,
+              "pooled_p_right": 0.8107142857142857,
+              "l0_loto_acc": 0.8107142857142857,
+              "l5_bayes_loo_acc_natural": 0.8107142857142857,
+              "I2_S100_given_L0_mm_bits": 0.0056744770440392,
+              "betabinom_lrt_stat": 0.1190089927535567,
+              "betabinom_lrt_pvalue": 0.3650559059985289,
+              "perm_chi2_pvalue": 0.222977702229777,
+              "betabinom_mle_sigma_traj": 0.029988965505992,
+              "mom_sigma_traj": 0.0445807152730865,
+              "matches_fresh_trials_csv": true
+            },
+            {
+              "condition_id": "near_229p5_183",
+              "role": "near_boundary",
+              "left_input_hz": 229.5,
+              "right_input_hz": 183.0,
+              "n_trajectories": 11,
+              "total_trials": 330,
+              "n_left": 42,
+              "n_right": 235,
+              "n_undecided": 53,
+              "n_definite": 277,
+              "undecided_rate": 0.1606060606060606,
+              "pooled_p_right": 0.8483754512635379,
+              "l0_loto_acc": 0.8483754512635379,
+              "l5_bayes_loo_acc_natural": 0.8483754512635379,
+              "I2_S100_given_L0_mm_bits": 0.0228318471607127,
+              "betabinom_lrt_stat": 1.9657390834398851,
+              "betabinom_lrt_pvalue": 0.0804504307369046,
+              "perm_chi2_pvalue": 0.0473952604739526,
+              "betabinom_mle_sigma_traj": 0.060338766993049,
+              "mom_sigma_traj": 0.0651762495253269,
+              "matches_fresh_trials_csv": true
+            },
+            {
+              "condition_id": "near_229p5_184",
+              "role": "near_boundary",
+              "left_input_hz": 229.5,
+              "right_input_hz": 184.0,
+              "n_trajectories": 11,
+              "total_trials": 330,
+              "n_left": 50,
+              "n_right": 222,
+              "n_undecided": 58,
+              "n_definite": 272,
+              "undecided_rate": 0.1757575757575757,
+              "pooled_p_right": 0.8161764705882353,
+              "l0_loto_acc": 0.8161764705882353,
+              "l5_bayes_loo_acc_natural": 0.8161764705882353,
+              "I2_S100_given_L0_mm_bits": 0.0443852548368866,
+              "betabinom_lrt_stat": 5.650336365151631,
+              "betabinom_lrt_pvalue": 0.0087260121336145,
+              "perm_chi2_pvalue": 0.0055994400559944,
+              "betabinom_mle_sigma_traj": 0.0934308451336393,
+              "mom_sigma_traj": 0.0951660564874198,
+              "matches_fresh_trials_csv": true
+            },
+            {
+              "condition_id": "near_300_180",
+              "role": "stable_left_control",
+              "left_input_hz": 300.0,
+              "right_input_hz": 180.0,
+              "n_trajectories": 55,
+              "total_trials": 1650,
+              "n_left": 1363,
+              "n_right": 102,
+              "n_undecided": 185,
+              "n_definite": 1465,
+              "undecided_rate": 0.1121212121212121,
+              "pooled_p_right": 0.0696245733788396,
+              "l0_loto_acc": 0.9303754266211604,
+              "l5_bayes_loo_acc_natural": 0.9303754266211604,
+              "I2_S100_given_L0_mm_bits": 0.0205465641698983,
+              "betabinom_lrt_stat": 2.5686017866989914,
+              "betabinom_lrt_pvalue": 0.0545020196127023,
+              "perm_chi2_pvalue": 0.0532946705329467,
+              "betabinom_mle_sigma_traj": 0.0298091850948976,
+              "mom_sigma_traj": 0.0289536362822503,
+              "matches_fresh_trials_csv": true
+            }
+          ],
+          "source_file": "experiments/results/exp10b/condition_summary.csv",
+          "source_locator": "rows 0-6 (7 conditions)",
+          "status": "VERIFIED",
+          "cross_check": "All 7 condition counts verified against fresh_replay_trials.csv; near_229p5_184 significant heterogeneity (LRT p=0.0087, perm p=0.0056, sigma_traj=0.0934)",
+          "note": ""
+        },
+        {
+          "key": "unified_predictability_ladder_24_rows",
+          "value": [
+            {
+              "layer": "L0",
+              "label": "Environment only",
+              "source": "exp10",
+              "scope": "all_7_conditions",
+              "evaluation_set": "exp10_balanced_1000_5fold_group_cv",
+              "sample_count": 1000,
+              "roc_auc": 0.867616,
+              "balanced_accuracy": 0.875,
+              "accuracy": 0.875,
+              "brier_score": 0.110053
+            },
+            {
+              "layer": "L1",
+              "label": "Macro brain state",
+              "source": "exp10",
+              "scope": "all_7_conditions",
+              "evaluation_set": "exp10_balanced_1000_5fold_group_cv",
+              "sample_count": 1000,
+              "roc_auc": 0.8786,
+              "balanced_accuracy": 0.875,
+              "accuracy": 0.875,
+              "brier_score": 0.111314
+            },
+            {
+              "layer": "L2",
+              "label": "Decision network",
+              "source": "exp10",
+              "scope": "all_7_conditions",
+              "evaluation_set": "exp10_balanced_1000_5fold_group_cv",
+              "sample_count": 1000,
+              "roc_auc": 0.590444,
+              "balanced_accuracy": 0.566,
+              "accuracy": 0.566,
+              "brier_score": 0.353082
+            },
+            {
+              "layer": "L3",
+              "label": "Local extended network",
+              "source": "exp10",
+              "scope": "all_7_conditions",
+              "evaluation_set": "exp10_balanced_1000_5fold_group_cv",
+              "sample_count": 1000,
+              "roc_auc": 0.568202,
+              "balanced_accuracy": 0.553,
+              "accuracy": 0.553,
+              "brier_score": 0.374021
+            },
+            {
+              "layer": "L4_001pct",
+              "label": "Whole-brain fraction 1%",
+              "source": "exp10",
+              "scope": "all_7_conditions",
+              "evaluation_set": "exp10_balanced_1000_5fold_group_cv",
+              "sample_count": 1000,
+              "roc_auc": 0.679592,
+              "balanced_accuracy": 0.664,
+              "accuracy": 0.664,
+              "brier_score": 0.261043
+            },
+            {
+              "layer": "L4_005pct",
+              "label": "Whole-brain fraction 5%",
+              "source": "exp10",
+              "scope": "all_7_conditions",
+              "evaluation_set": "exp10_balanced_1000_5fold_group_cv",
+              "sample_count": 1000,
+              "roc_auc": 0.715792,
+              "balanced_accuracy": 0.677,
+              "accuracy": 0.677,
+              "brier_score": 0.234445
+            },
+            {
+              "layer": "L4_010pct",
+              "label": "Whole-brain fraction 10%",
+              "source": "exp10",
+              "scope": "all_7_conditions",
+              "evaluation_set": "exp10_balanced_1000_5fold_group_cv",
+              "sample_count": 1000,
+              "roc_auc": 0.675338,
+              "balanced_accuracy": 0.652,
+              "accuracy": 0.652,
+              "brier_score": 0.261415
+            },
+            {
+              "layer": "L4_025pct",
+              "label": "Whole-brain fraction 25%",
+              "source": "exp10",
+              "scope": "all_7_conditions",
+              "evaluation_set": "exp10_balanced_1000_5fold_group_cv",
+              "sample_count": 1000,
+              "roc_auc": 0.719618,
+              "balanced_accuracy": 0.68,
+              "accuracy": 0.68,
+              "brier_score": 0.233877
+            },
+            {
+              "layer": "L4_050pct",
+              "label": "Whole-brain fraction 50%",
+              "source": "exp10",
+              "scope": "all_7_conditions",
+              "evaluation_set": "exp10_balanced_1000_5fold_group_cv",
+              "sample_count": 1000,
+              "roc_auc": 0.739072,
+              "balanced_accuracy": 0.697,
+              "accuracy": 0.697,
+              "brier_score": 0.2223
+            },
+            {
+              "layer": "L4_100pct",
+              "label": "Whole-brain fraction 100%",
+              "source": "exp10",
+              "scope": "all_7_conditions",
+              "evaluation_set": "exp10_balanced_1000_5fold_group_cv",
+              "sample_count": 1000,
+              "roc_auc": 0.772334,
+              "balanced_accuracy": 0.735,
+              "accuracy": 0.735,
+              "brier_score": 0.203068
+            },
+            {
+              "layer": "L5",
+              "label": "Full current brain state",
+              "source": "exp10",
+              "scope": "all_7_conditions",
+              "evaluation_set": "exp10_balanced_1000_5fold_group_cv",
+              "sample_count": 1000,
+              "roc_auc": 0.772334,
+              "balanced_accuracy": 0.735,
+              "accuracy": 0.735,
+              "brier_score": 0.203068
+            },
+            {
+              "layer": "L6",
+              "label": "Full state + exact future input",
+              "source": "exp10",
+              "scope": "all_7_conditions",
+              "evaluation_set": "exp10_121_oracle_replay",
+              "sample_count": 121,
+              "roc_auc": 1.0,
+              "balanced_accuracy": 1.0,
+              "accuracy": 1.0,
+              "brier_score": 0.0
+            },
+            {
+              "layer": "L0_fresh_holdout_exp10",
+              "label": "Condition-only fresh posterior (threshold 0.5)",
+              "source": "exp10b",
+              "scope": "all_7_conditions",
+              "evaluation_set": "exp10_balanced_1000_strict_holdout",
+              "sample_count": 1000,
+              "roc_auc": 0.875694,
+              "balanced_accuracy": 0.875,
+              "accuracy": 0.875,
+              "brier_score": 0.110881
+            },
+            {
+              "layer": "L0_fresh_holdout_exp10_prior_cal",
+              "label": "Condition-only fresh posterior (prior-calibrated)",
+              "source": "exp10b",
+              "scope": "all_7_conditions",
+              "evaluation_set": "exp10_balanced_1000_strict_holdout",
+              "sample_count": 1000,
+              "roc_auc": 0.875694,
+              "balanced_accuracy": 0.875,
+              "accuracy": 0.875,
+              "brier_score": 0.110329
+            },
+            {
+              "layer": "L5_Bayes_fresh_holdout_exp10",
+              "label": "Exact S_100 fresh Bayes posterior (threshold 0.5)",
+              "source": "exp10b",
+              "scope": "all_7_conditions",
+              "evaluation_set": "exp10_balanced_1000_strict_holdout",
+              "sample_count": 1000,
+              "roc_auc": 0.877198,
+              "balanced_accuracy": 0.875,
+              "accuracy": 0.875,
+              "brier_score": 0.115605
+            },
+            {
+              "layer": "L5_Bayes_fresh_holdout_exp10_prior_cal",
+              "label": "Exact S_100 fresh Bayes posterior (prior-calibrated)",
+              "source": "exp10b",
+              "scope": "all_7_conditions",
+              "evaluation_set": "exp10_balanced_1000_strict_holdout",
+              "sample_count": 1000,
+              "roc_auc": 0.877198,
+              "balanced_accuracy": 0.875,
+              "accuracy": 0.875,
+              "brier_score": 0.114962
+            },
+            {
+              "layer": "L5_Bayes_fresh_LOO_all7_natural",
+              "label": "Exact S_100 Bayes LOO (all 7 conds, natural weighted)",
+              "source": "exp10b",
+              "scope": "all_7_conditions",
+              "evaluation_set": "exp10b_fresh_K30_definite",
+              "sample_count": 3105,
+              "roc_auc": 0.898661,
+              "balanced_accuracy": 0.884082,
+              "accuracy": 0.881804,
+              "brier_score": 0.104188
+            },
+            {
+              "layer": "L5_Bayes_fresh_LOO_all7_traj_eq",
+              "label": "Exact S_100 Bayes LOO (all 7 conds, trajectory-equal)",
+              "source": "exp10b",
+              "scope": "all_7_conditions",
+              "evaluation_set": "exp10b_fresh_K30_definite",
+              "sample_count": 3105,
+              "roc_auc": 0.895316,
+              "balanced_accuracy": 0.881036,
+              "accuracy": 0.879772,
+              "brier_score": 0.105857
+            },
+            {
+              "layer": "L5_Bayes_fresh_split_half_all7_natural",
+              "label": "Exact S_100 Bayes 100x Split-Half (all 7 conds)",
+              "source": "exp10b",
+              "scope": "all_7_conditions",
+              "evaluation_set": "exp10b_fresh_K30_definite",
+              "sample_count": 3105,
+              "roc_auc": 0.896778,
+              "balanced_accuracy": 0.881058,
+              "accuracy": 0.878929,
+              "brier_score": 0.107929
+            },
+            {
+              "layer": "L5_Bayes_fresh_plugin_all7_natural",
+              "label": "Exact S_100 Naive Plug-in (all 7 conds, upper bias ref)",
+              "source": "exp10b",
+              "scope": "all_7_conditions",
+              "evaluation_set": "exp10b_fresh_K30_definite",
+              "sample_count": 3105,
+              "roc_auc": 0.92697,
+              "balanced_accuracy": 0.884082,
+              "accuracy": 0.881804,
+              "brier_score": 0.096102
+            },
+            {
+              "layer": "L5_Bayes_fresh_LOO_3class_all7",
+              "label": "Exact S_100 Bayes LOO 3-class (LEFT/RIGHT/UNDECIDED)",
+              "source": "exp10b",
+              "scope": "all_7_conditions",
+              "evaluation_set": "exp10b_fresh_K30_all_3class",
+              "sample_count": 3630,
+              "roc_auc": null,
+              "balanced_accuracy": null,
+              "accuracy": 0.75427,
+              "brier_score": null
+            },
+            {
+              "layer": "L0_fresh_LOTO_near6_natural",
+              "label": "Condition-only LOTO baseline (6 near-boundary conds)",
+              "source": "exp10b",
+              "scope": "near_boundary_6_conditions",
+              "evaluation_set": "exp10b_fresh_K30_near6_definite",
+              "sample_count": 1640,
+              "roc_auc": 0.465983,
+              "balanced_accuracy": 0.5,
+              "accuracy": 0.838415,
+              "brier_score": 0.136723
+            },
+            {
+              "layer": "L5_Bayes_fresh_LOO_near6_natural",
+              "label": "Exact S_100 Bayes LOO (6 near-boundary conds)",
+              "source": "exp10b",
+              "scope": "near_boundary_6_conditions",
+              "evaluation_set": "exp10b_fresh_K30_near6_definite",
+              "sample_count": 1640,
+              "roc_auc": 0.571131,
+              "balanced_accuracy": 0.5,
+              "accuracy": 0.838415,
+              "brier_score": 0.137865
+            },
+            {
+              "layer": "L6_exp10b_reconstruction_gate",
+              "label": "Bit-exact S_100 + Exp 10 reference future replay gate",
+              "source": "exp10b",
+              "scope": "all_7_conditions",
+              "evaluation_set": "exp10_reference_train_bit_exact_gate",
+              "sample_count": 121,
+              "roc_auc": 1.0,
+              "balanced_accuracy": 1.0,
+              "accuracy": 1.0,
+              "brier_score": 0.0
+            }
+          ],
+          "source_file": "experiments/results/exp10b/predictability_ladder_exp10b.csv",
+          "source_locator": "rows 0-23 (Exp 10 + Exp 10b)",
+          "status": "VERIFIED",
+          "cross_check": "Exp 10 L0-L6 reference rows match exp10/predictability_curve.csv; Exp 10b rows match bayes_bound_summary.json",
+          "note": ""
+        }
+      ],
+      "discrepancies": [],
+      "simulation_elapsed_seconds": 1424.9924062499922,
+      "file_hashes": {
+        "experiments/results/exp10b/output_verification.json": {
+          "bytes": 2060,
+          "sha256": "9e008620437334fe82e6e78c8ba593ea3e490dc1c85d945c3d4e3af077c0fc13"
+        },
+        "experiments/results/exp10b/rng_buffer_selfcheck.json": {
+          "bytes": 345,
+          "sha256": "8d45c6885554f56db7f0808dc462eda8df0ad452c646c05d43d9dd3de75639c4"
+        },
+        "experiments/results/exp10b/run_metadata.json": {
+          "bytes": 1419,
+          "sha256": "8c0f71b9a53833d5587cdb71fa7f6524d651c81b759b96b9b7eef217dd254aee"
+        },
+        "experiments/results/exp10b/bayes_bound_summary.json": {
+          "bytes": 90586,
+          "sha256": "2798ded8ee47b11fcd9515a80294e014edf83e7622af3721d258c6f4130021bb"
+        },
+        "experiments/results/exp10b/reconstruction_verification.csv": {
+          "bytes": 52847,
+          "sha256": "0c096fb74b8e25b5dabc8a2af19112ea9987fcdf1b58c832482bf91e4d7fc2ca"
+        },
+        "experiments/results/exp10b/fresh_replay_trials.csv": {
+          "bytes": 1409995,
+          "sha256": "348c8376a72a917a43a444fccf0c5b01162481ff9af298e8fdd83291bb80a672"
+        },
+        "experiments/results/exp10b/trajectory_posterior_summary.csv": {
+          "bytes": 59628,
+          "sha256": "4adc045bd43d2bfcb706fbedc6057eea61bbf90f0e64cc393d681dfa0d207f8d"
+        },
+        "experiments/results/exp10b/condition_summary.csv": {
+          "bytes": 5083,
+          "sha256": "84e27aa29d1d8e2f5664207922202587ea31d8cf5c7fd00583a481b21bf5ef2d"
+        },
+        "experiments/results/exp10b/predictability_ladder_exp10b.csv": {
+          "bytes": 7066,
+          "sha256": "9a9ed5e2e4dc353b84eaaadfc825142265bed14a46dd8b1312fe8599be1cea91"
+        },
+        "experiments/results/exp10b/fresh_future_input_trains.npz": {
+          "bytes": 1480088,
+          "sha256": "dfcf25fd52c6f110c74b0303a3220a00c97fa7398c69cdf547b5ca09ab94e2f8"
+        }
+      }
+    }
+  ]
+}

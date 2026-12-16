@@ -1,0 +1,407 @@
+root_id,sources,v2.1.0_side,v2.1.0_cell_type,v2.1.0_subclass,v2.1.0_known_nt,v3.1.0_side,v3.1.0_cell_type,v3.1.0_subclass,v3.1.0_known_nt,side_changed,cell_type_changed,subclass_changed,known_nt_changed
+720575940602132509,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV2,wind_gravity,,False,True,True,False
+720575940602506208,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV2,wind_gravity,,False,True,True,False
+720575940602720940,Experiment 3 pilot jo_300,left,JO-CA,,,left,JO-CA1,wind_gravity,,False,True,True,False
+720575940603637438,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940603832288,Experiment 3 pilot odor_250,right,,,"acetylcholine, sNPF",right,ORN_DA2,,"acetylcholine, sNPF",False,True,False,False
+720575940604122982,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-ED2_a,wind_gravity,,False,True,True,False
+720575940604737708,Experiment 3 DNa02 readouts; experiments/decision_flip_test.py hardcoded DNa02 readouts,right,,,,right,DNa02,,acetylcholine,False,True,False,True
+720575940604753437,Experiment 3 pilot jo_300,left,JO-CL,,,left,JO-CL,wind_gravity,,False,False,True,False
+720575940605530302,Experiment 3 pilot jo_300,left,JO-EV,,,left,JO-FD2,wind_gravity,,False,True,True,False
+720575940605598892,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940605800369,Experiment 3 pilot jo_300,left,JO-CA,,,left,JO-CA1,wind_gravity,,False,True,True,False
+720575940605919334,Experiment 3 pilot jo_300,left,JO-EDC,,,left,JO-ED2_b,wind_gravity,,False,True,True,False
+720575940606154370,Experiment 3 pilot jo_300,left,JO-EDC,,,left,JO-ED2_a,wind_gravity,,False,True,True,False
+720575940607140035,Experiment 3 pilot jo_300,left,JO-EV,,,left,JO-FV,wind_gravity,,False,True,True,False
+720575940607386307,Experiment 3 pilot jo_300,left,JO-CM,,,left,JO-EV1,wind_gravity,,False,True,True,False
+720575940607689394,Experiment 2 selected neurons; Experiment 3 selected neurons,left,cL22a,,,left,cL22a,,,False,False,False,False
+720575940607853833,Experiment 3 pilot jo_300,left,JO-EVP,,,left,JO-EV3,wind_gravity,,False,True,True,False
+720575940608742409,Experiment 3 pilot jo_300,left,JO-EV,,,left,JO-EV4,wind_gravity,,False,True,True,False
+720575940608784579,Experiment 3 pilot jo_300,left,JO-CA,,,left,JO-CA1,wind_gravity,,False,True,True,False
+720575940608884931,Experiment 3 pilot jo_300,left,JO-EDC,,,left,JO-EV3,wind_gravity,,False,True,True,False
+720575940608928324,Experiment 3 pilot odor_250,left,,,"acetylcholine, sNPF",left,ORN_DA2,,"acetylcholine, sNPF",False,True,False,False
+720575940609486690,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-ED2_a,wind_gravity,,False,True,True,False
+720575940609522461,Experiment 3 pilot jo_300,left,JO-EDP,,,left,JO-ED2_a,wind_gravity,,False,True,True,False
+720575940609541917,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-ED2_b,wind_gravity,,False,True,True,False
+720575940609633378,Experiment 3 pilot odor_250,right,,,"acetylcholine, sNPF",right,ORN_DA2,,"acetylcholine, sNPF",False,True,False,False
+720575940610018266,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-ED2_a,wind_gravity,,False,True,True,False
+720575940610079857,Experiment 3 pilot jo_300,left,JO-CA,,,left,JO-CA2,wind_gravity,,False,True,True,False
+720575940610261346,Experiment 3 pilot jo_300,left,JO-EDP,,,left,JO-ED2_a,wind_gravity,,False,True,True,False
+720575940610522009,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940610759634,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV2,wind_gravity,,False,True,True,False
+720575940611061526,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-ED2_c,wind_gravity,,False,True,True,False
+720575940611088563,Experiment 3 pilot jo_300,left,JO-EVP,,,left,JO-FD2,wind_gravity,,False,True,True,False
+720575940611134833,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940611164770,Experiment 2 selected neurons; Experiment 3 selected neurons,right,CB0226,,,right,CB0226,,,False,False,False,False
+720575940611273395,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-ED2_c,wind_gravity,,False,True,True,False
+720575940611684787,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-ED2_c,wind_gravity,,False,True,True,False
+720575940611735514,Experiment 3 selected neurons,left,DNa11,,,left,DNa11,,,False,False,False,False
+720575940611783464,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV3,wind_gravity,,False,True,True,False
+720575940611875570,code/benchmark.py hardcoded Experiment 2/3 inputs,left,LB3,sugar/water,,left,LB3,sugar/water,,False,False,False,False
+720575940612019442,Experiment 3 pilot odor_250,left,,,"acetylcholine, sNPF",left,ORN_DA2,,"acetylcholine, sNPF",False,True,False,False
+720575940612036837,Experiment 2 selected neurons; Experiment 3 selected neurons,left,DNg96,,,left,DNg96,,,False,False,False,False
+720575940612093351,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940612307478,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV2,wind_gravity,,False,True,True,False
+720575940612323025,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940612380723,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940612498129,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940612518055,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940612580977,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940612670570,code/benchmark.py hardcoded Experiment 2/3 inputs,left,LB3,sugar/water,,left,LB3,sugar/water,,False,False,False,False
+720575940612773374,Experiment 3 pilot jo_300,left,JO-EVP,,,left,JO-EV3,wind_gravity,,False,True,True,False
+720575940612960552,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV2,wind_gravity,,False,True,True,False
+720575940612968421,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940612972328,Experiment 3 pilot odor_250,right,,,"acetylcholine, sNPF",right,ORN_DA2,,"acetylcholine, sNPF",False,True,False,False
+720575940613221928,Experiment 3 pilot jo_300,left,JO-EVP,,,left,JO-FD2,wind_gravity,,False,True,True,False
+720575940613256863,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940613260959,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940613347299,Experiment 2 selected neurons; Experiment 3 selected neurons,right,DNge042,,,right,DNge042,,,False,False,False,False
+720575940613609484,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940613626521,Experiment 3 selected neurons,right,CB0397,,,right,CB0397,,,False,False,False,False
+720575940613638041,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940613641915,Experiment 3 pilot jo_300,left,JO-EDP,,,left,JO-ED2_a,wind_gravity,,False,True,True,False
+720575940613671330,Experiment 3 pilot odor_250,right,,,"acetylcholine, sNPF",right,ORN_DA2,,"acetylcholine, sNPF",False,True,False,False
+720575940613971485,Experiment 3 pilot jo_300,left,JO-CL,,,left,JO-CL,wind_gravity,,False,False,True,False
+720575940614035485,Experiment 3 pilot jo_300,left,JO-CM,,,left,JO-CL,wind_gravity,,False,True,True,False
+720575940614060829,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-ED1,wind_gravity,,False,True,True,False
+720575940614188149,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV5,wind_gravity,,False,True,True,False
+720575940614351477,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV3,wind_gravity,,False,True,True,False
+720575940614427195,Experiment 3 pilot jo_300,left,JO-CA,,,left,JO-CA2,wind_gravity,,False,True,True,False
+720575940614572742,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940614582946,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940614835362,Experiment 3 pilot jo_300,left,JO-CL,,,left,JO-CL,wind_gravity,,False,False,True,False
+720575940614914107,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940615024543,Experiment 3 pilot jo_300,left,JO-EVP,,,left,JO-EV3,wind_gravity,,False,True,True,False
+720575940615053580,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940615127227,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940615232217,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940615272415,Experiment 3 pilot jo_300,left,JO-EV,,,left,JO-EV6,wind_gravity,,False,True,True,False
+720575940615427734,Experiment 3 pilot odor_250,right,,,"acetylcholine, sNPF",right,ORN_DA2,,"acetylcholine, sNPF",False,True,False,False
+720575940615462587,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940615469785,Experiment 3 pilot jo_300,left,JO-EDP,,,left,JO-ED2_b,wind_gravity,,False,True,True,False
+720575940615573597,Experiment 3 pilot jo_300,left,JO-EVL,,,left,JO-EV1,wind_gravity,,False,True,True,False
+720575940615575007,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940615590843,Experiment 3 pilot jo_300,left,JO-EV,,,left,JO-mz,wind_gravity,,False,True,True,False
+720575940615809349,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV2,wind_gravity,,False,True,True,False
+720575940615848788,Experiment 3 pilot jo_300,left,JO-EVL,,,left,JO-EV1,wind_gravity,,False,True,True,False
+720575940615923131,Experiment 3 pilot odor_250,right,,,"acetylcholine, sNPF",right,ORN_DA2,,"acetylcholine, sNPF",False,True,False,False
+720575940615972027,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-ED1,wind_gravity,,False,True,True,False
+720575940615976891,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV2,wind_gravity,,False,True,True,False
+720575940615986459,Experiment 3 pilot jo_300,left,JO-EVP,,,left,JO-EV3,wind_gravity,,False,True,True,False
+720575940616040587,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-ED2_a,wind_gravity,,False,True,True,False
+720575940616066705,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940616095318,Experiment 3 pilot odor_250,right,,,"acetylcholine, sNPF",right,ORN_DA2,,"acetylcholine, sNPF",False,True,False,False
+720575940616501787,Experiment 3 pilot jo_300,left,JO-CA,,,left,JO-CA1,wind_gravity,,False,True,True,False
+720575940616536209,Experiment 3 pilot odor_250,right,,,"acetylcholine, sNPF",right,ORN_DA2,,"acetylcholine, sNPF",False,True,False,False
+720575940616589878,Experiment 3 pilot jo_300,left,JO-EDP,,,left,JO-ED2_a,wind_gravity,,False,True,True,False
+720575940616655989,Experiment 3 pilot jo_300,left,JO-EDC,,,left,JO-EV6,wind_gravity,,False,True,True,False
+720575940616713355,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940616885538,code/benchmark.py hardcoded Experiment 2/3 inputs,left,LB3,sugar/water,,left,LB3,sugar/water,,False,False,False,False
+720575940616951124,Experiment 3 pilot jo_300,left,JO-EDP,,,left,JO-EV1,wind_gravity,,False,True,True,False
+720575940617000768,code/benchmark.py hardcoded Experiment 2/3 inputs,left,LB3,sugar/water,,left,LB3,sugar/water,,False,False,False,False
+720575940617026260,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940617156445,Experiment 3 pilot jo_300,left,JO-CA,,,left,JO-CA1,wind_gravity,,False,True,True,False
+720575940617176321,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940617212134,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV5,wind_gravity,,False,True,True,False
+720575940617266722,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940617348379,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940617434086,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV2,wind_gravity,,False,True,True,False
+720575940617811013,Experiment 3 pilot jo_300,left,JO-EVP,,,left,JO-EV3,wind_gravity,,False,True,True,False
+720575940617937543,code/benchmark.py hardcoded Experiment 2/3 inputs,left,LB3,sugar/water,,left,LB3,sugar/water,,False,False,False,False
+720575940618002644,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940618130334,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV5,wind_gravity,,False,True,True,False
+720575940618135109,Experiment 3 pilot jo_300,left,JO-CA,,,left,JO-CA2,wind_gravity,,False,True,True,False
+720575940618234704,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940618234715,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940618266459,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940618267227,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940618275520,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940618312606,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940618467195,Experiment 3 pilot jo_300,left,JO-EVP,,,left,JO-EV3,wind_gravity,,False,True,True,False
+720575940618599872,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-ED2_c,wind_gravity,,False,True,True,False
+720575940618676440,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940618684481,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-ED1,wind_gravity,,False,True,True,False
+720575940618696989,Experiment 2 selected neurons; Experiment 3 selected neurons,left,CB0964,,,left,CB0964,,,False,False,False,False
+720575940618709158,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940618723749,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940618807105,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940618901424,Experiment 3 pilot jo_300,left,JO-CM,,,left,JO-CL,wind_gravity,,False,True,True,False
+720575940618941037,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-ED2_a,wind_gravity,,False,True,True,False
+720575940618946901,Experiment 3 pilot odor_250,left,,,"acetylcholine, sNPF",left,ORN_DA2,,"acetylcholine, sNPF",False,True,False,False
+720575940619083349,Experiment 3 pilot jo_300,left,JO-EVL,,,left,JO-EV1,wind_gravity,,False,True,True,False
+720575940619176094,Experiment 2 selected neurons; Experiment 3 selected neurons,left,CB0251,,,left,CB0251,,,False,False,False,False
+720575940619341105,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV3,wind_gravity,,False,True,True,False
+720575940619397542,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940619479979,Experiment 3 pilot jo_300,left,JO-EDP,,,left,JO-ED2_a,wind_gravity,,False,True,True,False
+720575940619539182,Experiment 3 pilot odor_250,left,,,"acetylcholine, sNPF",left,ORN_DA2,,"acetylcholine, sNPF",False,True,False,False
+720575940619663239,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-EV1,wind_gravity,,False,True,True,False
+720575940619729835,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-ED1,wind_gravity,,False,True,True,False
+720575940619869120,Experiment 3 pilot jo_300,left,JO-EV,,,left,JO-mz,wind_gravity,,False,True,True,False
+720575940619932654,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-ED2_c,wind_gravity,,False,True,True,False
+720575940620055905,Experiment 3 pilot odor_250,left,,,"acetylcholine, sNPF",left,ORN_DA2,,"acetylcholine, sNPF",False,True,False,False
+720575940620249734,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV2,wind_gravity,,False,True,True,False
+720575940620257345,Experiment 3 pilot jo_300,left,JO-EV,,,left,JO-mz,wind_gravity,,False,True,True,False
+720575940620274085,Experiment 2 selected neurons; Experiment 3 selected neurons,left,CB0055,,,left,CB0055,,,False,False,False,False
+720575940620300308,Experiment 3 selected neurons,right,DNg97,,,right,DNg97,,,False,False,False,False
+720575940620314221,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940620314612,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940620382889,Experiment 3 pilot jo_300,left,JO-EV,,,left,JO-CM,wind_gravity,,False,True,True,False
+720575940620410177,Experiment 3 pilot jo_300,left,JO-EV,,,left,JO-EV6,wind_gravity,,False,True,True,False
+720575940620444654,Experiment 3 pilot jo_300,left,JO-EVP,,,left,JO-EV3,wind_gravity,,False,True,True,False
+720575940620543110,Experiment 3 pilot jo_300,left,JO-EDC,,,left,JO-ED2_b,wind_gravity,,False,True,True,False
+720575940620673985,Experiment 2 selected neurons; Experiment 3 selected neurons,right,CB0821,,,right,CB0821,,,False,False,False,False
+720575940620731380,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940620795728,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940620903551,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940620919578,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-ED1,wind_gravity,,False,True,True,False
+720575940620940276,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV5,wind_gravity,,False,True,True,False
+720575940621010352,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV3,wind_gravity,,False,True,True,False
+720575940621033477,Experiment 3 pilot jo_300,left,JO-EVL,,,left,JO-EV1,wind_gravity,,False,True,True,False
+720575940621092534,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV2,wind_gravity,,False,True,True,False
+720575940621106102,Experiment 3 pilot odor_250,left,,,"acetylcholine, sNPF",left,ORN_DA2,,"acetylcholine, sNPF",False,True,False,False
+720575940621145821,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940621218729,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-ED2_c,wind_gravity,,False,True,True,False
+720575940621218985,Experiment 3 pilot jo_300,left,JO-EDP,,,left,JO-ED2_a,wind_gravity,,False,True,True,False
+720575940621397417,Experiment 3 pilot jo_300,left,JO-EVL,,,left,JO-EV1,wind_gravity,,False,True,True,False
+720575940621442224,Experiment 3 pilot jo_300,left,JO-EVP,,,left,JO-EV3,wind_gravity,,False,True,True,False
+720575940621502051,code/benchmark.py hardcoded Experiment 2/3 inputs,left,LB3,sugar/water,,left,LB3,sugar/water,,False,False,False,False
+720575940621522458,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940621625597,Experiment 3 pilot jo_300,left,JO-EVL,,,left,JO-EV1,wind_gravity,,False,True,True,False
+720575940621729757,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV5,wind_gravity,,False,True,True,False
+720575940621753579,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940621754367,code/benchmark.py hardcoded Experiment 2/3 inputs,left,LB3,sugar/water,,left,LB3,sugar/water,,False,False,False,False
+720575940621771041,Experiment 2 selected neurons; Experiment 3 selected neurons,left,CB0438,,,left,CB0438,,,False,False,False,False
+720575940621776410,Experiment 3 pilot jo_300,left,JO-EVL,,,left,JO-EV1,wind_gravity,,False,True,True,False
+720575940621815690,Experiment 3 pilot jo_300,left,JO-EVL,,,left,JO-EV1,wind_gravity,,False,True,True,False
+720575940621870618,Experiment 3 pilot jo_300,left,JO-EV,,,left,JO-CM,wind_gravity,,False,True,True,False
+720575940622108001,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940622199977,Experiment 3 pilot jo_300,left,JO-EVP,,,left,JO-EV3,wind_gravity,,False,True,True,False
+720575940622234211,Experiment 3 pilot jo_300,left,JO-EVL,,,left,JO-EV1,wind_gravity,,False,True,True,False
+720575940622271684,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-ED1,wind_gravity,,False,True,True,False
+720575940622283912,Experiment 3 pilot jo_300,left,JO-EVL,,,left,JO-EV1,wind_gravity,,False,True,True,False
+720575940622330582,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940622344170,Experiment 3 pilot jo_300,left,JO-EV,,,left,JO-CM,wind_gravity,,False,True,True,False
+720575940622361270,Experiment 3 selected neurons,left,CB0901,,,left,CB0901,eye_motor_neuron,,False,False,True,False
+720575940622419165,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV2,wind_gravity,,False,True,True,False
+720575940622449388,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV5,wind_gravity,,False,True,True,False
+720575940622531767,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940622553420,Experiment 3 pilot odor_250,right,,,"acetylcholine, sNPF",right,ORN_DA2,,"acetylcholine, sNPF",False,True,False,False
+720575940622635817,Experiment 3 pilot jo_300,left,JO-EVL,,,left,JO-EV1,wind_gravity,,False,True,True,False
+720575940622638276,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-ED1,wind_gravity,,False,True,True,False
+720575940622713578,Experiment 3 pilot odor_250,right,,,"acetylcholine, sNPF",right,ORN_DA2,,"acetylcholine, sNPF",False,True,False,False
+720575940622810153,Experiment 2 selected neurons; Experiment 3 selected neurons,left,,,,left,MN10,ingestion_motor_neuron,,False,True,True,False
+720575940622937528,Experiment 3 pilot jo_300,left,JO-EDC,,,left,JO-ED2_b,wind_gravity,,False,True,True,False
+720575940622939836,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940623108134,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV2,wind_gravity,,False,True,True,False
+720575940623298559,Experiment 3 pilot jo_300,left,JO-EV,,,left,JO-CM,wind_gravity,,False,True,True,False
+720575940623312828,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-ED2_a,wind_gravity,,False,True,True,False
+720575940623399059,Experiment 3 pilot jo_300,left,JO-CL,,,left,JO-CL,wind_gravity,,False,False,True,False
+720575940623437547,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV2,wind_gravity,,False,True,True,False
+720575940623455239,Experiment 3 selected neurons,left,CB0527,,,left,CB0527,,,False,False,False,False
+720575940623478115,Experiment 2 selected neurons; Experiment 3 selected neurons,left,CB0009,,,left,CB0009,,,False,False,False,False
+720575940623897096,Experiment 3 pilot jo_300,left,JO-EVL,,,left,JO-EV1,wind_gravity,,False,True,True,False
+720575940624017251,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940624111763,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940624211470,Experiment 3 pilot odor_250,right,,,"acetylcholine, sNPF",right,ORN_DA2,,"acetylcholine, sNPF",False,True,False,False
+720575940624310857,Experiment 2 selected neurons; Experiment 3 selected neurons,right,CB0117,,,right,CB0117,,,False,False,False,False
+720575940624546062,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV2,wind_gravity,,False,True,True,False
+720575940624686268,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV2,wind_gravity,,False,True,True,False
+720575940624790781,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940624799290,Experiment 3 pilot jo_300,left,JO-EDC,,,left,JO-ED2_b,wind_gravity,,False,True,True,False
+720575940624856762,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940624915230,Experiment 3 pilot jo_300,left,JO-EVP,,,left,JO-EV3,wind_gravity,,False,True,True,False
+720575940624963786,code/benchmark.py hardcoded Experiment 2/3 inputs,left,LB3,sugar/water,,left,LB3,sugar/water,,False,False,False,False
+720575940624981436,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV5,wind_gravity,,False,True,True,False
+720575940624986919,Experiment 3 selected neurons,left,DNa06,,,left,DNa06,,,False,False,False,False
+720575940625038090,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940625054647,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV3,wind_gravity,,False,True,True,False
+720575940625559358,Experiment 3 pilot jo_300,left,JO-EVP,,,left,JO-EV3,wind_gravity,,False,True,True,False
+720575940625605905,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV3,wind_gravity,,False,True,True,False
+720575940625626000,Experiment 3 pilot jo_300,left,JO-CM,,,left,JO-CM,wind_gravity,,False,False,True,False
+720575940625797617,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-ED1,wind_gravity,,False,True,True,False
+720575940625841351,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940625845447,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940625906702,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940625909962,Experiment 3 pilot jo_300,left,JO-CA,,,left,JO-CA1,wind_gravity,,False,True,True,False
+720575940625932421,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940625934973,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940625962568,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-ED2_b,wind_gravity,,False,True,True,False
+720575940625991043,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940626042149,Experiment 3 pilot jo_300,left,JO-EV,,,left,JO-EV4,wind_gravity,,False,True,True,False
+720575940626135548,Experiment 3 pilot jo_300,left,JO-CL,,,left,JO-CL,wind_gravity,,False,False,True,False
+720575940626148354,Experiment 3 pilot jo_300,left,JO-EVL,,,left,JO-EV1,wind_gravity,,False,True,True,False
+720575940626241369,Experiment 3 pilot jo_300,left,JO-CA,,,left,JO-CA2,wind_gravity,,False,True,True,False
+720575940626309438,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-ED2_a,wind_gravity,,False,True,True,False
+720575940626357586,Experiment 3 pilot odor_250,left,,,"acetylcholine, sNPF",left,ORN_DA2,,"acetylcholine, sNPF",False,True,False,False
+720575940626540821,Experiment 3 pilot jo_300,left,JO-EVL,,,left,JO-EV1,wind_gravity,,False,True,True,False
+720575940626553596,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940626565455,Experiment 3 pilot jo_300,left,JO-EDC,,,left,JO-ED2_b,wind_gravity,,False,True,True,False
+720575940626605200,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940626626895,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940626666066,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-EV1,wind_gravity,,False,True,True,False
+720575940626719101,Experiment 3 pilot jo_300,left,JO-CA,,,left,JO-CA2,wind_gravity,,False,True,True,False
+720575940626795909,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV5,wind_gravity,,False,True,True,False
+720575940626916936,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940627049731,Experiment 3 pilot jo_300,left,JO-EVL,,,left,JO-EV1,wind_gravity,,False,True,True,False
+720575940627099338,Experiment 2 selected neurons; Experiment 3 selected neurons,left,DNge062,,,left,DNge062,,,False,False,False,False
+720575940627104649,Experiment 3 pilot jo_300,left,JO-EVP,,,left,JO-EV3,wind_gravity,,False,True,True,False
+720575940627107271,Experiment 2 selected neurons; Experiment 3 selected neurons,left,,pharyngeal_nerve_sensory_group2,,left,ENS2,,,False,True,True,False
+720575940627109991,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-ED2_c,wind_gravity,,False,True,True,False
+720575940627282279,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-EV1,wind_gravity,,False,True,True,False
+720575940627314088,Experiment 3 pilot jo_300,left,JO-EVP,,,left,JO-EV3,wind_gravity,,False,True,True,False
+720575940627318696,Experiment 3 pilot odor_250,left,,,"acetylcholine, sNPF",left,ORN_DA2,,"acetylcholine, sNPF",False,True,False,False
+720575940627379333,Experiment 3 pilot jo_300,left,JO-EV,,,left,JO-mz,wind_gravity,,False,True,True,False
+720575940627383685,Experiment 2 selected neurons; Experiment 3 selected neurons,left,CB0248,,,left,CB0248,,,False,False,False,False
+720575940627519107,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940627585688,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV2,wind_gravity,,False,True,True,False
+720575940627652358,Experiment 3 frozen input; Experiment 3 pilot jo_300; Experiment 3 pilot lc4_200; Experiment 3 pilot odor_250; Experiment 3 pilot p9_0; Experiment 3 pilot p9_150; Experiment 3 pilot p9_180; Experiment 3 pilot p9_200; Experiment 3 pilot p9_220; Experiment 3 pilot p9_250; Experiment 3 pilot p9_300; code/benchmark.py hardcoded Experiment 2/3 inputs,right,,,,right,DNp09,,acetylcholine,False,True,False,True
+720575940627751567,Experiment 3 pilot jo_300,left,JO-CL,,,left,JO-CL,wind_gravity,,False,False,True,False
+720575940627805096,Experiment 3 pilot odor_250,right,,,"acetylcholine, sNPF",right,ORN_DA2,,"acetylcholine, sNPF",False,True,False,False
+720575940627941431,Experiment 3 pilot jo_300,left,JO-EDC,,,left,JO-ED2_b,wind_gravity,,False,True,True,False
+720575940627977457,Experiment 3 pilot jo_300,left,JO-EDC,,,left,JO-ED2_b,wind_gravity,,False,True,True,False
+720575940628064260,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940628081541,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940628086607,Experiment 3 pilot odor_250,left,,,"acetylcholine, sNPF",left,ORN_DA2,,"acetylcholine, sNPF",False,True,False,False
+720575940628101126,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-ED1,wind_gravity,,False,True,True,False
+720575940628160617,Experiment 3 pilot jo_300,left,JO-EDC,,,left,JO-ED2_a,wind_gravity,,False,True,True,False
+720575940628192055,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV5,wind_gravity,,False,True,True,False
+720575940628258715,Experiment 3 pilot jo_300,left,JO-EVL,,,left,JO-EV1,wind_gravity,,False,True,True,False
+720575940628380827,Experiment 3 pilot odor_250,right,,,"acetylcholine, sNPF",right,ORN_DA2,,"acetylcholine, sNPF",False,True,False,False
+720575940628419527,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940628444667,Experiment 3 pilot jo_300,left,JO-EDP,,,left,JO-ED2_a,wind_gravity,,False,True,True,False
+720575940628454522,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940628462340,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940628518400,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940628598121,Experiment 2 selected neurons; Experiment 3 selected neurons,left,,,,left,CB4055,,,False,True,False,False
+720575940628599895,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940628606713,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940628699560,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940628853239,code/benchmark.py hardcoded Experiment 2/3 inputs,left,LB3,sugar/water,,left,LB3,sugar/water,,False,False,False,False
+720575940628891863,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940628903247,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-EV1,wind_gravity,,False,True,True,False
+720575940628978450,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-ED2_c,wind_gravity,,False,True,True,False
+720575940629022149,Experiment 3 pilot jo_300,left,JO-EVL,,,left,JO-EV1,wind_gravity,,False,True,True,False
+720575940629055721,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-EV1,wind_gravity,,False,True,True,False
+720575940629105658,Experiment 3 pilot jo_300,left,JO-CA,,,left,JO-CA1,wind_gravity,,False,True,True,False
+720575940629138959,Experiment 3 pilot jo_300,left,JO-CA,,,left,JO-CA1,wind_gravity,,False,True,True,False
+720575940629176663,code/benchmark.py hardcoded Experiment 2/3 inputs,left,LB3,sugar/water,,left,LB3,sugar/water,,False,False,False,False
+720575940629188251,Experiment 3 pilot jo_300,left,JO-EDC,,,left,JO-ED2_a,wind_gravity,,False,True,True,False
+720575940629296185,Experiment 3 pilot jo_300,left,JO-CA,,,left,JO-CA1,wind_gravity,,False,True,True,False
+720575940629327659,Experiment 3 DNa02 readouts; experiments/decision_flip_test.py hardcoded DNa02 readouts,left,,,,left,DNa02,,acetylcholine,False,True,False,True
+720575940629623351,Experiment 2 selected neurons; Experiment 3 selected neurons,left,CB0922,,,left,CB0922,,,False,False,False,False
+720575940629650997,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-ED2_a,wind_gravity,,False,True,True,False
+720575940629743063,Experiment 3 pilot jo_300,left,JO-EVL,,,left,JO-EV1,wind_gravity,,False,True,True,False
+720575940629753807,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940629810748,Experiment 2 selected neurons; Experiment 3 selected neurons,right,CB0871,,,right,CB0871,proboscis_motor_neuron,,False,False,True,False
+720575940629830508,Experiment 3 pilot odor_250,left,,,"acetylcholine, sNPF",left,ORN_DA2,,"acetylcholine, sNPF",False,True,False,False
+720575940629964591,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940629985900,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-ED2_a,wind_gravity,,False,True,True,False
+720575940630020111,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV2,wind_gravity,,False,True,True,False
+720575940630059847,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV5,wind_gravity,,False,True,True,False
+720575940630070343,Experiment 3 pilot jo_300,left,JO-CM,,,left,JO-CL,wind_gravity,,False,True,True,False
+720575940630080071,Experiment 3 pilot jo_300,left,JO-EV,,,left,JO-EV6,wind_gravity,,False,True,True,False
+720575940630122015,Experiment 3 pilot jo_300,left,JO-EVL,,,left,JO-EV1,wind_gravity,,False,True,True,False
+720575940630154660,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940630202624,Experiment 3 pilot jo_300,left,JO-EVL,,,left,JO-EV1,wind_gravity,,False,True,True,False
+720575940630233916,code/benchmark.py hardcoded Experiment 2/3 inputs,left,LB3,sugar/water,,left,LB3,sugar/water,,False,False,False,False
+720575940630257772,Experiment 3 pilot odor_250,right,,,"acetylcholine, sNPF",right,ORN_DA2,,"acetylcholine, sNPF",False,True,False,False
+720575940630319671,Experiment 3 pilot jo_300,left,JO-CL,,,left,JO-CL,wind_gravity,,False,False,True,False
+720575940630484495,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940630544967,Experiment 3 pilot jo_300,left,JO-EVL,,,left,JO-EV1,wind_gravity,,False,True,True,False
+720575940630564179,Experiment 3 pilot jo_300,left,JO-EVL,,,left,JO-EV1,wind_gravity,,False,True,True,False
+720575940630797113,code/benchmark.py hardcoded Experiment 2/3 inputs,left,LB3,sugar/water,,left,LB3,sugar/water,,False,False,False,False
+720575940630820919,Experiment 2 selected neurons; Experiment 3 selected neurons,right,CB0855,,,right,CB0855,,,False,False,False,False
+720575940630834683,Experiment 3 pilot jo_300,left,JO-EV,,,left,JO-CM,wind_gravity,,False,True,True,False
+720575940630851036,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940630868793,Experiment 2 selected neurons; Experiment 3 selected neurons,right,CB0700,,,right,CB0700,ingestion_motor_neuron,,False,False,True,False
+720575940630931999,Experiment 2 selected neurons; Experiment 3 selected neurons,right,,,,right,PS279,,,False,True,False,False
+720575940630992557,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-ED1,wind_gravity,,False,True,True,False
+720575940630998339,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940631032657,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940631283512,Experiment 3 selected neurons,right,CB0556,,,right,CB0556,,,False,False,False,False
+720575940631338271,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940631467591,Experiment 3 pilot odor_250,right,,,"acetylcholine, sNPF",right,ORN_DA2,,"acetylcholine, sNPF",False,True,False,False
+720575940631662648,Experiment 2 selected neurons; Experiment 3 selected neurons,right,DNge106,,,right,DNge106,,,False,False,False,False
+720575940631866508,Experiment 3 pilot jo_300,left,JO-EVP,,,left,JO-EV3,wind_gravity,,False,True,True,False
+720575940631924584,Experiment 3 selected neurons,left,CB0397,,,left,CB0397,,,False,False,False,False
+720575940632041043,Experiment 3 pilot odor_250,left,,,"acetylcholine, sNPF",left,ORN_DA2,,"acetylcholine, sNPF",False,True,False,False
+720575940632042148,Experiment 3 selected neurons,left,CB0584,,,left,CB0584,,,False,False,False,False
+720575940632128031,Experiment 3 pilot jo_300,left,JO-EV,,,left,JO-EV6,wind_gravity,,False,True,True,False
+720575940632175268,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV5,wind_gravity,,False,True,True,False
+720575940632190765,Experiment 3 pilot odor_250,left,,,"acetylcholine, sNPF",left,ORN_DA2,,"acetylcholine, sNPF",False,True,False,False
+720575940632307527,Experiment 3 pilot jo_300,left,JO-EV,,,left,JO-EV4,wind_gravity,,False,True,True,False
+720575940632365905,Experiment 2 selected neurons; Experiment 3 selected neurons,left,CB0051,,,left,CB0051,,,False,False,False,False
+720575940632425919,code/benchmark.py hardcoded Experiment 2/3 inputs,left,LB3,sugar/water,,left,LB3,sugar/water,,False,False,False,False
+720575940632449619,Experiment 3 pilot jo_300,left,JO-EV,,,left,JO-EV4,wind_gravity,,False,True,True,False
+720575940632475449,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940632602532,Experiment 2 selected neurons; Experiment 3 selected neurons,left,CB0246,,,left,CB0246,,,False,False,False,False
+720575940632715234,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940632767383,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV2,wind_gravity,,False,True,True,False
+720575940632769180,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940632889389,code/benchmark.py hardcoded Experiment 2/3 inputs,left,LB3,sugar/water,,left,LB3,sugar/water,,False,False,False,False
+720575940633013355,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940633031085,Experiment 3 pilot odor_250,right,,,"acetylcholine, sNPF",right,ORN_DA2,,"acetylcholine, sNPF",False,True,False,False
+720575940633058989,Experiment 3 pilot jo_300,left,JO-EVP,,,left,JO-EV3,wind_gravity,,False,True,True,False
+720575940633143833,code/benchmark.py hardcoded Experiment 2/3 inputs,left,LB3,sugar/water,,left,LB3,sugar/water,,False,False,False,False
+720575940633153375,Experiment 3 pilot jo_300,left,JO-EVL,,,left,JO-EV1,wind_gravity,,False,True,True,False
+720575940633218863,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940633316563,Experiment 2 selected neurons; Experiment 3 selected neurons,left,CB0226,,,left,CB0226,,,False,False,False,False
+720575940633443353,Experiment 3 pilot jo_300,left,JO-CM,,,left,JO-CM,wind_gravity,,False,False,True,False
+720575940633553820,Experiment 3 pilot jo_300,left,JO-EVL,,,left,JO-EV1,wind_gravity,,False,True,True,False
+720575940633580384,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940633901395,Experiment 3 selected neurons,right,CB0584,,,right,CB0584,,,False,False,False,False
+720575940634020508,Experiment 3 pilot jo_300,left,JO-EV,,,left,JO-FD2,wind_gravity,,False,True,True,False
+720575940634073183,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV2,wind_gravity,,False,True,True,False
+720575940634512992,Experiment 3 pilot jo_300,left,JO-CM,,,left,JO-CM,wind_gravity,,False,False,True,False
+720575940634517856,Experiment 3 pilot lc4_200,left,,,acetylcholine,left,LC4,,acetylcholine,False,True,False,False
+720575940634634606,Experiment 3 pilot jo_300,left,JO-EDP,,,left,JO-ED2_a,wind_gravity,,False,True,True,False
+720575940634820703,Experiment 3 pilot jo_300,left,JO-EV,,,left,JO-EV6,wind_gravity,,False,True,True,False
+720575940634891700,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV5,wind_gravity,,False,True,True,False
+720575940634955188,Experiment 3 pilot odor_250,left,,,"acetylcholine, sNPF",left,ORN_DA2,,"acetylcholine, sNPF",False,True,False,False
+720575940635058612,Experiment 3 pilot jo_300,left,JO-CM,,,left,JO-CM,wind_gravity,,False,False,True,False
+720575940635179871,Experiment 2 selected neurons; Experiment 3 selected neurons,left,DNg103,,,left,DNg103,,,False,False,False,False
+720575940635696279,Experiment 2 selected neurons; Experiment 3 selected neurons,left,CB0704,,,left,CB0704,,,False,False,False,False
+720575940635835967,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940635872101,Experiment 3 frozen input; Experiment 3 pilot jo_300; Experiment 3 pilot lc4_200; Experiment 3 pilot odor_250; Experiment 3 pilot p9_0; Experiment 3 pilot p9_150; Experiment 3 pilot p9_180; Experiment 3 pilot p9_200; Experiment 3 pilot p9_220; Experiment 3 pilot p9_250; Experiment 3 pilot p9_300; code/benchmark.py hardcoded Experiment 2/3 inputs,left,,,,left,DNp09,,acetylcholine,False,True,False,True
+720575940636137591,Experiment 3 pilot jo_300,left,JO-CA,,,left,JO-CA2,wind_gravity,,False,True,True,False
+720575940636335735,Experiment 3 pilot jo_300,left,JO-EVP,,,left,JO-EV3,wind_gravity,,False,True,True,False
+720575940636559534,Experiment 3 pilot jo_300,left,JO-CA,,,left,JO-CA2,wind_gravity,,False,True,True,False
+720575940636957006,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940637012196,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV5,wind_gravity,,False,True,True,False
+720575940637054835,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-ED1,wind_gravity,,False,True,True,False
+720575940637084762,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-ED1,wind_gravity,,False,True,True,False
+720575940637144944,Experiment 2 selected neurons; Experiment 3 selected neurons,left,CB0190,,,left,CB0190,,,False,False,False,False
+720575940637243504,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV5,wind_gravity,,False,True,True,False
+720575940637410869,Experiment 3 pilot jo_300,left,JO-EVL,,,left,JO-EV1,wind_gravity,,False,True,True,False
+720575940637568838,code/benchmark.py hardcoded Experiment 2/3 inputs,left,LB3,sugar/water,,left,LB3,sugar/water,,False,False,False,False
+720575940637632419,Experiment 3 pilot jo_300,left,JO-CM,,,left,JO-CM,wind_gravity,,False,False,True,False
+720575940638202345,code/benchmark.py hardcoded Experiment 2/3 inputs,left,LB3,sugar/water,,left,LB3,sugar/water,,False,False,False,False
+720575940638202852,Experiment 3 pilot odor_250,left,,,acetylcholine,left,ORN_VA1d,pheromone,acetylcholine,False,True,True,False
+720575940638664437,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-CM,wind_gravity,,False,True,True,False
+720575940638681845,Experiment 3 pilot jo_300,left,JO-EVL,,,left,JO-EV1,wind_gravity,,False,True,True,False
+720575940639082062,Experiment 3 pilot jo_300,left,JO-CL,,,left,JO-CL,wind_gravity,,False,False,True,False
+720575940639198653,code/benchmark.py hardcoded Experiment 2/3 inputs,left,LB3,sugar/water,,left,LB3,sugar/water,,False,False,False,False
+720575940639259967,code/benchmark.py hardcoded Experiment 2/3 inputs,left,LB3,sugar/water,,left,LB3,sugar/water,,False,False,False,False
+720575940639296189,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV3,wind_gravity,,False,True,True,False
+720575940639332736,code/benchmark.py hardcoded Experiment 2/3 inputs,left,LB3,sugar/water,,left,LB3,sugar/water,,False,False,False,False
+720575940639339392,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV2,wind_gravity,,False,True,True,False
+720575940639785379,Experiment 2 selected neurons; Experiment 3 selected neurons,left,CB0421,,,left,CB0421,,,False,False,False,False
+720575940639817947,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940640649691,code/benchmark.py hardcoded Experiment 2/3 inputs,left,LB3,sugar/water,,left,LB3,sugar/water,,False,False,False,False
+720575940640753267,Experiment 3 pilot jo_300,left,JO-EDP,,,left,JO-EV6,wind_gravity,,False,True,True,False
+720575940641213824,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940641372661,Experiment 3 pilot jo_300,left,JO-CA,,,left,JO-CA1,wind_gravity,,False,True,True,False
+720575940641403021,Experiment 3 pilot odor_250,left,,,"acetylcholine, sNPF",left,ORN_DA2,,"acetylcholine, sNPF",False,True,False,False
+720575940641921421,Experiment 3 pilot jo_300,left,JO-EDC,,,left,JO-ED2_b,wind_gravity,,False,True,True,False
+720575940643867296,Experiment 2 selected neurons; Experiment 3 selected neurons,left,,,,center,CB4058,,,True,True,False,False
+720575940644036644,Experiment 3 pilot jo_300,left,JO-EVL,,,left,JO-EV1,wind_gravity,,False,True,True,False
+720575940645106376,Experiment 3 pilot jo_300,left,JO-EV,,,left,JO-EV4,wind_gravity,,False,True,True,False
+720575940645466500,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV2,wind_gravity,,False,True,True,False
+720575940645821316,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940646927668,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-CM,wind_gravity,,False,True,True,False
+720575940646929204,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-EV6,wind_gravity,,False,True,True,False
+720575940650244342,Experiment 3 pilot jo_300,left,JO-EDP,,,left,JO-ED2_a,wind_gravity,,False,True,True,False
+720575940652611745,Experiment 3 pilot lc4_200,right,,,acetylcholine,right,LC4,,acetylcholine,False,True,False,False
+720575940654069409,Experiment 3 pilot odor_250,left,,,"acetylcholine, sNPF",left,ORN_DA2,,"acetylcholine, sNPF",False,True,False,False
+720575940659131009,Experiment 3 pilot jo_300,left,JO-EDM,,,left,JO-ED1,wind_gravity,,False,True,True,False
+720575940659426177,Experiment 3 pilot jo_300,left,JO-EVM,,,left,JO-EV2,wind_gravity,,False,True,True,False

@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "trial_count": 744,
+  "applied_trial_count": 366,
+  "skipped_trial_count": 378,
+  "canonical_case_count": 17,
+  "canonical_cases_with_same_direction_flip": 17,
+  "same_direction_flip_count": 23,
+  "reverse_direction_flip_count": 2,
+  "left_to_right_count": 2,
+  "right_to_left_count": 23,
+  "identical_replay_flip_count": 0,
+  "unrelated_control_flip_count": 0,
+  "insensitive_control_flip_count": 0,
+  "stable_control_flip_count": 0,
+  "target_modification_failure_count": 0,
+  "decision_rule_unchanged": true
+}

@@ -1,0 +1,24 @@
+{
+  "status": "READY",
+  "verified_at": "2026-09-13T03:18:25.846528+00:00",
+  "checks": {
+    "Apple Silicon 原生环境": true,
+    "Brian2 import 成功": true,
+    "C++ standalone compile 成功": true,
+    "FlyWire v783 neuron data 成功加载": true,
+    "FlyWire v783 connectivity 成功加载": true,
+    "全脑模型初始化成功": true,
+    "0.1 s 全脑 simulation 成功": true,
+    "spike output 非空": true,
+    "spike parquet 可以正常读取": true,
+    "A1 完成": true,
+    "A2 完成": true,
+    "A1/A2 comparison 完成": true,
+    "perturbation run 完成": true,
+    "baseline vs perturbation comparison 完成": true,
+    "CSV/JSON 结果生成": true,
+    "两张图生成": true,
+    "reproduction script 成功": true,
+    "README 完成": true
+  }
+}

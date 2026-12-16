@@ -1,0 +1,7 @@
+experiment,status,old_result_reference,fixed_result_reference,choice_changed,dna02_counts_changed,flip_rate_changed,core_statistics_changed,rerun
+Exp3B,NOT AFFECTED,experiments/results/exp3b/boundary_scan.csv,not generated: initializer path was already unique,0,0,0,0,false
+Exp3C,NOT AFFECTED,experiments/results/exp3c/trial_summary.csv,not generated: initializer path was already unique,0,0,0,0,false
+Exp4,NOT AFFECTED,experiments/results/exp4/intervention_results.csv,not generated: initializer path was already unique,0,0,0,0,false
+Exp5,NOT AFFECTED,experiments/results/exp5/trial_summary.csv,not generated: initializer path was already unique,0,0,0,0,false
+Exp6,NOT AFFECTED,experiments/results/exp6/trial_summary.csv,not generated: all_rate_specs had six unique rate pairs,0,0,0,0,false
+Exp7,NOT AFFECTED,experiments/results/exp7/context_features.csv,not generated: all_specs reduced 18 contexts to four unique rate pairs,0,0,0,0,false

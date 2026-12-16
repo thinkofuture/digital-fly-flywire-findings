@@ -1,0 +1,27 @@
+{
+  "success": true,
+  "trial_count": 744,
+  "canonical_trial_count": 408,
+  "timing_window_trial_count": 108,
+  "script_sha256": "8797b30fa3d5a9773b58e54ffcfabe17cdce57685a99478bce4cb0c4396d6d35",
+  "verification": {
+    "success": true,
+    "trial_count": 744,
+    "applied_trial_count": 366,
+    "skipped_trial_count": 378,
+    "canonical_case_count": 17,
+    "canonical_cases_with_same_direction_flip": 17,
+    "same_direction_flip_count": 23,
+    "reverse_direction_flip_count": 2,
+    "left_to_right_count": 2,
+    "right_to_left_count": 23,
+    "identical_replay_flip_count": 0,
+    "unrelated_control_flip_count": 0,
+    "insensitive_control_flip_count": 0,
+    "stable_control_flip_count": 0,
+    "target_modification_failure_count": 0,
+    "decision_rule_unchanged": true
+  },
+  "elapsed_seconds": null,
+  "reanalysis_after_classification_rule_update": true
+}

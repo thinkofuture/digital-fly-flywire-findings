@@ -1,0 +1,90 @@
+{
+  "success": true,
+  "backend": "Brian2 Cython runtime CPU",
+  "annotation_version": "v3.1.0",
+  "connectivity_model": "FlyWire v783",
+  "decision_rule": "LEFT if L-R>=max(2,0.05*(L+R)); RIGHT if R-L>=max(2,0.05*(L+R)); else UNDECIDED",
+  "burn_in_ms": 100,
+  "snapshot_continuation_ms": 500,
+  "candidate_selection": {
+    "direct_per_dna_side": 25,
+    "second_hop_per_dna_side": 25,
+    "known_candidate_count": 20,
+    "random_control_count": 10,
+    "candidate_count_after_activation_eligibility": 113
+  },
+  "interventions": [
+    "silence_output",
+    "activation_one_spike"
+  ],
+  "activation_overdrive_mV": 0.5,
+  "margin_change_threshold": 2.0,
+  "micro_deltas_mV": [
+    -0.1,
+    0.1,
+    -0.01,
+    0.01,
+    -0.001,
+    0.001,
+    -0.0001,
+    0.0001
+  ],
+  "condition_specs": [
+    {
+      "condition_id": "near_223p5_180",
+      "condition_group": "near_boundary",
+      "left_input_hz": 223.5,
+      "right_input_hz": 180.0,
+      "baseline_seed": 792,
+      "expected_baseline_choice": "LEFT",
+      "exp3b_fixed_margin": -2
+    },
+    {
+      "condition_id": "near_227p5_190",
+      "condition_group": "near_boundary",
+      "left_input_hz": 227.5,
+      "right_input_hz": 190.0,
+      "baseline_seed": 783,
+      "expected_baseline_choice": "RIGHT",
+      "exp3b_fixed_margin": 2
+    },
+    {
+      "condition_id": "near_225p5_183",
+      "condition_group": "near_boundary",
+      "left_input_hz": 225.5,
+      "right_input_hz": 183.0,
+      "baseline_seed": 783,
+      "expected_baseline_choice": "RIGHT",
+      "exp3b_fixed_margin": 2
+    },
+    {
+      "condition_id": "stable_left_320_160",
+      "condition_group": "stable_left_control",
+      "left_input_hz": 320.0,
+      "right_input_hz": 160.0,
+      "baseline_seed": 783,
+      "expected_baseline_choice": "LEFT",
+      "exp3b_fixed_margin": -15
+    },
+    {
+      "condition_id": "stable_right_190_260",
+      "condition_group": "stable_right_control",
+      "left_input_hz": 190.0,
+      "right_input_hz": 260.0,
+      "baseline_seed": 783,
+      "expected_baseline_choice": "RIGHT",
+      "exp3b_fixed_margin": 31
+    }
+  ],
+  "verification": {
+    "success": true,
+    "candidate_count": 113,
+    "causal_trial_count": 1130,
+    "causal_choice_flip_count": 26,
+    "decision_sensitive_count": 88,
+    "micro_target_count": 10,
+    "micro_trial_count": 400,
+    "direct_threshold_rule_unchanged": true
+  },
+  "script_sha256": "c512da385966bd61e5e2a45ffb92a1ca6423066af3795ee1c00050c66defebf6"
+}

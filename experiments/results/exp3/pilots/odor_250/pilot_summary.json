@@ -1,0 +1,20 @@
+{
+  "choice": "LEFT",
+  "left_spikes": 21,
+  "right_spikes": 0,
+  "left_minus_right": 21,
+  "normalized_difference": 1.0,
+  "decision_time_ms": 500.0,
+  "trial_id": "baseline",
+  "neuron_index": -1,
+  "flywire_id": "",
+  "delta_v_mV": 0.0,
+  "actual_delta_v_mV": 0.0,
+  "direct_threshold_crossing": false,
+  "noise_seed": null,
+  "snapshot_voltage_mV": null,
+  "simulation_ms": 500,
+  "runtime_seconds": 1.9844680840615183,
+  "final_rng_digest": "3d1744422d3e3f0bcc284dff1d531131b3c65b4a89c2fac52e5ceacd2ef862b2",
+  "candidate": "odor_250"
+}

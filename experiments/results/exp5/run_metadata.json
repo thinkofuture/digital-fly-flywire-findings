@@ -1,0 +1,47 @@
+{
+  "success": true,
+  "backend": "Brian2 Cython runtime CPU",
+  "annotation_version": "v3.1.0",
+  "connectivity_model": "FlyWire v783",
+  "burn_in_ms": 100.0,
+  "snapshot_continuation_ms": 500.0,
+  "dt_ms": 0.1,
+  "condition_count": 5,
+  "candidate_count": 11,
+  "single_spike_delay_ms": [
+    0.1,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "multi_spike_counts": [
+    2,
+    3,
+    5
+  ],
+  "trial_count": 520,
+  "choice_flip_count": 17,
+  "minimal_effective_row_count": 17,
+  "direct_threshold_rule_unchanged": true,
+  "script_sha256": "5205dc80eb664cc3ced6b5aad3151320b3d0524ffa3436b70ecfdccd5b6b85f2",
+  "verification": {
+    "success": true,
+    "trial_count": 520,
+    "applied_trial_count": 520,
+    "skipped_trial_count": 0,
+    "single_spike_trial_count": 515,
+    "single_spike_flip_count": 17,
+    "timing_only_flip_count": 1,
+    "left_to_right_count": 0,
+    "right_to_left_count": 17,
+    "flip_count": 17,
+    "stable_control_flip_count": 0,
+    "insensitive_control_flip_count": 0,
+    "random_control_flip_count": 0,
+    "decision_sensitive_trial_count": 485,
+    "minimal_changed_spike_count": 1,
+    "direct_threshold_rule_unchanged": true,
+    "connectivity_unchanged": true,
+    "model_parameters_unchanged": true
+  }
+}

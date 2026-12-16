@@ -1,0 +1,124 @@
+{
+  "label": "A1",
+  "seed": 783,
+  "duration_s": 0.1,
+  "dt_ms": 0.1,
+  "neurons": 138639,
+  "connections": 15091983,
+  "openmp_threads": 0,
+  "initial_v_mV": -52,
+  "initial_g_mV": 0,
+  "input": "upstream sugar GRNs, 200 Hz, N=1 PoissonInput per target",
+  "target_flywire_ids": [
+    "720575940624963786",
+    "720575940630233916",
+    "720575940637568838",
+    "720575940638202345",
+    "720575940617000768",
+    "720575940630797113",
+    "720575940632889389",
+    "720575940621754367",
+    "720575940621502051",
+    "720575940640649691",
+    "720575940639332736",
+    "720575940616885538",
+    "720575940639198653",
+    "720575940639259967",
+    "720575940617937543",
+    "720575940632425919",
+    "720575940633143833",
+    "720575940612670570",
+    "720575940628853239",
+    "720575940629176663",
+    "720575940611875570"
+  ],
+  "perturbation": null,
+  "model_parameters": {
+    "v_0": "-52. mV",
+    "v_rst": "-52. mV",
+    "v_th": "-45. mV",
+    "t_mbr": "20. ms",
+    "tau": "5. ms",
+    "t_rfc": "2.2 ms",
+    "t_dly": "1.8 ms",
+    "w_syn": "275. uV",
+    "r_poi": "200. Hz",
+    "r_poi2": "0. Hz",
+    "f_poi": "250",
+    "eqs": "\ndv/dt = (v_0 - v + g) / t_mbr : volt (unless refractory)\ndg/dt = -g / tau               : volt (unless refractory) \nrfc                           : second\n",
+    "eq_th": "v > v_th",
+    "eq_rst": "v = v_rst; w = 0; g = 0 * mV"
+  },
+  "timing": {
+    "data_load": 0.4573648751247674,
+    "neuron_creation": 0.004405084066092968,
+    "synapse_creation": 0.1763165001757443,
+    "network_creation_total": 0.6393067499157041,
+    "setup_total": 0.6646809170488268,
+    "code_generation_prepare": 0.17134929192252457,
+    "compile_and_build": 0.3380947080440819,
+    "executable_run": 0.7153509170748293,
+    "brian_solver_loop_seconds": 0.125137,
+    "total_wall": 1.942974624922499
+  },
+  "peak_python_rss_bytes": 3251109888,
+  "peak_child_rss_bytes": 839811072,
+  "final_state_finite": true,
+  "parquet_bytes": 23878,
+  "total_spikes": 1700,
+  "active_neurons": 339,
+  "first_spike_ms": 0.2,
+  "last_spike_ms": 99.9,
+  "top_10": [
+    {
+      "neuron_index": 49584,
+      "flywire_id": "720575940621502051",
+      "spikes": 32
+    },
+    {
+      "neuron_index": 110469,
+      "flywire_id": "720575940632889389",
+      "spikes": 30
+    },
+    {
+      "neuron_index": 12494,
+      "flywire_id": "720575940611875570",
+      "spikes": 26
+    },
+    {
+      "neuron_index": 28825,
+      "flywire_id": "720575940616885538",
+      "spikes": 26
+    },
+    {
+      "neuron_index": 69093,
+      "flywire_id": "720575940624963786",
+      "spikes": 26
+    },
+    {
+      "neuron_index": 51107,
+      "flywire_id": "720575940621754367",
+      "spikes": 25
+    },
+    {
+      "neuron_index": 126600,
+      "flywire_id": "720575940639198653",
+      "spikes": 25
+    },
+    {
+      "neuron_index": 111357,
+      "flywire_id": "720575940633143833",
+      "spikes": 24
+    },
+    {
+      "neuron_index": 122795,
+      "flywire_id": "720575940637568838",
+      "spikes": 24
+    },
+    {
+      "neuron_index": 126752,
+      "flywire_id": "720575940639259967",
+      "spikes": 23
+    }
+  ]
+}

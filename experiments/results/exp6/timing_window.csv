@@ -1,0 +1,8 @@
+case_id,delay_ms,trial_count,baseline_definite_count,applicable_count,realized_count,same_direction_flip_count,reverse_direction_flip_count,flip_count,same_direction_flip_rate,reverse_direction_flip_rate,flip_rate,target_modification_success_rate,applicability_rate,context_flip_rate,left_to_right_count,right_to_left_count
+exp5_case_17,0.1,18,18,1,1,0,0,0,0.0,0.0,0.0,1.0,0.05555555555555555,0.0,0,0
+exp5_case_17,0.5,18,18,1,1,0,0,0,0.0,0.0,0.0,1.0,0.05555555555555555,0.0,0,0
+exp5_case_17,1.0,18,18,1,1,0,0,0,0.0,0.0,0.0,1.0,0.05555555555555555,0.0,0,0
+exp5_case_17,1.5,18,18,1,1,1,0,1,1.0,0.0,1.0,1.0,0.05555555555555555,0.05555555555555555,0,1
+exp5_case_17,2.0,24,18,1,1,1,0,1,1.0,0.0,1.0,1.0,0.05555555555555555,0.05555555555555555,0,1
+exp5_case_17,2.5,18,18,1,1,1,0,1,1.0,0.0,1.0,1.0,0.05555555555555555,0.05555555555555555,0,1
+exp5_case_17,3.0,18,18,1,1,0,0,0,0.0,0.0,0.0,1.0,0.05555555555555555,0.0,0,0

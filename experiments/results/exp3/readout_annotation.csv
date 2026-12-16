@@ -1,0 +1,5 @@
+supervoxel_id,root_id,pos_x,pos_y,pos_z,soma_x,soma_y,soma_z,nucleus_id,flow,super_class,cell_class,cell_sub_class,cell_type,hemibrain_type,ito_lee_hemilineage,hartenstein_hemilineage,morphology_group,top_nt,top_nt_conf,known_nt,known_nt_source,side,nerve,vfb_id,fbbt_id,status
+81137567487051293,720575940604737708,153016,42562,2086,163432.0,42464.0,1075.0,6816778.0,efferent,descending,,,,DNa02,WEDd1,DALd,,acetylcholine,0.7908463208967288,,,right,CV,fw000695,FBbt_00047573,
+78325154384117627,720575940635872101,112164,77404,4098,106056.0,48904.0,5468.0,2454626.0,efferent,descending,,,,DNp09,SMPpv2_ventral,CP1_ventral,,acetylcholine,0.8772181432536262,,,left,CV,fw002700,FBbt_00047642,
+78535092317951076,720575940629327659,115124,59902,3213,101328.0,42752.0,2106.0,2434497.0,efferent,descending,,,,DNa02,WEDd1,DALd,,acetylcholine,0.7941235871987472,,,left,CV,fw003628,FBbt_00047573,
+81560261391300957,720575940627652358,158656,49592,5300,158656.0,49592.0,5300.0,6827107.0,efferent,descending,,,,DNp09,SMPpv2_ventral,CP1_ventral,,acetylcholine,0.896147125524404,,,right,CV,fw005318,FBbt_00047642,

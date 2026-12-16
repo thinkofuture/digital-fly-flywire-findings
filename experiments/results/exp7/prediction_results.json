@@ -1,0 +1,706 @@
+{
+  "success": true,
+  "analysis_scope": "DNpe024-R add 0/2.2 ms; DNa11-L timing rows exploratory",
+  "sample_counts": {
+    "all_feature_rows": 43,
+    "model_rows": 36,
+    "model_groups": 18,
+    "choice_flip_any": 5,
+    "no_flip": 31,
+    "same_direction_flip": 4,
+    "reverse_direction_flip": 1,
+    "d_na11_timing_rows": 7
+  },
+  "feature_columns": [
+    "population_mean_voltage_mV",
+    "population_std_voltage_mV",
+    "population_near_threshold_1mV_count",
+    "population_near_threshold_2mV_count",
+    "population_not_refractory_fraction",
+    "population_voltage_above_rest_fraction",
+    "target_voltage_mV",
+    "target_threshold_distance_mV",
+    "target_abs_threshold_distance_mV",
+    "target_near_threshold_1mV",
+    "target_near_threshold_2mV",
+    "target_not_refractory",
+    "target_time_since_last_spike_ms",
+    "target_has_spike_history",
+    "dna02_left_spike_count_5ms",
+    "dna02_right_spike_count_5ms",
+    "dna02_pre_decision_margin_5ms",
+    "dna02_total_spike_count_5ms",
+    "dna02_left_spike_count_10ms",
+    "dna02_right_spike_count_10ms",
+    "dna02_pre_decision_margin_10ms",
+    "dna02_total_spike_count_10ms",
+    "dna02_left_spike_count_20ms",
+    "dna02_right_spike_count_20ms",
+    "dna02_pre_decision_margin_20ms",
+    "dna02_total_spike_count_20ms",
+    "dna02_left_spike_count_50ms",
+    "dna02_right_spike_count_50ms",
+    "dna02_pre_decision_margin_50ms",
+    "dna02_total_spike_count_50ms",
+    "population_spike_count_5ms",
+    "population_firing_rate_hz_5ms",
+    "population_spike_count_10ms",
+    "population_firing_rate_hz_10ms",
+    "population_spike_count_20ms",
+    "population_firing_rate_hz_20ms",
+    "population_spike_count_50ms",
+    "population_firing_rate_hz_50ms",
+    "downstream_1hop_node_count",
+    "downstream_1hop_mean_voltage_mV",
+    "downstream_1hop_std_voltage_mV",
+    "downstream_1hop_mean_threshold_distance_mV",
+    "downstream_1hop_near_threshold_1mV_count",
+    "downstream_1hop_near_threshold_2mV_count",
+    "downstream_1hop_not_refractory_fraction",
+    "downstream_1hop_spike_count_5ms",
+    "downstream_1hop_spike_rate_hz_5ms",
+    "downstream_1hop_spike_count_10ms",
+    "downstream_1hop_spike_rate_hz_10ms",
+    "downstream_1hop_spike_count_20ms",
+    "downstream_1hop_spike_rate_hz_20ms",
+    "downstream_1hop_spike_count_50ms",
+    "downstream_1hop_spike_rate_hz_50ms",
+    "downstream_2hop_node_count",
+    "downstream_2hop_mean_voltage_mV",
+    "downstream_2hop_std_voltage_mV",
+    "downstream_2hop_mean_threshold_distance_mV",
+    "downstream_2hop_near_threshold_1mV_count",
+    "downstream_2hop_near_threshold_2mV_count",
+    "downstream_2hop_not_refractory_fraction",
+    "downstream_2hop_spike_count_5ms",
+    "downstream_2hop_spike_rate_hz_5ms",
+    "downstream_2hop_spike_count_10ms",
+    "downstream_2hop_spike_rate_hz_10ms",
+    "downstream_2hop_spike_count_20ms",
+    "downstream_2hop_spike_rate_hz_20ms",
+    "downstream_2hop_spike_count_50ms",
+    "downstream_2hop_spike_rate_hz_50ms",
+    "left_dna02_upstream_mean_voltage_mV",
+    "left_dna02_upstream_std_voltage_mV",
+    "left_dna02_upstream_mean_threshold_distance_mV",
+    "left_dna02_upstream_near_threshold_1mV_count",
+    "left_dna02_upstream_near_threshold_2mV_count",
+    "left_dna02_upstream_not_refractory_fraction",
+    "left_dna02_upstream_spike_count_5ms",
+    "left_dna02_upstream_spike_rate_hz_5ms",
+    "left_dna02_upstream_spike_count_10ms",
+    "left_dna02_upstream_spike_rate_hz_10ms",
+    "left_dna02_upstream_spike_count_20ms",
+    "left_dna02_upstream_spike_rate_hz_20ms",
+    "left_dna02_upstream_spike_count_50ms",
+    "left_dna02_upstream_spike_rate_hz_50ms",
+    "right_dna02_upstream_mean_voltage_mV",
+    "right_dna02_upstream_std_voltage_mV",
+    "right_dna02_upstream_mean_threshold_distance_mV",
+    "right_dna02_upstream_near_threshold_1mV_count",
+    "right_dna02_upstream_near_threshold_2mV_count",
+    "right_dna02_upstream_not_refractory_fraction",
+    "right_dna02_upstream_spike_count_5ms",
+    "right_dna02_upstream_spike_rate_hz_5ms",
+    "right_dna02_upstream_spike_count_10ms",
+    "right_dna02_upstream_spike_rate_hz_10ms",
+    "right_dna02_upstream_spike_count_20ms",
+    "right_dna02_upstream_spike_rate_hz_20ms",
+    "right_dna02_upstream_spike_count_50ms",
+    "right_dna02_upstream_spike_rate_hz_50ms",
+    "dna02_pathway_voltage_difference_mV",
+    "dna02_pathway_spike_difference_5ms",
+    "dna02_pathway_rate_difference_hz_5ms",
+    "dna02_pathway_spike_difference_10ms",
+    "dna02_pathway_rate_difference_hz_10ms",
+    "dna02_pathway_spike_difference_20ms",
+    "dna02_pathway_rate_difference_hz_20ms",
+    "dna02_pathway_spike_difference_50ms",
+    "dna02_pathway_rate_difference_hz_50ms",
+    "decision_sensitive_c91_voltage_mV",
+    "decision_sensitive_c91_threshold_distance_mV",
+    "decision_sensitive_c91_near_threshold_1mV",
+    "decision_sensitive_c91_recent_10ms_spikes",
+    "decision_sensitive_c85_voltage_mV",
+    "decision_sensitive_c85_threshold_distance_mV",
+    "decision_sensitive_c85_near_threshold_1mV",
+    "decision_sensitive_c85_recent_10ms_spikes",
+    "decision_sensitive_c74_voltage_mV",
+    "decision_sensitive_c74_threshold_distance_mV",
+    "decision_sensitive_c69_voltage_mV",
+    "decision_sensitive_c69_threshold_distance_mV",
+    "decision_sensitive_c71_voltage_mV",
+    "decision_sensitive_c71_threshold_distance_mV",
+    "decision_sensitive_c7_voltage_mV",
+    "decision_sensitive_c7_threshold_distance_mV",
+    "decision_sensitive_c45_voltage_mV",
+    "decision_sensitive_c45_threshold_distance_mV",
+    "decision_sensitive_c88_voltage_mV",
+    "decision_sensitive_c88_threshold_distance_mV",
+    "decision_sensitive_c73_voltage_mV",
+    "decision_sensitive_c73_threshold_distance_mV"
+  ],
+  "cross_validation": {
+    "primary_group": "snapshot_id",
+    "no_snapshot_overlap_between_train_and_test": true,
+    "models": {
+      "logistic_regression": {
+        "model": "logistic_regression",
+        "sample_count": 36,
+        "positive_count": 5,
+        "negative_count": 31,
+        "group_count": 18,
+        "evaluated_count": 36,
+        "metrics": {
+          "roc_auc": 0.07096774193548389,
+          "accuracy": 0.8055555555555556,
+          "balanced_accuracy": 0.46774193548387094,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "folds": [
+          {
+            "fold": 0,
+            "train_count": 28,
+            "test_count": 8,
+            "test_positive_count": 4,
+            "test_group_count": 4,
+            "roc_auc": 0.0,
+            "accuracy": 0.5,
+            "balanced_accuracy": 0.5,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          {
+            "fold": 1,
+            "train_count": 28,
+            "test_count": 8,
+            "test_positive_count": 1,
+            "test_group_count": 4,
+            "roc_auc": 0.2857142857142857,
+            "accuracy": 0.875,
+            "balanced_accuracy": 0.5,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          {
+            "fold": 2,
+            "train_count": 28,
+            "test_count": 8,
+            "test_positive_count": 0,
+            "test_group_count": 4,
+            "roc_auc": null,
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          {
+            "fold": 3,
+            "train_count": 30,
+            "test_count": 6,
+            "test_positive_count": 0,
+            "test_group_count": 3,
+            "roc_auc": null,
+            "accuracy": 0.6666666666666666,
+            "balanced_accuracy": 0.6666666666666666,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          {
+            "fold": 4,
+            "train_count": 30,
+            "test_count": 6,
+            "test_positive_count": 0,
+            "test_group_count": 3,
+            "roc_auc": null,
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "precision": 0.0,
+            "recall": 0.0
+          }
+        ]
+      },
+      "small_decision_tree": {
+        "model": "small_decision_tree",
+        "sample_count": 36,
+        "positive_count": 5,
+        "negative_count": 31,
+        "group_count": 18,
+        "evaluated_count": 36,
+        "metrics": {
+          "roc_auc": 0.6774193548387096,
+          "accuracy": 0.8888888888888888,
+          "balanced_accuracy": 0.6838709677419355,
+          "precision": 0.6666666666666666,
+          "recall": 0.4
+        },
+        "folds": [
+          {
+            "fold": 0,
+            "train_count": 28,
+            "test_count": 8,
+            "test_positive_count": 4,
+            "test_group_count": 4,
+            "roc_auc": 0.75,
+            "accuracy": 0.75,
+            "balanced_accuracy": 0.75,
+            "precision": 1.0,
+            "recall": 0.5
+          },
+          {
+            "fold": 1,
+            "train_count": 28,
+            "test_count": 8,
+            "test_positive_count": 1,
+            "test_group_count": 4,
+            "roc_auc": 0.5,
+            "accuracy": 0.875,
+            "balanced_accuracy": 0.5,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          {
+            "fold": 2,
+            "train_count": 28,
+            "test_count": 8,
+            "test_positive_count": 0,
+            "test_group_count": 4,
+            "roc_auc": null,
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          {
+            "fold": 3,
+            "train_count": 30,
+            "test_count": 6,
+            "test_positive_count": 0,
+            "test_group_count": 3,
+            "roc_auc": null,
+            "accuracy": 0.8333333333333334,
+            "balanced_accuracy": 0.8333333333333334,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          {
+            "fold": 4,
+            "train_count": 30,
+            "test_count": 6,
+            "test_positive_count": 0,
+            "test_group_count": 3,
+            "roc_auc": null,
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "precision": 0.0,
+            "recall": 0.0
+          }
+        ]
+      },
+      "random_forest": {
+        "model": "random_forest",
+        "sample_count": 36,
+        "positive_count": 5,
+        "negative_count": 31,
+        "group_count": 18,
+        "evaluated_count": 36,
+        "metrics": {
+          "roc_auc": 0.2580645161290323,
+          "accuracy": 0.8611111111111112,
+          "balanced_accuracy": 0.5,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "folds": [
+          {
+            "fold": 0,
+            "train_count": 28,
+            "test_count": 8,
+            "test_positive_count": 4,
+            "test_group_count": 4,
+            "roc_auc": 0.375,
+            "accuracy": 0.5,
+            "balanced_accuracy": 0.5,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          {
+            "fold": 1,
+            "train_count": 28,
+            "test_count": 8,
+            "test_positive_count": 1,
+            "test_group_count": 4,
+            "roc_auc": 0.4285714285714286,
+            "accuracy": 0.875,
+            "balanced_accuracy": 0.5,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          {
+            "fold": 2,
+            "train_count": 28,
+            "test_count": 8,
+            "test_positive_count": 0,
+            "test_group_count": 4,
+            "roc_auc": null,
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          {
+            "fold": 3,
+            "train_count": 30,
+            "test_count": 6,
+            "test_positive_count": 0,
+            "test_group_count": 3,
+            "roc_auc": null,
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          {
+            "fold": 4,
+            "train_count": 30,
+            "test_count": 6,
+            "test_positive_count": 0,
+            "test_group_count": 3,
+            "roc_auc": null,
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "precision": 0.0,
+            "recall": 0.0
+          }
+        ]
+      },
+      "identifier_only_logistic": {
+        "model": "identifier_only_logistic",
+        "sample_count": 36,
+        "positive_count": 5,
+        "negative_count": 31,
+        "group_count": 18,
+        "evaluated_count": 36,
+        "metrics": {
+          "roc_auc": 0.8032258064516129,
+          "accuracy": 0.8055555555555556,
+          "balanced_accuracy": 0.7193548387096774,
+          "precision": 0.375,
+          "recall": 0.6
+        },
+        "folds": [
+          {
+            "fold": 0,
+            "train_count": 28,
+            "test_count": 8,
+            "test_positive_count": 4,
+            "test_group_count": 4,
+            "roc_auc": 0.75,
+            "accuracy": 0.75,
+            "balanced_accuracy": 0.75,
+            "precision": 1.0,
+            "recall": 0.5
+          },
+          {
+            "fold": 1,
+            "train_count": 28,
+            "test_count": 8,
+            "test_positive_count": 1,
+            "test_group_count": 4,
+            "roc_auc": 0.9285714285714286,
+            "accuracy": 0.875,
+            "balanced_accuracy": 0.9285714285714286,
+            "precision": 0.5,
+            "recall": 1.0
+          },
+          {
+            "fold": 2,
+            "train_count": 28,
+            "test_count": 8,
+            "test_positive_count": 0,
+            "test_group_count": 4,
+            "roc_auc": null,
+            "accuracy": 0.75,
+            "balanced_accuracy": 0.75,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          {
+            "fold": 3,
+            "train_count": 30,
+            "test_count": 6,
+            "test_positive_count": 0,
+            "test_group_count": 3,
+            "roc_auc": null,
+            "accuracy": 0.6666666666666666,
+            "balanced_accuracy": 0.6666666666666666,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          {
+            "fold": 4,
+            "train_count": 30,
+            "test_count": 6,
+            "test_positive_count": 0,
+            "test_group_count": 3,
+            "roc_auc": null,
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "precision": 0.0,
+            "recall": 0.0
+          }
+        ]
+      },
+      "state_logistic_seed_grouped": {
+        "model": "state_logistic_seed_grouped",
+        "sample_count": 36,
+        "positive_count": 5,
+        "negative_count": 31,
+        "group_count": 5,
+        "evaluated_count": 36,
+        "metrics": {
+          "roc_auc": 0.09677419354838711,
+          "accuracy": 0.2777777777777778,
+          "balanced_accuracy": 0.16129032258064516,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "folds": [
+          {
+            "fold": 0,
+            "train_count": 28,
+            "test_count": 8,
+            "test_positive_count": 0,
+            "test_group_count": 1,
+            "roc_auc": null,
+            "accuracy": 0.0,
+            "balanced_accuracy": 0.0,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          {
+            "fold": 1,
+            "train_count": 28,
+            "test_count": 8,
+            "test_positive_count": 0,
+            "test_group_count": 1,
+            "roc_auc": null,
+            "accuracy": 0.0,
+            "balanced_accuracy": 0.0,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          {
+            "fold": 2,
+            "train_count": 28,
+            "test_count": 8,
+            "test_positive_count": 0,
+            "test_group_count": 1,
+            "roc_auc": null,
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          {
+            "fold": 3,
+            "train_count": 28,
+            "test_count": 8,
+            "test_positive_count": 1,
+            "test_group_count": 1,
+            "roc_auc": 0.1428571428571429,
+            "accuracy": 0.25,
+            "balanced_accuracy": 0.14285714285714285,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          {
+            "fold": 4,
+            "train_count": 32,
+            "test_count": 4,
+            "test_positive_count": 4,
+            "test_group_count": 1,
+            "roc_auc": null,
+            "accuracy": 0.0,
+            "balanced_accuracy": 0.0,
+            "precision": 0.0,
+            "recall": 0.0
+          }
+        ]
+      },
+      "state_logistic_condition_grouped": {
+        "model": "state_logistic_condition_grouped",
+        "sample_count": 36,
+        "positive_count": 5,
+        "negative_count": 31,
+        "group_count": 4,
+        "evaluated_count": 36,
+        "metrics": {
+          "roc_auc": 0.8129032258064517,
+          "accuracy": 0.9722222222222222,
+          "balanced_accuracy": 0.9,
+          "precision": 1.0,
+          "recall": 0.8
+        },
+        "folds": [
+          {
+            "fold": 0,
+            "train_count": 26,
+            "test_count": 10,
+            "test_positive_count": 3,
+            "test_group_count": 1,
+            "roc_auc": 0.7619047619047619,
+            "accuracy": 0.9,
+            "balanced_accuracy": 0.8333333333333333,
+            "precision": 1.0,
+            "recall": 0.6666666666666666
+          },
+          {
+            "fold": 1,
+            "train_count": 26,
+            "test_count": 10,
+            "test_positive_count": 2,
+            "test_group_count": 1,
+            "roc_auc": 1.0,
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          {
+            "fold": 2,
+            "train_count": 28,
+            "test_count": 8,
+            "test_positive_count": 0,
+            "test_group_count": 1,
+            "roc_auc": null,
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          {
+            "fold": 3,
+            "train_count": 28,
+            "test_count": 8,
+            "test_positive_count": 0,
+            "test_group_count": 1,
+            "roc_auc": null,
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "precision": 0.0,
+            "recall": 0.0
+          }
+        ]
+      }
+    },
+    "identifier_only_baseline": "seed + input rates, not brain-state features",
+    "seed_grouped_model": "same state model with seed-held-out folds",
+    "condition_grouped_model": "same state model with input-condition-held-out folds"
+  },
+  "best_simple_model": [
+    "small_decision_tree",
+    0.6774193548387096
+  ],
+  "decision_tree_rules_full_fit_exploratory": "|--- decision_sensitive_c85_threshold_distance_mV <= 4.060\n|   |--- decision_sensitive_c7_threshold_distance_mV <= 6.280\n|   |   |--- class: True\n|   |--- decision_sensitive_c7_threshold_distance_mV >  6.280\n|   |   |--- class: False\n|--- decision_sensitive_c85_threshold_distance_mV >  4.060\n|   |--- class: False\n",
+  "top_univariate_features": [
+    {
+      "feature": "left_dna02_upstream_spike_rate_hz_50ms",
+      "feature_group": "dna02_pathway",
+      "cohens_d_flip_minus_no_flip": 2.6573753252388466,
+      "mann_whitney_p_value": 0.03329082032716823
+    },
+    {
+      "feature": "left_dna02_upstream_spike_count_50ms",
+      "feature_group": "dna02_pathway",
+      "cohens_d_flip_minus_no_flip": 2.657375325238845,
+      "mann_whitney_p_value": 0.03329082032716823
+    },
+    {
+      "feature": "downstream_2hop_spike_count_20ms",
+      "feature_group": "downstream",
+      "cohens_d_flip_minus_no_flip": 2.437004302607556,
+      "mann_whitney_p_value": 0.003822707275280611
+    },
+    {
+      "feature": "downstream_2hop_spike_rate_hz_20ms",
+      "feature_group": "downstream",
+      "cohens_d_flip_minus_no_flip": 2.437004302607556,
+      "mann_whitney_p_value": 0.003822707275280611
+    },
+    {
+      "feature": "dna02_pathway_rate_difference_hz_50ms",
+      "feature_group": "dna02_or_pathway",
+      "cohens_d_flip_minus_no_flip": 2.229762995620876,
+      "mann_whitney_p_value": 0.017211402337641648
+    },
+    {
+      "feature": "population_firing_rate_hz_20ms",
+      "feature_group": "population",
+      "cohens_d_flip_minus_no_flip": 2.2227108223751006,
+      "mann_whitney_p_value": 0.004160041513096224
+    },
+    {
+      "feature": "population_spike_count_20ms",
+      "feature_group": "population",
+      "cohens_d_flip_minus_no_flip": 2.2227108223751,
+      "mann_whitney_p_value": 0.004160041513096224
+    },
+    {
+      "feature": "dna02_pathway_spike_difference_50ms",
+      "feature_group": "dna02_or_pathway",
+      "cohens_d_flip_minus_no_flip": 2.216189667767102,
+      "mann_whitney_p_value": 0.01593675069626922
+    },
+    {
+      "feature": "dna02_left_spike_count_50ms",
+      "feature_group": "dna02_or_pathway",
+      "cohens_d_flip_minus_no_flip": 2.123353765121822,
+      "mann_whitney_p_value": 0.007181146709157832
+    },
+    {
+      "feature": "population_firing_rate_hz_10ms",
+      "feature_group": "population",
+      "cohens_d_flip_minus_no_flip": 2.053447675628997,
+      "mann_whitney_p_value": 0.007099925845615754
+    },
+    {
+      "feature": "population_spike_count_10ms",
+      "feature_group": "population",
+      "cohens_d_flip_minus_no_flip": 2.053447675628997,
+      "mann_whitney_p_value": 0.007099925845615754
+    },
+    {
+      "feature": "downstream_2hop_spike_count_10ms",
+      "feature_group": "downstream",
+      "cohens_d_flip_minus_no_flip": 1.959580858195639,
+      "mann_whitney_p_value": 0.002370163454975889
+    },
+    {
+      "feature": "downstream_2hop_spike_rate_hz_10ms",
+      "feature_group": "downstream",
+      "cohens_d_flip_minus_no_flip": 1.9595808581956387,
+      "mann_whitney_p_value": 0.002370163454975889
+    },
+    {
+      "feature": "decision_sensitive_c45_threshold_distance_mV",
+      "feature_group": "decision_sensitive_population",
+      "cohens_d_flip_minus_no_flip": -1.741990422761369,
+      "mann_whitney_p_value": 0.0039076737926797235
+    },
+    {
+      "feature": "decision_sensitive_c45_voltage_mV",
+      "feature_group": "decision_sensitive_population",
+      "cohens_d_flip_minus_no_flip": 1.7419904227612315,
+      "mann_whitney_p_value": 0.0039076737926797235
+    }
+  ],
+  "exploratory_warning": "Only six choice-flip rows are available in the primary model and several rows share each snapshot group; results are exploratory and not a stable predictive claim.",
+  "plots": [
+    "<REPO_ROOT>/experiments/results/exp7/flip_vs_no_flip.png",
+    "<REPO_ROOT>/experiments/results/exp7/feature_importance.png",
+    "<REPO_ROOT>/experiments/results/exp7/roc_curve.png",
+    "<REPO_ROOT>/experiments/results/exp7/decision_state_map.png"
+  ]
+}

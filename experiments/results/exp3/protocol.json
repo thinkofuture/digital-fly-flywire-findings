@@ -1,0 +1,85 @@
+{
+  "registered_utc": "2026-09-13T05:34:18.466290+00:00",
+  "readout": "DNa02 left/right decision proxy",
+  "left_flywire_id": "720575940629327659",
+  "right_flywire_id": "720575940604737708",
+  "window_ms": [
+    0,
+    500
+  ],
+  "decision_rule": "LEFT if L-R>=max(2,0.05*(L+R)); RIGHT if R-L>=max(2,0.05*(L+R)); else UNDECIDED",
+  "choice_flip": "LEFT to RIGHT or RIGHT to LEFT only; UNDECIDED transitions separate",
+  "decision_time_ms": 500,
+  "burn_ms": 100,
+  "seed": 783,
+  "delta_v_mV": [
+    -0.1,
+    0.1,
+    -0.01,
+    0.01,
+    -0.001,
+    0.001,
+    -0.0001,
+    0.0001
+  ],
+  "pilot_acceptance": "Both sides >=5 spikes, abs(L-R)/(L+R)<=0.20, definite choice. Select first qualifying candidate in listed order. If none qualifies, document additional input-only pilots before sweep.",
+  "pilot_candidates": [
+    "p9_0",
+    "jo_300",
+    "odor_250",
+    "lc4_200",
+    "sugar_200"
+  ],
+  "sources": [
+    "code/paper-phil-drosophila/example.ipynb",
+    "https://elifesciences.org/articles/102230",
+    "https://doi.org/10.1016/j.cell.2024.08.033"
+  ],
+  "selection": "All eligible 30 Experiment 2 targets, plus up to 10 additional currently active neurons ranked by unperturbed continuation spike count, ties by neuron index. Exclude direct inputs/readouts and <0.1 mV threshold margin. No Experiment 3 perturbation outcomes used.",
+  "noise_seeds": [
+    784,
+    785,
+    786,
+    787,
+    788,
+    789,
+    790,
+    791,
+    792,
+    793,
+    794,
+    795,
+    796,
+    797,
+    798,
+    799,
+    800,
+    801,
+    802,
+    803
+  ],
+  "delayed_case": "Choice flip; target total spike count unchanged; no target event difference before 10 ms; opposite output first difference >=20 ms; no initial threshold crossing.",
+  "annotation_correction": {
+    "time_utc": "2026-09-13T05:36:07.788284+00:00",
+    "reason": "Official v783 annotations v2.1.0 side labels are opposite to upstream notebook. Use annotation soma side; rule and thresholds unchanged, before any perturbation.",
+    "source": "https://github.com/flyconnectome/flywire_annotations/blob/v2.1.0/supplemental_files/Supplemental_file1_neuron_annotations.tsv"
+  },
+  "sensory_balance": "Equal number of annotated left and right sensory neurons; root-ID sorted deterministic truncation of larger side; equal per-cell input rate. Exclude side=na.",
+  "rejected_inputs": {
+    "jo_300": "Upstream bilateral label conflicts with v2.1.0 annotation: all 209 listed neurons side=left. Preliminary run excluded regardless of output.",
+    "sugar_200": "All 23 notebook neurons side=left; excluded as bilateral choice input."
+  },
+  "insensitive_definition": "Experiment 2 maximum event mismatch across all 10 deltas <=14 (8 of original 30); sensitive otherwise. Also report strictly zero-event controls separately.",
+  "selection_finalized_utc": "2026-09-13T05:39:32.434928+00:00",
+  "additional_input_only_pilots": [
+    "p9_150",
+    "p9_200",
+    "p9_300",
+    "p9_180",
+    "p9_220",
+    "p9_250"
+  ],
+  "selected_candidate": "p9_220",
+  "input_selection_frozen_utc": "2026-09-13T05:41:43.130648+00:00",
+  "selected_input_caveat": "Equal 220 Hz bilateral P9 command-neuron drive, not a calibrated physical sensory scene. Balanced sensory pilots failed acceptance; no direct DNa02 drive."
+}

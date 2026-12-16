@@ -1,0 +1,346 @@
+{
+  "protocol_sha256": "93f397f1fff8c932f8f46a462401cca70ed8290d63c19dc6da1cb75dc3023689",
+  "input": {
+    "candidate": "p9_220",
+    "p9_ids": [
+      720575940627652358,
+      720575940635872101
+    ],
+    "p9_rate_hz": 220.0,
+    "sensory_ids": [],
+    "sensory_rate_hz": 220.0,
+    "missing_ids": []
+  },
+  "baseline": {
+    "choice": "RIGHT",
+    "left_spikes": 13,
+    "right_spikes": 16,
+    "left_minus_right": -3,
+    "normalized_difference": -0.10344827586206896,
+    "decision_time_ms": 500.0
+  },
+  "targets": [
+    {
+      "neuron_index": 4963,
+      "flywire_id": "720575940607689394",
+      "exp2_max_event_mismatches": 2,
+      "group": "exp2_insensitive",
+      "snapshot_voltage_mV": -52.781693258435546,
+      "baseline_target_spikes": 0
+    },
+    {
+      "neuron_index": 10689,
+      "flywire_id": "720575940611164770",
+      "exp2_max_event_mismatches": 8504,
+      "group": "exp2_sensitive",
+      "snapshot_voltage_mV": -61.340855823232,
+      "baseline_target_spikes": 0
+    },
+    {
+      "neuron_index": 12910,
+      "flywire_id": "720575940612036837",
+      "exp2_max_event_mismatches": 11763,
+      "group": "exp2_sensitive",
+      "snapshot_voltage_mV": -51.11102798124544,
+      "baseline_target_spikes": 0
+    },
+    {
+      "neuron_index": 17064,
+      "flywire_id": "720575940613347299",
+      "exp2_max_event_mismatches": 4,
+      "group": "exp2_insensitive",
+      "snapshot_voltage_mV": -51.59129234056916,
+      "baseline_target_spikes": 0
+    },
+    {
+      "neuron_index": 36190,
+      "flywire_id": "720575940618696989",
+      "exp2_max_event_mismatches": 11498,
+      "group": "exp2_sensitive",
+      "snapshot_voltage_mV": -52.00000000000001,
+      "baseline_target_spikes": 0
+    },
+    {
+      "neuron_index": 38151,
+      "flywire_id": "720575940619176094",
+      "exp2_max_event_mismatches": 0,
+      "group": "exp2_insensitive",
+      "snapshot_voltage_mV": -52.701171898737954,
+      "baseline_target_spikes": 0
+    },
+    {
+      "neuron_index": 42717,
+      "flywire_id": "720575940620274085",
+      "exp2_max_event_mismatches": 10652,
+      "group": "exp2_sensitive",
+      "snapshot_voltage_mV": -52.00000000000001,
+      "baseline_target_spikes": 0
+    },
+    {
+      "neuron_index": 44807,
+      "flywire_id": "720575940620673985",
+      "exp2_max_event_mismatches": 10592,
+      "group": "exp2_sensitive",
+      "snapshot_voltage_mV": -50.63586236175036,
+      "baseline_target_spikes": 0
+    },
+    {
+      "neuron_index": 51221,
+      "flywire_id": "720575940621771041",
+      "exp2_max_event_mismatches": 11194,
+      "group": "exp2_sensitive",
+      "snapshot_voltage_mV": -52.011600548948984,
+      "baseline_target_spikes": 0
+    },
+    {
+      "neuron_index": 57121,
+      "flywire_id": "720575940622810153",
+      "exp2_max_event_mismatches": 8,
+      "group": "exp2_insensitive",
+      "snapshot_voltage_mV": -52.00000000000001,
+      "baseline_target_spikes": 0
+    },
+    {
+      "neuron_index": 61000,
+      "flywire_id": "720575940623478115",
+      "exp2_max_event_mismatches": 10679,
+      "group": "exp2_sensitive",
+      "snapshot_voltage_mV": -46.3053399272364,
+      "baseline_target_spikes": 1
+    },
+    {
+      "neuron_index": 65664,
+      "flywire_id": "720575940624310857",
+      "exp2_max_event_mismatches": 11146,
+      "group": "exp2_sensitive",
+      "snapshot_voltage_mV": -52.00000000000001,
+      "baseline_target_spikes": 0
+    },
+    {
+      "neuron_index": 80293,
+      "flywire_id": "720575940627099338",
+      "exp2_max_event_mismatches": 11099,
+      "group": "exp2_sensitive",
+      "snapshot_voltage_mV": -51.94129234317203,
+      "baseline_target_spikes": 0
+    },
+    {
+      "neuron_index": 80349,
+      "flywire_id": "720575940627107271",
+      "exp2_max_event_mismatches": 11919,
+      "group": "exp2_sensitive",
+      "snapshot_voltage_mV": -52.00000000000001,
+      "baseline_target_spikes": 0
+    },
+    {
+      "neuron_index": 82138,
+      "flywire_id": "720575940627383685",
+      "exp2_max_event_mismatches": 11632,
+      "group": "exp2_sensitive",
+      "snapshot_voltage_mV": -52.00000000000001,
+      "baseline_target_spikes": 0
+    },
+    {
+      "neuron_index": 89150,
+      "flywire_id": "720575940628598121",
+      "exp2_max_event_mismatches": 11519,
+      "group": "exp2_sensitive",
+      "snapshot_voltage_mV": -52.00000000000001,
+      "baseline_target_spikes": 0
+    },
+    {
+      "neuron_index": 94498,
+      "flywire_id": "720575940629623351",
+      "exp2_max_event_mismatches": 10901,
+      "group": "exp2_sensitive",
+      "snapshot_voltage_mV": -52.05609873737381,
+      "baseline_target_spikes": 0
+    },
+    {
+      "neuron_index": 95389,
+      "flywire_id": "720575940629810748",
+      "exp2_max_event_mismatches": 4,
+      "group": "exp2_insensitive",
+      "snapshot_voltage_mV": -52.28977496782204,
+      "baseline_target_spikes": 0
+    },
+    {
+      "neuron_index": 100750,
+      "flywire_id": "720575940630820919",
+      "exp2_max_event_mismatches": 11817,
+      "group": "exp2_sensitive",
+      "snapshot_voltage_mV": -52.00000000000001,
+      "baseline_target_spikes": 0
+    },
+    {
+      "neuron_index": 100978,
+      "flywire_id": "720575940630868793",
+      "exp2_max_event_mismatches": 14,
+      "group": "exp2_insensitive",
+      "snapshot_voltage_mV": -52.00000000000001,
+      "baseline_target_spikes": 0
+    },
+    {
+      "neuron_index": 101321,
+      "flywire_id": "720575940630931999",
+      "exp2_max_event_mismatches": 0,
+      "group": "exp2_insensitive",
+      "snapshot_voltage_mV": -52.00000000000001,
+      "baseline_target_spikes": 1
+    },
+    {
+      "neuron_index": 105062,
+      "flywire_id": "720575940631662648",
+      "exp2_max_event_mismatches": 11679,
+      "group": "exp2_sensitive",
+      "snapshot_voltage_mV": -51.45069035754721,
+      "baseline_target_spikes": 0
+    },
+    {
+      "neuron_index": 108071,
+      "flywire_id": "720575940632365905",
+      "exp2_max_event_mismatches": 11990,
+      "group": "exp2_sensitive",
+      "snapshot_voltage_mV": -52.00000000000001,
+      "baseline_target_spikes": 0
+    },
+    {
+      "neuron_index": 109178,
+      "flywire_id": "720575940632602532",
+      "exp2_max_event_mismatches": 11842,
+      "group": "exp2_sensitive",
+      "snapshot_voltage_mV": -52.00000000000001,
+      "baseline_target_spikes": 0
+    },
+    {
+      "neuron_index": 112057,
+      "flywire_id": "720575940633316563",
+      "exp2_max_event_mismatches": 10935,
+      "group": "exp2_sensitive",
+      "snapshot_voltage_mV": -60.453348010245264,
+      "baseline_target_spikes": 0
+    },
+    {
+      "neuron_index": 117156,
+      "flywire_id": "720575940635179871",
+      "exp2_max_event_mismatches": 11764,
+      "group": "exp2_sensitive",
+      "snapshot_voltage_mV": -52.00000000000001,
+      "baseline_target_spikes": 0
+    },
+    {
+      "neuron_index": 118578,
+      "flywire_id": "720575940635696279",
+      "exp2_max_event_mismatches": 11506,
+      "group": "exp2_sensitive",
+      "snapshot_voltage_mV": -52.00000000000001,
+      "baseline_target_spikes": 0
+    },
+    {
+      "neuron_index": 121841,
+      "flywire_id": "720575940637144944",
+      "exp2_max_event_mismatches": 11395,
+      "group": "exp2_sensitive",
+      "snapshot_voltage_mV": -52.07778812008244,
+      "baseline_target_spikes": 0
+    },
+    {
+      "neuron_index": 127882,
+      "flywire_id": "720575940639785379",
+      "exp2_max_event_mismatches": 0,
+      "group": "exp2_insensitive",
+      "snapshot_voltage_mV": -52.00000000000001,
+      "baseline_target_spikes": 0
+    },
+    {
+      "neuron_index": 132645,
+      "flywire_id": "720575940643867296",
+      "exp2_max_event_mismatches": 11956,
+      "group": "exp2_sensitive",
+      "snapshot_voltage_mV": -52.00000000000001,
+      "baseline_target_spikes": 0
+    },
+    {
+      "neuron_index": 17997,
+      "flywire_id": "720575940613626521",
+      "exp2_max_event_mismatches": null,
+      "group": "current_input_active",
+      "snapshot_voltage_mV": -52.00000000000001,
+      "baseline_target_spikes": 40
+    },
+    {
+      "neuron_index": 106111,
+      "flywire_id": "720575940631924584",
+      "exp2_max_event_mismatches": null,
+      "group": "current_input_active",
+      "snapshot_voltage_mV": -46.92191395641374,
+      "baseline_target_spikes": 35
+    },
+    {
+      "neuron_index": 113916,
+      "flywire_id": "720575940633901395",
+      "exp2_max_event_mismatches": null,
+      "group": "current_input_active",
+      "snapshot_voltage_mV": -52.08666056602847,
+      "baseline_target_spikes": 34
+    },
+    {
+      "neuron_index": 106702,
+      "flywire_id": "720575940632042148",
+      "exp2_max_event_mismatches": null,
+      "group": "current_input_active",
+      "snapshot_voltage_mV": -50.055852673958164,
+      "baseline_target_spikes": 31
+    },
+    {
+      "neuron_index": 60863,
+      "flywire_id": "720575940623455239",
+      "exp2_max_event_mismatches": null,
+      "group": "current_input_active",
+      "snapshot_voltage_mV": -49.980743920760375,
+      "baseline_target_spikes": 27
+    },
+    {
+      "neuron_index": 103229,
+      "flywire_id": "720575940631283512",
+      "exp2_max_event_mismatches": null,
+      "group": "current_input_active",
+      "snapshot_voltage_mV": -52.00000000000001,
+      "baseline_target_spikes": 27
+    },
+    {
+      "neuron_index": 42812,
+      "flywire_id": "720575940620300308",
+      "exp2_max_event_mismatches": null,
+      "group": "current_input_active",
+      "snapshot_voltage_mV": -51.1541158520348,
+      "baseline_target_spikes": 21
+    },
+    {
+      "neuron_index": 54660,
+      "flywire_id": "720575940622361270",
+      "exp2_max_event_mismatches": null,
+      "group": "current_input_active",
+      "snapshot_voltage_mV": -51.218699070462286,
+      "baseline_target_spikes": 21
+    },
+    {
+      "neuron_index": 69226,
+      "flywire_id": "720575940624986919",
+      "exp2_max_event_mismatches": null,
+      "group": "current_input_active",
+      "snapshot_voltage_mV": -46.985174473826554,
+      "baseline_target_spikes": 21
+    },
+    {
+      "neuron_index": 12097,
+      "flywire_id": "720575940611735514",
+      "exp2_max_event_mismatches": null,
+      "group": "current_input_active",
+      "snapshot_voltage_mV": -52.23147349957863,
+      "baseline_target_spikes": 20
+    }
+  ],
+  "snapshot_sha256": "60a09ce9240c842a2afef757b275246da2586b92c9a1d0450e3493ec1bf90083",
+  "total_perturbation_trials": 320
+}

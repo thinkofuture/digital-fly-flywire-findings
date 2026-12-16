@@ -1,0 +1,153 @@
+{
+  "source": {
+    "repository": "flyconnectome/flywire_annotations",
+    "v2.1.0_tag_commit": "ebd66db2596fcc39c6950fb54ea3efa00f7fe8a0",
+    "v3.1.0_tag_commit": "8587524c1748ce5ef2080822a2fc890fc03bf597"
+  },
+  "versions": {
+    "v2.1.0": {
+      "path": "data/annotations/v2.1.0/Supplemental_file1_neuron_annotations.tsv",
+      "bytes": 27015208,
+      "sha256": "30be6c73975a70c56d930e27911f36455d3886e15abf383b78edd2a5d679e0b6",
+      "version": "v2.1.0",
+      "annotation_rows": 139255,
+      "unique_root_ids": 139255,
+      "v783_neuron_count": 138639,
+      "v783_ids_covered": 138639,
+      "v783_ids_missing": 0,
+      "annotation_ids_outside_v783": 616,
+      "v783_coverage_fraction": 1.0,
+      "nonempty": {
+        "side": 139253,
+        "cell_type": 111090,
+        "cell_sub_class": 20180,
+        "known_nt": 59958
+      }
+    },
+    "v3.1.0": {
+      "path": "data/annotations/v3.1.0/Supplemental_file1_neuron_annotations.tsv",
+      "bytes": 31718505,
+      "sha256": "9a4f8b2f843196074431ebd7cd883536afa1be86c8a4ce90970441e8be81d1be",
+      "version": "v3.1.0",
+      "annotation_rows": 139248,
+      "unique_root_ids": 139248,
+      "v783_neuron_count": 138639,
+      "v783_ids_covered": 138625,
+      "v783_ids_missing": 14,
+      "annotation_ids_outside_v783": 623,
+      "v783_coverage_fraction": 0.99989901831375,
+      "nonempty": {
+        "side": 139248,
+        "cell_type": 137720,
+        "cell_sub_class": 25828,
+        "known_nt": 87837
+      }
+    }
+  },
+  "audit_scope": {
+    "description": "All formal Experiment 2/3 targets, inputs, readouts, hardcoded IDs, and recorded Experiment 3 pilot inputs.",
+    "sources": [
+      "Experiment 2 selected neurons",
+      "Experiment 3 DNa02 readouts",
+      "Experiment 3 frozen input",
+      "Experiment 3 pilot jo_300",
+      "Experiment 3 pilot lc4_200",
+      "Experiment 3 pilot odor_250",
+      "Experiment 3 pilot p9_0",
+      "Experiment 3 pilot p9_150",
+      "Experiment 3 pilot p9_180",
+      "Experiment 3 pilot p9_200",
+      "Experiment 3 pilot p9_220",
+      "Experiment 3 pilot p9_250",
+      "Experiment 3 pilot p9_300",
+      "Experiment 3 selected neurons",
+      "code/benchmark.py hardcoded Experiment 2/3 inputs",
+      "experiments/decision_flip_test.py hardcoded DNa02 readouts"
+    ],
+    "audit_neuron_count": 406,
+    "v2.1.0_ids_found": 406,
+    "v3.1.0_ids_found": 406,
+    "ids_missing_from_v2.1.0": 0,
+    "ids_missing_from_v3.1.0": 0
+  },
+  "field_changes": {
+    "side": 1,
+    "cell_type": 337,
+    "subclass": 215,
+    "known_nt": 4
+  },
+  "side_changes": 1,
+  "changed_neurons": 353,
+  "special_neurons": [
+    {
+      "name": "DNa02_left",
+      "root_id": 720575940629327659,
+      "sources": "Experiment 3 DNa02 readouts; experiments/decision_flip_test.py hardcoded DNa02 readouts",
+      "v2.1.0_side": "left",
+      "v2.1.0_cell_type": "",
+      "v2.1.0_subclass": "",
+      "v2.1.0_known_nt": "",
+      "v3.1.0_side": "left",
+      "v3.1.0_cell_type": "DNa02",
+      "v3.1.0_subclass": "",
+      "v3.1.0_known_nt": "acetylcholine",
+      "side_changed": false,
+      "cell_type_changed": true,
+      "subclass_changed": false,
+      "known_nt_changed": true
+    },
+    {
+      "name": "DNa02_right",
+      "root_id": 720575940604737708,
+      "sources": "Experiment 3 DNa02 readouts; experiments/decision_flip_test.py hardcoded DNa02 readouts",
+      "v2.1.0_side": "right",
+      "v2.1.0_cell_type": "",
+      "v2.1.0_subclass": "",
+      "v2.1.0_known_nt": "",
+      "v3.1.0_side": "right",
+      "v3.1.0_cell_type": "DNa02",
+      "v3.1.0_subclass": "",
+      "v3.1.0_known_nt": "acetylcholine",
+      "side_changed": false,
+      "cell_type_changed": true,
+      "subclass_changed": false,
+      "known_nt_changed": true
+    },
+    {
+      "name": "P9_DNp09_right",
+      "root_id": 720575940627652358,
+      "sources": "Experiment 3 frozen input; Experiment 3 pilot jo_300; Experiment 3 pilot lc4_200; Experiment 3 pilot odor_250; Experiment 3 pilot p9_0; Experiment 3 pilot p9_150; Experiment 3 pilot p9_180; Experiment 3 pilot p9_200; Experiment 3 pilot p9_220; Experiment 3 pilot p9_250; Experiment 3 pilot p9_300; code/benchmark.py hardcoded Experiment 2/3 inputs",
+      "v2.1.0_side": "right",
+      "v2.1.0_cell_type": "",
+      "v2.1.0_subclass": "",
+      "v2.1.0_known_nt": "",
+      "v3.1.0_side": "right",
+      "v3.1.0_cell_type": "DNp09",
+      "v3.1.0_subclass": "",
+      "v3.1.0_known_nt": "acetylcholine",
+      "side_changed": false,
+      "cell_type_changed": true,
+      "subclass_changed": false,
+      "known_nt_changed": true
+    },
+    {
+      "name": "P9_DNp09_left",
+      "root_id": 720575940635872101,
+      "sources": "Experiment 3 frozen input; Experiment 3 pilot jo_300; Experiment 3 pilot lc4_200; Experiment 3 pilot odor_250; Experiment 3 pilot p9_0; Experiment 3 pilot p9_150; Experiment 3 pilot p9_180; Experiment 3 pilot p9_200; Experiment 3 pilot p9_220; Experiment 3 pilot p9_250; Experiment 3 pilot p9_300; code/benchmark.py hardcoded Experiment 2/3 inputs",
+      "v2.1.0_side": "left",
+      "v2.1.0_cell_type": "",
+      "v2.1.0_subclass": "",
+      "v2.1.0_known_nt": "",
+      "v3.1.0_side": "left",
+      "v3.1.0_cell_type": "DNp09",
+      "v3.1.0_subclass": "",
+      "v3.1.0_known_nt": "acetylcholine",
+      "side_changed": false,
+      "cell_type_changed": true,
+      "subclass_changed": false,
+      "known_nt_changed": true
+    }
+  ],
+  "diff_path": "data/annotations/exp2_exp3_annotation_diff.csv",
+  "changed_diff_path": "data/annotations/exp2_exp3_annotation_changes.csv"
+}

@@ -1,0 +1,14 @@
+{
+  "success": true,
+  "trial_count": 1320,
+  "target_count": 33,
+  "choice_flip_cases": 0,
+  "direct_threshold_crossing_count": 0,
+  "seed_only_trials": 36,
+  "seed_only_flip_count": 11,
+  "group_counts": {
+    "near_boundary": 792,
+    "stable_left_control": 264,
+    "stable_right_control": 264
+  }
+}

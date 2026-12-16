@@ -1,0 +1,159 @@
+{
+  "experiment": "Experiment 9",
+  "conditions": [
+    {
+      "condition_id": "near_223p5_180",
+      "left_input_hz": 223.5,
+      "right_input_hz": 180.0,
+      "expected_exp3b_choice": "LEFT"
+    },
+    {
+      "condition_id": "near_227p5_190",
+      "left_input_hz": 227.5,
+      "right_input_hz": 190.0,
+      "expected_exp3b_choice": "RIGHT"
+    },
+    {
+      "condition_id": "near_225p5_183",
+      "left_input_hz": 225.5,
+      "right_input_hz": 183.0,
+      "expected_exp3b_choice": "RIGHT"
+    },
+    {
+      "condition_id": "near_229p5_183",
+      "left_input_hz": 229.5,
+      "right_input_hz": 183.0,
+      "expected_exp3b_choice": "LEFT"
+    },
+    {
+      "condition_id": "near_229p5_184",
+      "left_input_hz": 229.5,
+      "right_input_hz": 184.0,
+      "expected_exp3b_choice": "RIGHT"
+    }
+  ],
+  "decision_rule": "LEFT if L-R>=max(2,0.05*(L+R)); RIGHT if R-L>=max(2,0.05*(L+R)); else UNDECIDED",
+  "future_input": {
+    "train_file": "experiments/results/exp9/future_input_trains.npz",
+    "metadata_file": "experiments/results/exp9/future_input_metadata.csv",
+    "dt_ms": 0.1,
+    "duration_ms": 500.0,
+    "event_representation": "Bernoulli/binomial(N=1, rate*dt) event ticks, matching Brian2 PoissonInput's N=1 distribution",
+    "all_replay_rows_exact": true,
+    "train_count": 150
+  },
+  "A_same_state_same_future": {
+    "choice_consistency_all_conditions": true,
+    "event_replay_consistency_all_conditions": true,
+    "condition_checks": [
+      {
+        "condition_id": "near_223p5_180",
+        "choice_nunique": 1,
+        "event_hash_nunique": 1,
+        "replay_exact_all": true,
+        "choice_consistent": true,
+        "event_replay_consistent": true
+      },
+      {
+        "condition_id": "near_225p5_183",
+        "choice_nunique": 1,
+        "event_hash_nunique": 1,
+        "replay_exact_all": true,
+        "choice_consistent": true,
+        "event_replay_consistent": true
+      },
+      {
+        "condition_id": "near_227p5_190",
+        "choice_nunique": 1,
+        "event_hash_nunique": 1,
+        "replay_exact_all": true,
+        "choice_consistent": true,
+        "event_replay_consistent": true
+      },
+      {
+        "condition_id": "near_229p5_183",
+        "choice_nunique": 1,
+        "event_hash_nunique": 1,
+        "replay_exact_all": true,
+        "choice_consistent": true,
+        "event_replay_consistent": true
+      },
+      {
+        "condition_id": "near_229p5_184",
+        "choice_nunique": 1,
+        "event_hash_nunique": 1,
+        "replay_exact_all": true,
+        "choice_consistent": true,
+        "event_replay_consistent": true
+      }
+    ],
+    "comparison_count": 100,
+    "definite_choice_count": 100,
+    "undecided_count": 0,
+    "left_count": 0,
+    "right_count": 100,
+    "choice_change_rate": 0.0,
+    "definite_flip_count": 0,
+    "definite_flip_rate": 0.0,
+    "decision_margin_mean": 8.2,
+    "decision_margin_std": 3.9698866482558417,
+    "choice_entropy_bits": 0.0
+  },
+  "B_same_state_different_future": {
+    "comparison_count": 145,
+    "definite_choice_count": 126,
+    "undecided_count": 19,
+    "left_count": 16,
+    "right_count": 110,
+    "choice_change_rate": 0.2413793103448276,
+    "definite_flip_count": 16,
+    "definite_flip_rate": 0.12698412698412698,
+    "decision_margin_mean": 4.296551724137931,
+    "decision_margin_std": 4.5168254612420675,
+    "choice_entropy_bits": 1.0374250124760334,
+    "interpretation": "stochastic-input variation with snapshot fixed"
+  },
+  "C_different_state_same_future": {
+    "comparison_count": 150,
+    "definite_choice_count": 150,
+    "undecided_count": 0,
+    "left_count": 20,
+    "right_count": 130,
+    "choice_change_rate": 0.13333333333333333,
+    "definite_flip_count": 20,
+    "definite_flip_rate": 0.13333333333333333,
+    "decision_margin_mean": 7.093333333333334,
+    "decision_margin_std": 5.3893062839499315,
+    "choice_entropy_bits": 0.5665095065529053,
+    "interpretation": "brain-state variation with future train fixed"
+  },
+  "D_different_state_different_future": {
+    "comparison_count": 150,
+    "definite_choice_count": 126,
+    "undecided_count": 24,
+    "left_count": 16,
+    "right_count": 110,
+    "choice_change_rate": 0.26666666666666666,
+    "definite_flip_count": 16,
+    "definite_flip_rate": 0.12698412698412698,
+    "decision_margin_mean": 4.3533333333333335,
+    "decision_margin_std": 4.494643725838815,
+    "choice_entropy_bits": 1.0955609004624123,
+    "interpretation": "combined natural replay variability"
+  },
+  "source_comparison": {
+    "stochastic_input_only_flip_rate": 0.12698412698412698,
+    "brain_state_only_flip_rate": 0.13333333333333333,
+    "combined_flip_rate": 0.12698412698412698,
+    "input_minus_state_flip_rate": -0.006349206349206354,
+    "input_variation_more_flips_than_state_variation": false
+  },
+  "boundary_behavior": {
+    "undecided_outputs_present": true
+  },
+  "unexpected_results": {
+    "A_nonidentical_choice_under_exact_replay": false,
+    "A_nonidentical_brain_event_replay": false,
+    "unexplained_non_determinism_under_exact_replay": false
+  }
+}

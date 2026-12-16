@@ -1,0 +1,11 @@
+name: fly-brain-mac
+channels:
+  - conda-forge
+dependencies:
+  - matplotlib-base
+  - pyarrow
+  - joblib
+  - pandas
+  - numpy=1.26.4
+  - python=3.10
+  - brian2=2.8

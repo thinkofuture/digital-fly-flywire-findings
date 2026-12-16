@@ -1,0 +1,108 @@
+{
+  "script_sha256": "301eb980e2876b09660ba4583384145cba9794cb9a7c5f23bb025dbdf573ce07",
+  "backend": "Brian2 Cython runtime CPU",
+  "python": "3.10.21 | packaged by conda-forge | (main, Aug 21 2026, 22:37:53) [Clang 19.1.7 ]",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "architecture": "arm64",
+  "brian2": "2.8.0.4",
+  "dt_ms": 0.1,
+  "burn_in_ms": 100.0,
+  "continuation_ms": 500.0,
+  "condition_specs": [
+    {
+      "condition_id": "near_223p5_180",
+      "left_input_hz": 223.5,
+      "right_input_hz": 180.0,
+      "expected_exp3b_choice": "LEFT"
+    },
+    {
+      "condition_id": "near_227p5_190",
+      "left_input_hz": 227.5,
+      "right_input_hz": 190.0,
+      "expected_exp3b_choice": "RIGHT"
+    },
+    {
+      "condition_id": "near_225p5_183",
+      "left_input_hz": 225.5,
+      "right_input_hz": 183.0,
+      "expected_exp3b_choice": "RIGHT"
+    },
+    {
+      "condition_id": "near_229p5_183",
+      "left_input_hz": 229.5,
+      "right_input_hz": 183.0,
+      "expected_exp3b_choice": "LEFT"
+    },
+    {
+      "condition_id": "near_229p5_184",
+      "left_input_hz": 229.5,
+      "right_input_hz": 184.0,
+      "expected_exp3b_choice": "RIGHT"
+    }
+  ],
+  "a_repeats_per_condition": 20,
+  "future_inputs_per_condition": 30,
+  "different_state_snapshots_per_condition": 30,
+  "train_seed": 20260914,
+  "train_metadata_count": 150,
+  "base_choices": {
+    "near_223p5_180": "RIGHT",
+    "near_227p5_190": "RIGHT",
+    "near_225p5_183": "RIGHT",
+    "near_229p5_183": "RIGHT",
+    "near_229p5_184": "RIGHT"
+  },
+  "accepted_state_counts": {
+    "near_223p5_180": 30,
+    "near_227p5_190": 30,
+    "near_225p5_183": 30,
+    "near_229p5_183": 30,
+    "near_229p5_184": 30
+  },
+  "elapsed_seconds": 1596.6503527499735,
+  "verification": {
+    "success": true,
+    "poisson_bug_audit": {
+      "path": "experiments/results/poisson_bug_audit.md",
+      "status": "CLEAN",
+      "historical_exp3b_exp4_results_reused": true,
+      "new_replay_implementation": "fixed event-tick replay"
+    },
+    "future_poisson_trains": {
+      "saved": true,
+      "actual_event_ticks_saved": true,
+      "train_sha256": "58d721b09023354e3231f61357513571d8550683146d7008e74a1f39fe3cf0a1",
+      "dt_ms": 0.1,
+      "duration_ms": 500.0,
+      "exact_replay_all_rows": true
+    },
+    "comparison_counts": {
+      "A": 100,
+      "B": 145,
+      "C": 150,
+      "D": 150
+    },
+    "minimum_comparison_count": 100,
+    "a_same_state_same_future_exact": true,
+    "decision_rule_unchanged": true,
+    "model_parameters_unchanged": true,
+    "fixed_replay_is_the_only_future_input_substitution": true,
+    "single_spike_mechanism_not_tested": true,
+    "future_information_leakage": false,
+    "same_snapshot_cross_train_test": false,
+    "grouped_cv_safe": true,
+    "prediction_eligible_count": 502,
+    "required_outputs": {
+      "replay_results": true,
+      "variability_summary": true,
+      "predictability_ladder": true,
+      "output_verification": true
+    },
+    "unexpected_results": {
+      "A_nonidentical_choice_under_exact_replay": false,
+      "A_nonidentical_brain_event_replay": false,
+      "unexplained_non_determinism_under_exact_replay": false
+    }
+  },
+  "analysis_only_refresh": true
+}

@@ -1,0 +1,93 @@
+{
+  "success": true,
+  "backend": "Brian2 Cython runtime CPU",
+  "annotation_version": "v3.1.0",
+  "connectivity_unchanged": true,
+  "lif_model_unchanged": true,
+  "burn_in_ms": 100,
+  "snapshot_continuation_ms": 500,
+  "baseline_seed_conditions": [
+    {
+      "condition_id": "near_223p5_180",
+      "condition_group": "near_boundary",
+      "left_input_hz": 223.5,
+      "right_input_hz": 180.0,
+      "baseline_seed": 792,
+      "expected_baseline_choice": "LEFT",
+      "exp3b_fixed_margin": -2
+    },
+    {
+      "condition_id": "near_227p5_190",
+      "condition_group": "near_boundary",
+      "left_input_hz": 227.5,
+      "right_input_hz": 190.0,
+      "baseline_seed": 783,
+      "expected_baseline_choice": "RIGHT",
+      "exp3b_fixed_margin": 2
+    },
+    {
+      "condition_id": "near_225p5_183",
+      "condition_group": "near_boundary",
+      "left_input_hz": 225.5,
+      "right_input_hz": 183.0,
+      "baseline_seed": 783,
+      "expected_baseline_choice": "RIGHT",
+      "exp3b_fixed_margin": 2
+    },
+    {
+      "condition_id": "stable_left_320_160",
+      "condition_group": "stable_left_control",
+      "left_input_hz": 320.0,
+      "right_input_hz": 160.0,
+      "baseline_seed": 783,
+      "expected_baseline_choice": "LEFT",
+      "exp3b_fixed_margin": -15
+    },
+    {
+      "condition_id": "stable_right_190_260",
+      "condition_group": "stable_right_control",
+      "left_input_hz": 190.0,
+      "right_input_hz": 260.0,
+      "baseline_seed": 783,
+      "expected_baseline_choice": "RIGHT",
+      "exp3b_fixed_margin": 31
+    }
+  ],
+  "seed_only_seed_pool": [
+    783,
+    784,
+    785,
+    786,
+    787,
+    788,
+    789,
+    790,
+    791,
+    792,
+    793,
+    794,
+    795
+  ],
+  "deltas_mV": [
+    -0.1,
+    0.1,
+    -0.01,
+    0.01,
+    -0.001,
+    0.001,
+    -0.0001,
+    0.0001
+  ],
+  "target_count": 33,
+  "target_group_counts": {
+    "exp2_sensitive": 22,
+    "exp2_insensitive": 8,
+    "current_input_active": 3
+  },
+  "trial_count": 1320,
+  "choice_flip_count": 0,
+  "choice_flip_rate": 0.0,
+  "direct_threshold_crossing_count": 0,
+  "delayed_subthreshold_flip_count": 0,
+  "script_sha256": "75c6569c72d88caafceb2843682553b83fd7d90f95f90d3af550cc2121ea9758"
+}

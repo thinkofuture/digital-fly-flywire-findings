@@ -1,0 +1,186 @@
+{
+  "success": true,
+  "script_sha256": "97b2a13c7ae0a12a2860e33507e4d3ce90c935ecc57e8c4fd4e88c17a21e57e4",
+  "target_candidate_id": 74,
+  "perturbation_specs": [
+    {
+      "perturbation_case_id": "add_0ms",
+      "intervention_type": "add_spike",
+      "relative_offset_ms": 0.0,
+      "source_case_ids": [
+        "exp5_case_05",
+        "exp5_case_14"
+      ]
+    },
+    {
+      "perturbation_case_id": "add_2p2ms",
+      "intervention_type": "add_spike",
+      "relative_offset_ms": 2.2,
+      "source_case_ids": [
+        "exp5_case_06",
+        "exp5_case_15"
+      ]
+    }
+  ],
+  "snapshot_interval_ms": 15.0,
+  "snapshot_times_ms": [
+    0.0,
+    15.0,
+    30.0,
+    45.0,
+    60.0,
+    75.0,
+    90.0,
+    105.0,
+    120.0,
+    135.0,
+    150.0,
+    165.0,
+    180.0,
+    195.0,
+    210.0,
+    225.0,
+    240.0,
+    255.0,
+    270.0,
+    285.0,
+    300.0,
+    315.0,
+    330.0,
+    345.0,
+    360.0,
+    375.0,
+    390.0,
+    405.0,
+    420.0,
+    435.0,
+    450.0
+  ],
+  "condition_specs": [
+    {
+      "condition_id": "near_225p5_183",
+      "condition_group": "near_boundary",
+      "left_input_hz": 225.5,
+      "right_input_hz": 183.0,
+      "baseline_seed": 783,
+      "expected_baseline_choice": ""
+    },
+    {
+      "condition_id": "near_225p5_183",
+      "condition_group": "near_boundary",
+      "left_input_hz": 225.5,
+      "right_input_hz": 183.0,
+      "baseline_seed": 785,
+      "expected_baseline_choice": ""
+    },
+    {
+      "condition_id": "near_225p5_183",
+      "condition_group": "near_boundary",
+      "left_input_hz": 225.5,
+      "right_input_hz": 183.0,
+      "baseline_seed": 786,
+      "expected_baseline_choice": ""
+    },
+    {
+      "condition_id": "near_225p5_183",
+      "condition_group": "near_boundary",
+      "left_input_hz": 225.5,
+      "right_input_hz": 183.0,
+      "baseline_seed": 787,
+      "expected_baseline_choice": ""
+    },
+    {
+      "condition_id": "near_225p5_183",
+      "condition_group": "near_boundary",
+      "left_input_hz": 225.5,
+      "right_input_hz": 183.0,
+      "baseline_seed": 792,
+      "expected_baseline_choice": ""
+    },
+    {
+      "condition_id": "near_227p5_190",
+      "condition_group": "near_boundary",
+      "left_input_hz": 227.5,
+      "right_input_hz": 190.0,
+      "baseline_seed": 783,
+      "expected_baseline_choice": ""
+    },
+    {
+      "condition_id": "near_227p5_190",
+      "condition_group": "near_boundary",
+      "left_input_hz": 227.5,
+      "right_input_hz": 190.0,
+      "baseline_seed": 785,
+      "expected_baseline_choice": ""
+    },
+    {
+      "condition_id": "near_227p5_190",
+      "condition_group": "near_boundary",
+      "left_input_hz": 227.5,
+      "right_input_hz": 190.0,
+      "baseline_seed": 786,
+      "expected_baseline_choice": ""
+    },
+    {
+      "condition_id": "near_227p5_190",
+      "condition_group": "near_boundary",
+      "left_input_hz": 227.5,
+      "right_input_hz": 190.0,
+      "baseline_seed": 787,
+      "expected_baseline_choice": ""
+    },
+    {
+      "condition_id": "near_227p5_190",
+      "condition_group": "near_boundary",
+      "left_input_hz": 227.5,
+      "right_input_hz": 190.0,
+      "baseline_seed": 792,
+      "expected_baseline_choice": ""
+    },
+    {
+      "condition_id": "stable_left_320_160",
+      "condition_group": "stable_control",
+      "left_input_hz": 320.0,
+      "right_input_hz": 160.0,
+      "baseline_seed": 783,
+      "expected_baseline_choice": ""
+    },
+    {
+      "condition_id": "stable_left_320_160",
+      "condition_group": "stable_control",
+      "left_input_hz": 320.0,
+      "right_input_hz": 160.0,
+      "baseline_seed": 792,
+      "expected_baseline_choice": ""
+    },
+    {
+      "condition_id": "stable_right_190_260",
+      "condition_group": "stable_control",
+      "left_input_hz": 190.0,
+      "right_input_hz": 260.0,
+      "baseline_seed": 783,
+      "expected_baseline_choice": ""
+    },
+    {
+      "condition_id": "stable_right_190_260",
+      "condition_group": "stable_control",
+      "left_input_hz": 190.0,
+      "right_input_hz": 260.0,
+      "baseline_seed": 792,
+      "expected_baseline_choice": ""
+    }
+  ],
+  "verification": {
+    "success": true,
+    "context_pair_count": 1840,
+    "matched_applied_count": 1722,
+    "feature_row_count": 866,
+    "flip_count": 7,
+    "no_flip_count": 859,
+    "snapshot_family_count": 14,
+    "identical_replay_all_exact": true,
+    "future_events_excluded": true,
+    "snapshot_family_group_split": true,
+    "elapsed_seconds": 4326.030693417182
+  }
+}

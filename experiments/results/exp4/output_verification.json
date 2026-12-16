@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "candidate_count": 113,
+  "causal_trial_count": 1130,
+  "causal_choice_flip_count": 26,
+  "decision_sensitive_count": 88,
+  "micro_target_count": 10,
+  "micro_trial_count": 400,
+  "direct_threshold_rule_unchanged": true
+}

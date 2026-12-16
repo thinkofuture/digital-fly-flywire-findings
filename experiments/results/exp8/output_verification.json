@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "context_pair_count": 1840,
+  "matched_applied_count": 1722,
+  "feature_row_count": 866,
+  "flip_count": 7,
+  "no_flip_count": 859,
+  "snapshot_family_count": 14,
+  "identical_replay_all_exact": true,
+  "future_events_excluded": true,
+  "snapshot_family_group_split": true,
+  "elapsed_seconds": 4326.030693417182
+}

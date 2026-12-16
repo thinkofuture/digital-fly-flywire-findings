@@ -1,0 +1,59 @@
+{
+  "success": true,
+  "experiment": "Experiment 10",
+  "finalized_from_completed_cv_run": true,
+  "poisson_bug_audit": {
+    "path": "experiments/results/poisson_bug_audit.md",
+    "status": "CLEAN",
+    "historical_exp3b_exp4_results_reused": true,
+    "new_replay_implementation": "fixed event-tick replay"
+  },
+  "condition_count": 7,
+  "all_replay_rows": 1210,
+  "undecided_rows_preserved": 160,
+  "binary_sample_count": 1000,
+  "binary_left_count": 500,
+  "binary_right_count": 500,
+  "binary_balance_difference": 0,
+  "trajectory_count": 121,
+  "selected_trajectory_count": 121,
+  "same_snapshot_cross_train_test": false,
+  "same_trajectory_cross_train_test": false,
+  "future_information_leakage": false,
+  "grouped_cv_safe": true,
+  "future_poisson_trains": {
+    "saved": true,
+    "actual_event_ticks_saved": true,
+    "train_sha256": "1a8ae4c1154a18d18854245b4bf3b8c5da9970f3cb069f2ceba9a92ed3b24f5d",
+    "train_count": 70,
+    "dt_ms": 0.1,
+    "duration_ms": 500.0,
+    "exact_replay_all_rows": true
+  },
+  "oracle_replay_control": {
+    "checked_trajectory_count": 121,
+    "choice_consistent": true,
+    "brain_event_consistent": true,
+    "full_state_plus_exact_future_reaches_100_percent": true
+  },
+  "decision_rule_unchanged": true,
+  "model_parameters_unchanged": true,
+  "connectome_unchanged": true,
+  "lif_model_unchanged": true,
+  "backend": "Brian2 Cython runtime CPU",
+  "single_spike_mechanism_not_tested": true,
+  "required_outputs": {
+    "state_completeness_script": true,
+    "dataset_manifest": true,
+    "predictability_curve": true,
+    "model_results": true,
+    "output_verification": true,
+    "future_input_trains": true,
+    "future_input_metadata": true,
+    "predictability_plot": true,
+    "brain_fraction_plot": true
+  },
+  "layer_count": 12,
+  "l5_balanced_accuracy": 0.735,
+  "l5_to_l6_balanced_accuracy_gain": 0.265
+}

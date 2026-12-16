@@ -1,0 +1,166 @@
+{
+  "baseline_id": "baseline-exp1-exp3",
+  "captured_at_utc": "2026-09-13T06:28:45.858463+00:00",
+  "scope": "Pre-existing FlyWire v783 + LIF + Experiment 1-3 environment before the v3.1.0 metadata layer; v3 files and this baseline directory are post-capture additions.",
+  "source_commit": "a3db62f9436074e485c0278290c2164ed6150808",
+  "source_branch": "main",
+  "preexisting_worktree": {
+    "tracked_modified": [
+      "code/run_brian2_cuda.py",
+      "data/benchmark-results.csv"
+    ],
+    "untracked_root": "experiments/",
+    "tracked_worktree_hashes": {
+      "code/run_brian2_cuda.py": {
+        "bytes": 21315,
+        "sha256": "91e7cdaaabbdf43b064e86c80762fcf88d1fc0ac89b4df063e393e55bb88f699"
+      },
+      "data/benchmark-results.csv": {
+        "bytes": 164699,
+        "sha256": "2f0fe83a6316bcec330a59345309e1dec351904f5d7188a140422a0eea1a3cc2"
+      }
+    }
+  },
+  "environment": {
+    "os": "macOS 26.3.1 (a)",
+    "architecture": "arm64",
+    "python": "3.10.21",
+    "brian2": "2.8.0.4",
+    "numpy": "1.26.4",
+    "compiler": "Apple clang 17",
+    "python_executable": "$CONDA_PREFIX/bin/python"
+  },
+  "connectome": {
+    "release": "FlyWire v783",
+    "neuron_count": 138639,
+    "connectivity_rows": 15091983,
+    "files": {
+      "data/2025_Completeness_783.csv": {
+        "bytes": 3465987,
+        "sha256": "52b0ac6094cd32c546f8d4c341e094376f48f4e791f8db9b166de5dff8199ea4"
+      },
+      "data/2025_Connectivity_783.parquet": {
+        "bytes": 100804642,
+        "sha256": "efeb23fb99098e9c390f6869969b2a121a2ee92c833cfc45ecb2c1d8e1af0347"
+      }
+    }
+  },
+  "annotation_v2_1_0": {
+    "release": "v2.1.0",
+    "upstream_tag_commit": "ebd66db2596fcc39c6950fb54ea3efa00f7fe8a0",
+    "original_path": "experiments/results/exp3/flywire_annotations_v2.1.0.tsv",
+    "canonical_copy_path": "data/annotations/v2.1.0/Supplemental_file1_neuron_annotations.tsv",
+    "bytes": 27015208,
+    "sha256": "30be6c73975a70c56d930e27911f36455d3886e15abf383b78edd2a5d679e0b6",
+    "rows": 139255
+  },
+  "lif_parameters": {
+    "v_0": "-52. mV",
+    "v_rst": "-52. mV",
+    "v_th": "-45. mV",
+    "t_mbr": "20. ms",
+    "tau": "5. ms",
+    "t_rfc": "2.2 ms",
+    "t_dly": "1.8 ms",
+    "w_syn": "275. uV",
+    "r_poi": "200. Hz",
+    "r_poi2": "0. Hz",
+    "f_poi": "250",
+    "eqs": "\ndv/dt = (v_0 - v + g) / t_mbr : volt (unless refractory)\ndg/dt = -g / tau               : volt (unless refractory) \nrfc                           : second\n",
+    "eq_th": "v > v_th",
+    "eq_rst": "v = v_rst; w = 0; g = 0 * mV"
+  },
+  "experiment_configs": {
+    "experiment_1": {
+      "result_summaries": [
+        "experiments/results/A1_summary.json",
+        "experiments/results/A2_summary.json",
+        "experiments/results/B_summary.json"
+      ],
+      "seed": 783,
+      "duration_s": 0.1,
+      "dt_ms": 0.1,
+      "input": "upstream sugar GRNs, 200 Hz, N=1 PoissonInput per target",
+      "target_count": 21,
+      "perturbation": "B zeros outgoing weights of the 21 sugar GRNs"
+    },
+    "experiment_2": {
+      "config_path": "experiments/results/exp2/run_metadata.json",
+      "backend": "Brian2 Cython runtime CPU",
+      "seed": 783,
+      "dt_ms": 0.1,
+      "burn_ms": 100,
+      "follow_ms": 500,
+      "deltas_mV": [
+        -1.0,
+        1.0,
+        -0.1,
+        0.1,
+        -0.01,
+        0.01,
+        -0.001,
+        0.001,
+        -0.0001,
+        0.0001
+      ],
+      "model_parameters": {
+        "v_0": "-52. mV",
+        "v_rst": "-52. mV",
+        "v_th": "-45. mV",
+        "t_mbr": "20. ms",
+        "tau": "5. ms",
+        "t_rfc": "2.2 ms",
+        "t_dly": "1.8 ms",
+        "w_syn": "275. uV",
+        "r_poi": "200. Hz",
+        "r_poi2": "0. Hz",
+        "f_poi": "250",
+        "eqs": "\ndv/dt = (v_0 - v + g) / t_mbr : volt (unless refractory)\ndg/dt = -g / tau               : volt (unless refractory) \nrfc                           : second\n",
+        "eq_th": "v > v_th",
+        "eq_rst": "v = v_rst; w = 0; g = 0 * mV"
+      }
+    },
+    "experiment_3": {
+      "protocol_path": "experiments/results/exp3/protocol.json",
+      "design_path": "experiments/results/exp3/frozen_design.json",
+      "annotation_version": "v2.1.0",
+      "candidate": "p9_220",
+      "p9_ids": [
+        720575940627652358,
+        720575940635872101
+      ],
+      "readout_ids": [
+        "720575940629327659",
+        "720575940604737708"
+      ],
+      "seed": 783,
+      "burn_ms": 100,
+      "decision_time_ms": 500,
+      "deltas_mV": [
+        -0.1,
+        0.1,
+        -0.01,
+        0.01,
+        -0.001,
+        0.001,
+        -0.0001,
+        0.0001
+      ]
+    }
+  },
+  "historical_result_hashes": {
+    "manifest_path": "experiments/baseline/historical_result_hashes.sha256",
+    "file_count": 783,
+    "total_bytes": 3102080660,
+    "includes": "All files present below experiments/results at capture time, including original Experiment 1-3 outputs and the historical v2.1.0 TSV."
+  },
+  "integrity_policy": {
+    "do_not_modify": [
+      "data/2025_Completeness_783.csv",
+      "data/2025_Connectivity_783.parquet",
+      "experiments/results/** historical files",
+      "Experiment 1-3 LIF/backend/configuration"
+    ],
+    "annotation_upgrade": "Additive metadata only; v2.1.0 remains the historical Experiment 1-3 binding."
+  }
+}

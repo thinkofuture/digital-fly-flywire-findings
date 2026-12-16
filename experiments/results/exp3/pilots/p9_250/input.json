@@ -1,0 +1,11 @@
+{
+  "candidate": "p9_250",
+  "p9_ids": [
+    720575940627652358,
+    720575940635872101
+  ],
+  "p9_rate_hz": 250.0,
+  "sensory_ids": [],
+  "sensory_rate_hz": 250.0,
+  "missing_ids": []
+}

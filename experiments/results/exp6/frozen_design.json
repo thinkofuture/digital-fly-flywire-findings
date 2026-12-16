@@ -1,0 +1,390 @@
+{
+  "success": true,
+  "annotation_version": "v3.1.0",
+  "connectivity_model": "FlyWire v783",
+  "backend": "Brian2 Cython runtime CPU",
+  "burn_in_ms": 100.0,
+  "snapshot_continuation_ms": 500.0,
+  "dt_ms": 0.1,
+  "seed_values": [
+    783,
+    784,
+    785,
+    786,
+    787,
+    792
+  ],
+  "near_condition_defs": [
+    [
+      "near_223p5_180",
+      223.5,
+      180.0
+    ],
+    [
+      "near_227p5_190",
+      227.5,
+      190.0
+    ],
+    [
+      "near_225p5_183",
+      225.5,
+      183.0
+    ],
+    [
+      "near_229p5_183",
+      229.5,
+      183.0
+    ]
+  ],
+  "stable_condition_defs": [
+    [
+      "stable_left_320_160",
+      320.0,
+      160.0
+    ],
+    [
+      "stable_right_190_260",
+      190.0,
+      260.0
+    ]
+  ],
+  "stable_seed_values": [
+    783,
+    792
+  ],
+  "timing_window_delays_ms": [
+    0.1,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0
+  ],
+  "case_count": 17,
+  "primary_case_ids": [
+    "exp5_case_10",
+    "exp5_case_17",
+    "exp5_case_08",
+    "exp5_case_14",
+    "exp5_case_12"
+  ],
+  "decision_rule": "LEFT if L-R>=max(2,0.05*(L+R)); RIGHT if R-L>=max(2,0.05*(L+R)); else UNDECIDED",
+  "classification_rule": {
+    "Robust": "realized_count>=5, applicability_rate>=0.5, context_flip_rate>=0.5, same_direction_flip_rate>=0.5",
+    "Reversed": "any reverse_direction_flip_count>0",
+    "Fragile": "no flip, context_flip_rate<0.1, or applicability_rate<0.2",
+    "Context-dependent": "all remaining cases"
+  },
+  "contexts": [
+    {
+      "condition_id": "near_223p5_180",
+      "condition_group": "near_boundary",
+      "left_input_hz": 223.5,
+      "right_input_hz": 180.0,
+      "baseline_seed": 783,
+      "expected_baseline_choice": "",
+      "snapshot_id": "near_223p5_180__seed_783",
+      "baseline_choice": "UNDECIDED",
+      "baseline_replay_exact": true
+    },
+    {
+      "condition_id": "near_223p5_180",
+      "condition_group": "near_boundary",
+      "left_input_hz": 223.5,
+      "right_input_hz": 180.0,
+      "baseline_seed": 784,
+      "expected_baseline_choice": "",
+      "snapshot_id": "near_223p5_180__seed_784",
+      "baseline_choice": "UNDECIDED",
+      "baseline_replay_exact": true
+    },
+    {
+      "condition_id": "near_223p5_180",
+      "condition_group": "near_boundary",
+      "left_input_hz": 223.5,
+      "right_input_hz": 180.0,
+      "baseline_seed": 785,
+      "expected_baseline_choice": "",
+      "snapshot_id": "near_223p5_180__seed_785",
+      "baseline_choice": "RIGHT",
+      "baseline_replay_exact": true
+    },
+    {
+      "condition_id": "near_223p5_180",
+      "condition_group": "near_boundary",
+      "left_input_hz": 223.5,
+      "right_input_hz": 180.0,
+      "baseline_seed": 786,
+      "expected_baseline_choice": "",
+      "snapshot_id": "near_223p5_180__seed_786",
+      "baseline_choice": "RIGHT",
+      "baseline_replay_exact": true
+    },
+    {
+      "condition_id": "near_223p5_180",
+      "condition_group": "near_boundary",
+      "left_input_hz": 223.5,
+      "right_input_hz": 180.0,
+      "baseline_seed": 787,
+      "expected_baseline_choice": "",
+      "snapshot_id": "near_223p5_180__seed_787",
+      "baseline_choice": "RIGHT",
+      "baseline_replay_exact": true
+    },
+    {
+      "condition_id": "near_223p5_180",
+      "condition_group": "near_boundary",
+      "left_input_hz": 223.5,
+      "right_input_hz": 180.0,
+      "baseline_seed": 792,
+      "expected_baseline_choice": "",
+      "snapshot_id": "near_223p5_180__seed_792",
+      "baseline_choice": "LEFT",
+      "baseline_replay_exact": true
+    },
+    {
+      "condition_id": "near_227p5_190",
+      "condition_group": "near_boundary",
+      "left_input_hz": 227.5,
+      "right_input_hz": 190.0,
+      "baseline_seed": 783,
+      "expected_baseline_choice": "",
+      "snapshot_id": "near_227p5_190__seed_783",
+      "baseline_choice": "RIGHT",
+      "baseline_replay_exact": true
+    },
+    {
+      "condition_id": "near_227p5_190",
+      "condition_group": "near_boundary",
+      "left_input_hz": 227.5,
+      "right_input_hz": 190.0,
+      "baseline_seed": 784,
+      "expected_baseline_choice": "",
+      "snapshot_id": "near_227p5_190__seed_784",
+      "baseline_choice": "UNDECIDED",
+      "baseline_replay_exact": true
+    },
+    {
+      "condition_id": "near_227p5_190",
+      "condition_group": "near_boundary",
+      "left_input_hz": 227.5,
+      "right_input_hz": 190.0,
+      "baseline_seed": 785,
+      "expected_baseline_choice": "",
+      "snapshot_id": "near_227p5_190__seed_785",
+      "baseline_choice": "LEFT",
+      "baseline_replay_exact": true
+    },
+    {
+      "condition_id": "near_227p5_190",
+      "condition_group": "near_boundary",
+      "left_input_hz": 227.5,
+      "right_input_hz": 190.0,
+      "baseline_seed": 786,
+      "expected_baseline_choice": "",
+      "snapshot_id": "near_227p5_190__seed_786",
+      "baseline_choice": "RIGHT",
+      "baseline_replay_exact": true
+    },
+    {
+      "condition_id": "near_227p5_190",
+      "condition_group": "near_boundary",
+      "left_input_hz": 227.5,
+      "right_input_hz": 190.0,
+      "baseline_seed": 787,
+      "expected_baseline_choice": "",
+      "snapshot_id": "near_227p5_190__seed_787",
+      "baseline_choice": "RIGHT",
+      "baseline_replay_exact": true
+    },
+    {
+      "condition_id": "near_227p5_190",
+      "condition_group": "near_boundary",
+      "left_input_hz": 227.5,
+      "right_input_hz": 190.0,
+      "baseline_seed": 792,
+      "expected_baseline_choice": "",
+      "snapshot_id": "near_227p5_190__seed_792",
+      "baseline_choice": "LEFT",
+      "baseline_replay_exact": true
+    },
+    {
+      "condition_id": "near_225p5_183",
+      "condition_group": "near_boundary",
+      "left_input_hz": 225.5,
+      "right_input_hz": 183.0,
+      "baseline_seed": 783,
+      "expected_baseline_choice": "",
+      "snapshot_id": "near_225p5_183__seed_783",
+      "baseline_choice": "RIGHT",
+      "baseline_replay_exact": true
+    },
+    {
+      "condition_id": "near_225p5_183",
+      "condition_group": "near_boundary",
+      "left_input_hz": 225.5,
+      "right_input_hz": 183.0,
+      "baseline_seed": 784,
+      "expected_baseline_choice": "",
+      "snapshot_id": "near_225p5_183__seed_784",
+      "baseline_choice": "UNDECIDED",
+      "baseline_replay_exact": true
+    },
+    {
+      "condition_id": "near_225p5_183",
+      "condition_group": "near_boundary",
+      "left_input_hz": 225.5,
+      "right_input_hz": 183.0,
+      "baseline_seed": 785,
+      "expected_baseline_choice": "",
+      "snapshot_id": "near_225p5_183__seed_785",
+      "baseline_choice": "RIGHT",
+      "baseline_replay_exact": true
+    },
+    {
+      "condition_id": "near_225p5_183",
+      "condition_group": "near_boundary",
+      "left_input_hz": 225.5,
+      "right_input_hz": 183.0,
+      "baseline_seed": 786,
+      "expected_baseline_choice": "",
+      "snapshot_id": "near_225p5_183__seed_786",
+      "baseline_choice": "RIGHT",
+      "baseline_replay_exact": true
+    },
+    {
+      "condition_id": "near_225p5_183",
+      "condition_group": "near_boundary",
+      "left_input_hz": 225.5,
+      "right_input_hz": 183.0,
+      "baseline_seed": 787,
+      "expected_baseline_choice": "",
+      "snapshot_id": "near_225p5_183__seed_787",
+      "baseline_choice": "RIGHT",
+      "baseline_replay_exact": true
+    },
+    {
+      "condition_id": "near_225p5_183",
+      "condition_group": "near_boundary",
+      "left_input_hz": 225.5,
+      "right_input_hz": 183.0,
+      "baseline_seed": 792,
+      "expected_baseline_choice": "",
+      "snapshot_id": "near_225p5_183__seed_792",
+      "baseline_choice": "LEFT",
+      "baseline_replay_exact": true
+    },
+    {
+      "condition_id": "near_229p5_183",
+      "condition_group": "near_boundary",
+      "left_input_hz": 229.5,
+      "right_input_hz": 183.0,
+      "baseline_seed": 783,
+      "expected_baseline_choice": "",
+      "snapshot_id": "near_229p5_183__seed_783",
+      "baseline_choice": "UNDECIDED",
+      "baseline_replay_exact": true
+    },
+    {
+      "condition_id": "near_229p5_183",
+      "condition_group": "near_boundary",
+      "left_input_hz": 229.5,
+      "right_input_hz": 183.0,
+      "baseline_seed": 784,
+      "expected_baseline_choice": "",
+      "snapshot_id": "near_229p5_183__seed_784",
+      "baseline_choice": "UNDECIDED",
+      "baseline_replay_exact": true
+    },
+    {
+      "condition_id": "near_229p5_183",
+      "condition_group": "near_boundary",
+      "left_input_hz": 229.5,
+      "right_input_hz": 183.0,
+      "baseline_seed": 785,
+      "expected_baseline_choice": "",
+      "snapshot_id": "near_229p5_183__seed_785",
+      "baseline_choice": "RIGHT",
+      "baseline_replay_exact": true
+    },
+    {
+      "condition_id": "near_229p5_183",
+      "condition_group": "near_boundary",
+      "left_input_hz": 229.5,
+      "right_input_hz": 183.0,
+      "baseline_seed": 786,
+      "expected_baseline_choice": "",
+      "snapshot_id": "near_229p5_183__seed_786",
+      "baseline_choice": "RIGHT",
+      "baseline_replay_exact": true
+    },
+    {
+      "condition_id": "near_229p5_183",
+      "condition_group": "near_boundary",
+      "left_input_hz": 229.5,
+      "right_input_hz": 183.0,
+      "baseline_seed": 787,
+      "expected_baseline_choice": "",
+      "snapshot_id": "near_229p5_183__seed_787",
+      "baseline_choice": "RIGHT",
+      "baseline_replay_exact": true
+    },
+    {
+      "condition_id": "near_229p5_183",
+      "condition_group": "near_boundary",
+      "left_input_hz": 229.5,
+      "right_input_hz": 183.0,
+      "baseline_seed": 792,
+      "expected_baseline_choice": "",
+      "snapshot_id": "near_229p5_183__seed_792",
+      "baseline_choice": "LEFT",
+      "baseline_replay_exact": true
+    },
+    {
+      "condition_id": "stable_left_320_160",
+      "condition_group": "stable_control",
+      "left_input_hz": 320.0,
+      "right_input_hz": 160.0,
+      "baseline_seed": 783,
+      "expected_baseline_choice": "",
+      "snapshot_id": "stable_left_320_160__seed_783",
+      "baseline_choice": "LEFT",
+      "baseline_replay_exact": true
+    },
+    {
+      "condition_id": "stable_left_320_160",
+      "condition_group": "stable_control",
+      "left_input_hz": 320.0,
+      "right_input_hz": 160.0,
+      "baseline_seed": 792,
+      "expected_baseline_choice": "",
+      "snapshot_id": "stable_left_320_160__seed_792",
+      "baseline_choice": "LEFT",
+      "baseline_replay_exact": true
+    },
+    {
+      "condition_id": "stable_right_190_260",
+      "condition_group": "stable_control",
+      "left_input_hz": 190.0,
+      "right_input_hz": 260.0,
+      "baseline_seed": 783,
+      "expected_baseline_choice": "",
+      "snapshot_id": "stable_right_190_260__seed_783",
+      "baseline_choice": "RIGHT",
+      "baseline_replay_exact": true
+    },
+    {
+      "condition_id": "stable_right_190_260",
+      "condition_group": "stable_control",
+      "left_input_hz": 190.0,
+      "right_input_hz": 260.0,
+      "baseline_seed": 792,
+      "expected_baseline_choice": "",
+      "snapshot_id": "stable_right_190_260__seed_792",
+      "baseline_choice": "RIGHT",
+      "baseline_replay_exact": true
+    }
+  ],
+  "script_sha256": "8797b30fa3d5a9773b58e54ffcfabe17cdce57685a99478bce4cb0c4396d6d35"
+}

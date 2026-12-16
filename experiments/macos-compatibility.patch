@@ -1,0 +1,14 @@
+diff --git a/code/run_brian2_cuda.py b/code/run_brian2_cuda.py
+index 36be62b..1ee02f0 100644
+--- a/code/run_brian2_cuda.py
++++ b/code/run_brian2_cuda.py
+@@ -203,6 +203,9 @@ def _run_standalone_benchmark(t_run_sec, n_run, use_cuda, exc, exc2, slnc,
+         set_device('cuda_standalone', build_on_run=False)
+     else:
+         set_device('cpp_standalone', build_on_run=False)
++        if __import__('sys').platform == 'darwin':
++            # Bound compiler memory on Apple Silicon machines with 16 GB RAM.
++            prefs.devices.cpp_standalone.extra_make_args_unix = ['-j2']
+ 
+     device_location = 'GPU' if use_cuda else 'CPU'
+     t_run = t_run_sec * 1000 * ms

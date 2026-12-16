@@ -1,0 +1,14 @@
+{
+  "python_seed": 783,
+  "numpy_seed": 783,
+  "brian2_seed": 783,
+  "seed_set_after_device_activation": true,
+  "cpp_seed_statement": "brian::_random_generators[_i].seed(783L + _i)",
+  "A1_A2_main_cpp_identical": true,
+  "A1_main_sha256": "4f8b4a4b24b52f529ae27f880828d48f405ffaaeff4343982336cc4895e051fe",
+  "A1_B_poisson_code_identical": true,
+  "poisson_inputs": 21,
+  "stimulated_spike_trains_identical": true,
+  "openmp_threads": 0,
+  "notes": "std::random_device initialization is overwritten by the explicit seed before any Poisson draw. Upstream CPU runner and paper model contain no seed() calls or separate custom RNG. No NumPy default_rng is used."
+}

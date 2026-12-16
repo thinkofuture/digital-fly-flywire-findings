@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "trial_count": 520,
+  "applied_trial_count": 520,
+  "skipped_trial_count": 0,
+  "single_spike_trial_count": 515,
+  "single_spike_flip_count": 17,
+  "timing_only_flip_count": 1,
+  "left_to_right_count": 0,
+  "right_to_left_count": 17,
+  "flip_count": 17,
+  "stable_control_flip_count": 0,
+  "insensitive_control_flip_count": 0,
+  "random_control_flip_count": 0,
+  "decision_sensitive_trial_count": 485,
+  "minimal_changed_spike_count": 1,
+  "direct_threshold_rule_unchanged": true,
+  "connectivity_unchanged": true,
+  "model_parameters_unchanged": true
+}

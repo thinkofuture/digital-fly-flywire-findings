@@ -1,0 +1,133 @@
+{
+  "A": {
+    "baseline_spikes": 1700,
+    "other_spikes": 1700,
+    "spike_count_difference": 0,
+    "baseline_active": 339,
+    "other_active": 339,
+    "active_neuron_jaccard": 1.0,
+    "firing_rate_correlation_all_neurons": 0.9999999999999999,
+    "firing_rate_correlation_active_union": 1.0,
+    "per_neuron_count_equality": true,
+    "exact_spike_train_equality": true,
+    "spike_time_tolerance_ms": 1e-09,
+    "raw_timestamp_equality": true,
+    "first_difference_ms": null,
+    "count_affected_neurons": 0,
+    "spike_train_affected_neurons": 0
+  },
+  "B": {
+    "baseline_spikes": 1700,
+    "other_spikes": 472,
+    "spike_count_difference": -1228,
+    "baseline_active": 339,
+    "other_active": 21,
+    "active_neuron_jaccard": 0.061946902654867256,
+    "firing_rate_correlation_all_neurons": 0.7719413995018044,
+    "firing_rate_correlation_active_union": 0.8512301152771735,
+    "per_neuron_count_equality": false,
+    "exact_spike_train_equality": false,
+    "spike_time_tolerance_ms": 1e-09,
+    "raw_timestamp_equality": false,
+    "first_difference_ms": 4.7,
+    "count_affected_neurons": 318,
+    "spike_train_affected_neurons": 318,
+    "stimulated_target_spike_trains_identical": true,
+    "downstream_count_affected_excluding_targets": 318,
+    "largest_count_differences": [
+      {
+        "neuron_index": 56459,
+        "flywire_id": "720575940622695448",
+        "A1_spikes": 17,
+        "A2_spikes": 17,
+        "B_spikes": 0,
+        "B_minus_A1": -17,
+        "is_stimulated_target": false
+      },
+      {
+        "neuron_index": 95808,
+        "flywire_id": "720575940629888530",
+        "A1_spikes": 17,
+        "A2_spikes": 17,
+        "B_spikes": 0,
+        "B_minus_A1": -17,
+        "is_stimulated_target": false
+      },
+      {
+        "neuron_index": 82138,
+        "flywire_id": "720575940627383685",
+        "A1_spikes": 14,
+        "A2_spikes": 14,
+        "B_spikes": 0,
+        "B_minus_A1": -14,
+        "is_stimulated_target": false
+      },
+      {
+        "neuron_index": 41254,
+        "flywire_id": "720575940619973712",
+        "A1_spikes": 13,
+        "A2_spikes": 13,
+        "B_spikes": 0,
+        "B_minus_A1": -13,
+        "is_stimulated_target": false
+      },
+      {
+        "neuron_index": 124039,
+        "flywire_id": "720575940638103349",
+        "A1_spikes": 13,
+        "A2_spikes": 13,
+        "B_spikes": 0,
+        "B_minus_A1": -13,
+        "is_stimulated_target": false
+      },
+      {
+        "neuron_index": 45977,
+        "flywire_id": "720575940620874757",
+        "A1_spikes": 12,
+        "A2_spikes": 12,
+        "B_spikes": 0,
+        "B_minus_A1": -12,
+        "is_stimulated_target": false
+      },
+      {
+        "neuron_index": 75279,
+        "flywire_id": "720575940626191306",
+        "A1_spikes": 12,
+        "A2_spikes": 12,
+        "B_spikes": 0,
+        "B_minus_A1": -12,
+        "is_stimulated_target": false
+      },
+      {
+        "neuron_index": 33909,
+        "flywire_id": "720575940618165019",
+        "A1_spikes": 11,
+        "A2_spikes": 11,
+        "B_spikes": 0,
+        "B_minus_A1": -11,
+        "is_stimulated_target": false
+      },
+      {
+        "neuron_index": 109395,
+        "flywire_id": "720575940632648612",
+        "A1_spikes": 11,
+        "A2_spikes": 11,
+        "B_spikes": 0,
+        "B_minus_A1": -11,
+        "is_stimulated_target": false
+      },
+      {
+        "neuron_index": 111912,
+        "flywire_id": "720575940633277209",
+        "A1_spikes": 11,
+        "A2_spikes": 11,
+        "B_spikes": 0,
+        "B_minus_A1": -11,
+        "is_stimulated_target": false
+      }
+    ]
+  },
+  "duration_s": 0.1,
+  "seed": 783,
+  "divergence_definition": "sum_i abs(count_baseline_i - count_perturbed_i) in non-overlapping 10 ms windows"
+}

@@ -1,0 +1,256 @@
+{
+  "success": true,
+  "boundary_found": true,
+  "annotation_version": "v3.1.0",
+  "annotation_side_mapping": {
+    "p9_left": 720575940635872101,
+    "p9_right": 720575940627652358,
+    "d_na02_left": 720575940629327659,
+    "d_na02_right": 720575940604737708
+  },
+  "protocol": {
+    "backend": "Brian2 Cython runtime CPU",
+    "connectivity_unchanged": true,
+    "lif_model_unchanged": true,
+    "burn_in_ms": 100,
+    "snapshot_continuation_ms": 500,
+    "fixed_seed": 783,
+    "stability_seeds": [
+      784,
+      785,
+      786,
+      787,
+      788,
+      789,
+      790,
+      791,
+      792,
+      793,
+      794,
+      795
+    ],
+    "dt_ms": 0.1,
+    "decision_rule": "LEFT if L-R>=max(2,0.05*(L+R)); RIGHT if R-L>=max(2,0.05*(L+R)); else UNDECIDED",
+    "decision_margin": "right_spikes - left_spikes",
+    "neuron_perturbation": false,
+    "coarse_pairs_found": 10,
+    "coarse_anchors": [
+      {
+        "left_input_hz": 232.5,
+        "right_input_hz": 190.0
+      },
+      {
+        "left_input_hz": 227.5,
+        "right_input_hz": 180.0
+      },
+      {
+        "left_input_hz": 260.0,
+        "right_input_hz": 197.5
+      }
+    ],
+    "fine_windows": [
+      {
+        "left_min_hz": 227.5,
+        "left_max_hz": 237.5,
+        "right_min_hz": 185.0,
+        "right_max_hz": 195.0,
+        "anchor_left_hz": 232.5,
+        "anchor_right_hz": 190.0
+      },
+      {
+        "left_min_hz": 222.5,
+        "left_max_hz": 232.5,
+        "right_min_hz": 180.0,
+        "right_max_hz": 185.0,
+        "anchor_left_hz": 227.5,
+        "anchor_right_hz": 180.0
+      },
+      {
+        "left_min_hz": 255.0,
+        "left_max_hz": 260.0,
+        "right_min_hz": 192.5,
+        "right_max_hz": 202.5,
+        "anchor_left_hz": 260.0,
+        "anchor_right_hz": 197.5
+      }
+    ],
+    "half_hz_windows": [],
+    "control_conditions": [
+      {
+        "left_input_hz": 280.0,
+        "right_input_hz": 160.0
+      },
+      {
+        "left_input_hz": 300.0,
+        "right_input_hz": 160.0
+      },
+      {
+        "left_input_hz": 320.0,
+        "right_input_hz": 160.0
+      },
+      {
+        "left_input_hz": 300.0,
+        "right_input_hz": 180.0
+      },
+      {
+        "left_input_hz": 320.0,
+        "right_input_hz": 180.0
+      }
+    ]
+  },
+  "coarse_scan": {
+    "left_min_hz": 180.0,
+    "left_max_hz": 260.0,
+    "right_min_hz": 180.0,
+    "right_max_hz": 260.0,
+    "step_hz": 5.0,
+    "condition_count": 289
+  },
+  "fine_scan": {
+    "condition_count": 247,
+    "half_hz_condition_count": 0
+  },
+  "control_scan": {
+    "condition_count": 5,
+    "purpose": "input-only extension for seed-stable LEFT control"
+  },
+  "minimum_abs_decision_margin": {
+    "left_input_hz": 210.0,
+    "right_input_hz": 180.0,
+    "decision": "UNDECIDED",
+    "decision_margin": 0,
+    "abs_decision_margin": 0,
+    "total_brain_spikes": 869,
+    "scan_phase": "coarse"
+  },
+  "minimum_input_change_for_left_right_flip": {
+    "axis": "left_input_hz",
+    "left_input_hz_1": 223.5,
+    "right_input_hz_1": 180.0,
+    "decision_1": "LEFT",
+    "decision_margin_1": -2,
+    "left_input_hz_2": 224.5,
+    "right_input_hz_2": 180.0,
+    "decision_2": "RIGHT",
+    "decision_margin_2": 2,
+    "input_change_hz": 1.0,
+    "pair_score": 4.0,
+    "scan_phase": "fine"
+  },
+  "stable_left_control": {
+    "left_input_hz": 320.0,
+    "right_input_hz": 160.0,
+    "condition_role": "stable_left_control",
+    "fixed_seed_decision": "LEFT",
+    "fixed_seed_margin": -15,
+    "left_fraction": 1.0,
+    "right_fraction": 0.0,
+    "undecided_fraction": 0.0,
+    "margin_mean": -10.75,
+    "margin_std": 3.031088913245535,
+    "margin_min": -17,
+    "margin_max": -7,
+    "stability_label": "stable_left"
+  },
+  "stable_right_control": {
+    "left_input_hz": 190.0,
+    "right_input_hz": 260.0,
+    "condition_role": "stable_right_control",
+    "fixed_seed_decision": "RIGHT",
+    "fixed_seed_margin": 31,
+    "left_fraction": 0.0,
+    "right_fraction": 1.0,
+    "undecided_fraction": 0.0,
+    "margin_mean": 17.666666666666668,
+    "margin_std": 3.704351795148811,
+    "margin_min": 9,
+    "margin_max": 24,
+    "stability_label": "stable_right"
+  },
+  "near_boundary_conditions": [
+    {
+      "left_input_hz": 227.5,
+      "right_input_hz": 190.0,
+      "condition_role": "near_boundary",
+      "fixed_seed_decision": "RIGHT",
+      "fixed_seed_margin": 2,
+      "left_fraction": 0.1666666666666666,
+      "right_fraction": 0.6666666666666666,
+      "undecided_fraction": 0.1666666666666666,
+      "margin_mean": 5.833333333333333,
+      "margin_std": 5.610010893235612,
+      "margin_min": -2,
+      "margin_max": 14,
+      "stability_label": "stochastic_left_right"
+    },
+    {
+      "left_input_hz": 223.5,
+      "right_input_hz": 180.0,
+      "condition_role": "near_boundary",
+      "fixed_seed_decision": "LEFT",
+      "fixed_seed_margin": -2,
+      "left_fraction": 0.0833333333333333,
+      "right_fraction": 0.6666666666666666,
+      "undecided_fraction": 0.25,
+      "margin_mean": 4.25,
+      "margin_std": 4.866980583482946,
+      "margin_min": -2,
+      "margin_max": 12,
+      "stability_label": "stochastic_left_right"
+    },
+    {
+      "left_input_hz": 225.5,
+      "right_input_hz": 183.0,
+      "condition_role": "near_boundary",
+      "fixed_seed_decision": "RIGHT",
+      "fixed_seed_margin": 2,
+      "left_fraction": 0.0833333333333333,
+      "right_fraction": 0.6666666666666666,
+      "undecided_fraction": 0.25,
+      "margin_mean": 5.0,
+      "margin_std": 4.636809247747852,
+      "margin_min": -2,
+      "margin_max": 13,
+      "stability_label": "stochastic_left_right"
+    },
+    {
+      "left_input_hz": 229.5,
+      "right_input_hz": 183.0,
+      "condition_role": "near_boundary",
+      "fixed_seed_decision": "LEFT",
+      "fixed_seed_margin": -2,
+      "left_fraction": 0.0833333333333333,
+      "right_fraction": 0.75,
+      "undecided_fraction": 0.1666666666666666,
+      "margin_mean": 4.666666666666667,
+      "margin_std": 4.249182927993987,
+      "margin_min": -2,
+      "margin_max": 12,
+      "stability_label": "stochastic_left_right"
+    },
+    {
+      "left_input_hz": 229.5,
+      "right_input_hz": 184.0,
+      "condition_role": "near_boundary",
+      "fixed_seed_decision": "RIGHT",
+      "fixed_seed_margin": 2,
+      "left_fraction": 0.0833333333333333,
+      "right_fraction": 0.8333333333333334,
+      "undecided_fraction": 0.0833333333333333,
+      "margin_mean": 3.9166666666666665,
+      "margin_std": 3.817903729651769,
+      "margin_min": -2,
+      "margin_max": 12,
+      "stability_label": "stochastic_left_right"
+    }
+  ],
+  "seed_stability_condition_count": 23,
+  "files": {
+    "boundary_scan_csv": "experiments/results/exp3b/boundary_scan.csv",
+    "seed_stability_csv": "experiments/results/exp3b/seed_stability.csv",
+    "decision_map_png": "experiments/results/exp3b/decision_map.png",
+    "decision_margin_heatmap_png": "experiments/results/exp3b/decision_margin_heatmap.png",
+    "near_boundary_zoom_png": "experiments/results/exp3b/near_boundary_zoom.png"
+  },
+  "script_sha256": "6a31f600741aae7a280e7aa0abe6745dd816280996430b0c3aaaaac9520e0b9b"
+}

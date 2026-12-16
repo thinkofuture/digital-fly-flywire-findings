@@ -1,0 +1,7 @@
+{
+  "success": true,
+  "uniform_draws_after_snapshot": 30000,
+  "normal_draws_after_snapshot": 30000,
+  "checkpoint_serialized_roundtrip": true,
+  "exact_equality": true
+}

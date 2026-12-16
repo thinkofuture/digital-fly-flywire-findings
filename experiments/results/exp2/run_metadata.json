@@ -1,0 +1,48 @@
+{
+  "backend": "Brian2 Cython runtime CPU",
+  "python": "3.10.21 | packaged by conda-forge | (main, Aug 21 2026, 22:37:53) [Clang 19.1.7 ]",
+  "brian2": "2.8.0.4",
+  "architecture": "arm64",
+  "seed": 783,
+  "dt_ms": 0.1,
+  "burn_ms": 100,
+  "follow_ms": 500,
+  "selection": "30 non-input, non-refractory neurons active during burn-in, threshold margin >=1 mV; 10 evenly rank-spaced selections per activity tercile",
+  "deltas_mV": [
+    -1.0,
+    1.0,
+    -0.1,
+    0.1,
+    -0.01,
+    0.01,
+    -0.001,
+    0.001,
+    -0.0001,
+    0.0001
+  ],
+  "model_parameters": {
+    "v_0": "-52. mV",
+    "v_rst": "-52. mV",
+    "v_th": "-45. mV",
+    "t_mbr": "20. ms",
+    "tau": "5. ms",
+    "t_rfc": "2.2 ms",
+    "t_dly": "1.8 ms",
+    "w_syn": "275. uV",
+    "r_poi": "200. Hz",
+    "r_poi2": "0. Hz",
+    "f_poi": "250",
+    "eqs": "\ndv/dt = (v_0 - v + g) / t_mbr : volt (unless refractory)\ndg/dt = -g / tau               : volt (unless refractory) \nrfc                           : second\n",
+    "eq_th": "v > v_th",
+    "eq_rst": "v = v_rst; w = 0; g = 0 * mV"
+  },
+  "setup": {
+    "data_load": 0.42771658301353455,
+    "neuron_creation": 0.003885083133354783,
+    "synapse_creation": 0.26900308299809694,
+    "network_creation_total": 0.7029264580924064,
+    "burn_compile_and_run_seconds": 0.5981200418900698
+  },
+  "total_wall_seconds": 437.4023953329306,
+  "peak_rss_bytes": 2844639232
+}

@@ -1,0 +1,28 @@
+{
+  "macOS": "ProductName:\t\tmacOS\nProductVersion:\t\t26.3.1\nProductVersionExtra:\t(a)\nBuildVersion:\t\t25D771280a",
+  "architecture": "arm64",
+  "cpu": "Apple M4",
+  "ram_bytes": 17179869184,
+  "cores": 10,
+  "free_disk_bytes": 2991771648,
+  "python": "3.10.21",
+  "python_executable": "/Users/by/miniforge3/envs/fly-brain-mac/bin/python",
+  "brian2": "2.8.0.4",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.3.19.1)\nTarget: arm64-apple-darwin25.3.0\nThread model: posix\nInstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin",
+  "xcode_path": "/Applications/Xcode.app/Contents/Developer",
+  "commit": "a3db62f9436074e485c0278290c2164ed6150808",
+  "branch": "main",
+  "neurons": 138639,
+  "connectivity_rows": 15091983,
+  "parquet_schema": "Presynaptic_ID: int64\nPostsynaptic_ID: int64\nPresynaptic_Index: int64\nPostsynaptic_Index: int64\nConnectivity: int64\nExcitatory: int64\nExcitatory x Connectivity: int64\n__index_level_0__: int64\n-- schema metadata --\npandas: '{\"index_columns\": [\"__index_level_0__\"], \"column_indexes\": [{\"na' + 1237",
+  "files": {
+    "2025_Completeness_783.csv": {
+      "bytes": 3465987,
+      "sha256": "52b0ac6094cd32c546f8d4c341e094376f48f4e791f8db9b166de5dff8199ea4"
+    },
+    "2025_Connectivity_783.parquet": {
+      "bytes": 100804642,
+      "sha256": "efeb23fb99098e9c390f6869969b2a121a2ee92c833cfc45ecb2c1d8e1af0347"
+    }
+  }
+}

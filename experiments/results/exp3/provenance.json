@@ -1,0 +1,13 @@
+{
+  "project_commit": "a3db62f9436074e485c0278290c2164ed6150808",
+  "sha256": {
+    "experiments/initial_state_sensitivity.py": "c87a83bde4ac2e888b29fe19e39bf47fc4768c6de725458fa9aa71fca49b999a",
+    "code/paper-phil-drosophila/example.ipynb": "1240eb0a452a145d4ef97f535ac755459d0f5213a1d1785fd82527bc60eecadb",
+    "code/run_brian2_cuda.py": "91e7cdaaabbdf43b064e86c80762fcf88d1fc0ac89b4df063e393e55bb88f699",
+    "data/2025_Completeness_783.csv": "52b0ac6094cd32c546f8d4c341e094376f48f4e791f8db9b166de5dff8199ea4",
+    "data/2025_Connectivity_783.parquet": "efeb23fb99098e9c390f6869969b2a121a2ee92c833cfc45ecb2c1d8e1af0347",
+    "experiments/results/exp3/flywire_annotations_v2.1.0.tsv": "30be6c73975a70c56d930e27911f36455d3886e15abf383b78edd2a5d679e0b6"
+  },
+  "annotation_release": "v2.1.0",
+  "connectome_materialization": 783
+}

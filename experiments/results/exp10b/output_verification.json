@@ -1,0 +1,64 @@
+{
+  "passed": true,
+  "checks": {
+    "rng_selfcheck_passed": true,
+    "expected_trajectory_count_match": true,
+    "expected_trial_rows_match": true,
+    "all_state_hashes_bit_exact": true,
+    "all_ref_brain_event_hashes_bit_exact": true,
+    "all_fresh_replays_exact": true,
+    "all_fresh_train_hashes_unique": true,
+    "fresh_trains_npz_verified": true,
+    "undecided_counts_conserved": true,
+    "no_nan_in_core_tables": true,
+    "exp2_rng_selfcheck_untouched": true,
+    "all_required_files_exist": true
+  },
+  "counts": {
+    "expected_trajectories": 121,
+    "verified_trajectories": 121,
+    "k_fresh": 30,
+    "expected_fresh_trials": 3630,
+    "actual_fresh_trials": 3630,
+    "unique_fresh_train_hashes": 3630,
+    "total_left": 1628,
+    "total_right": 1477,
+    "total_undecided": 525
+  },
+  "required_files": {
+    "rng_buffer_selfcheck.json": true,
+    "reconstruction_verification.csv": true,
+    "fresh_replay_trials.csv": true,
+    "fresh_future_input_trains.npz": true,
+    "trajectory_posterior_summary.csv": true,
+    "condition_summary.csv": true,
+    "bayes_bound_summary.json": true,
+    "predictability_ladder_exp10b.csv": true,
+    "run_metadata.json": true
+  },
+  "exp2_rng_selfcheck_audit": {
+    "path": "<REPO_ROOT>/experiments/results/exp2/rng_buffer_selfcheck.json",
+    "pre_run": {
+      "exists": true,
+      "mtime_ns": 1789334078000000000,
+      "mtime": 1789334078.0,
+      "size": 171,
+      "sha256": "33f25e0d5bab6cfa33252cfb1fa99917ad3a2b35e7ee94a93a31c779538b3aa9"
+    },
+    "post_run": {
+      "exists": true,
+      "mtime_ns": 1789334078000000000,
+      "mtime": 1789334078.0,
+      "size": 171,
+      "sha256": "33f25e0d5bab6cfa33252cfb1fa99917ad3a2b35e7ee94a93a31c779538b3aa9"
+    },
+    "untouched": true
+  },
+  "invariants": {
+    "connectome_unchanged": true,
+    "lif_equations_unchanged": true,
+    "dna02_decision_rule_unchanged": true,
+    "cross_trajectory_future_input_sharing": false,
+    "poisson_active_exclusivity_asserted": true
+  }
+}

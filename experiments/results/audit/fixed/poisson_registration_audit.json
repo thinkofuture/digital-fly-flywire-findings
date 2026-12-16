@@ -1,0 +1,142 @@
+{
+  "audit": "poisson_input_duplicate_registration",
+  "status": "CLEAN",
+  "simulation_rerun": false,
+  "rerun_reason": "No Exp3B-Exp7 historical run passed duplicate P9 rate pairs to its initializer.",
+  "initializer_audit": [
+    {
+      "experiment": "Exp3B",
+      "status": "NOT AFFECTED",
+      "initializer": "decision_boundary_scan.BoundaryExperiment._cached_p9_input",
+      "input_spec_count": 541,
+      "unique_rate_pair_count": 541,
+      "duplicate_rate_pair_count": 0,
+      "seed_structure": "fixed seed 783 for scan; seed-stability reuses cached input objects",
+      "historical_result": "valid"
+    },
+    {
+      "experiment": "Exp3C",
+      "status": "NOT AFFECTED",
+      "initializer": "decision_flip_boundary_test.BoundaryPerturbationExperiment.initialize_conditions",
+      "input_spec_count": 5,
+      "unique_rate_pair_count": 5,
+      "duplicate_rate_pair_count": 0,
+      "seed_structure": "one selected baseline seed per rate pair; seed-only controls call prepare_condition only",
+      "historical_result": "valid"
+    },
+    {
+      "experiment": "Exp4",
+      "status": "NOT AFFECTED",
+      "initializer": "decision_causal_map.CausalExperiment inherited initialize_conditions",
+      "input_spec_count": 5,
+      "unique_rate_pair_count": 5,
+      "duplicate_rate_pair_count": 0,
+      "seed_structure": "same five unique Exp3C rate specs",
+      "historical_result": "valid"
+    },
+    {
+      "experiment": "Exp5",
+      "status": "NOT AFFECTED",
+      "initializer": "minimal_spike_perturbation.SpikePerturbationExperiment inherited initialize_conditions",
+      "input_spec_count": 5,
+      "unique_rate_pair_count": 5,
+      "duplicate_rate_pair_count": 0,
+      "seed_structure": "same five unique Exp3C rate specs; multi-stage trials reuse snapshots",
+      "historical_result": "valid"
+    },
+    {
+      "experiment": "Exp6",
+      "status": "NOT AFFECTED",
+      "initializer": "spike_flip_robustness -> SpikePerturbationExperiment.initialize_conditions",
+      "input_spec_count": 6,
+      "unique_rate_pair_count": 6,
+      "duplicate_rate_pair_count": 0,
+      "seed_structure": "many seeds are used in contexts, but initializer receives one spec per near/stable rate pair",
+      "historical_result": "valid"
+    },
+    {
+      "experiment": "Exp7",
+      "status": "NOT AFFECTED",
+      "initializer": "context_sensitivity_analysis -> SpikePerturbationExperiment.initialize_conditions",
+      "input_spec_count": 4,
+      "unique_rate_pair_count": 4,
+      "duplicate_rate_pair_count": 0,
+      "seed_structure": "18 context specs are reduced to four all_specs entries by condition/rate key before initialization",
+      "historical_result": "valid"
+    },
+    {
+      "experiment": "Exp8",
+      "status": "CORRECTED",
+      "initializer": "matched_context_sensitivity -> initialize_conditions(unique_rate_specs(...))",
+      "input_spec_count_before_fix": 14,
+      "fixed_initializer_spec_count": 4,
+      "duplicate_rate_pair_count_before_fix": 10,
+      "historical_result": "fixed"
+    }
+  ],
+  "historical_core_results": {
+    "Exp3B": {
+      "boundary_rows": 541,
+      "choice_counts": {
+        "LEFT": 67,
+        "RIGHT": 335,
+        "UNDECIDED": 139
+      },
+      "d_na02_left_spikes_sum": 5586,
+      "d_na02_right_spikes_sum": 9067
+    },
+    "Exp3C": {
+      "trial_count": 1320,
+      "choice_flip_count": 0,
+      "choice_flip_rate": 0.0,
+      "baseline_d_na02_left_spikes_sum": 13464,
+      "baseline_d_na02_right_spikes_sum": 19536
+    },
+    "Exp4": {
+      "causal_trial_count": 1130,
+      "choice_flip_count": 26,
+      "choice_flip_rate": 0.023008849557522124,
+      "decision_sensitive_count": 88,
+      "micro_trial_count": 400,
+      "micro_choice_flip_count": 0
+    },
+    "Exp5": {
+      "trial_count": 520,
+      "choice_flip_count": 17,
+      "choice_flip_rate": 0.032692307692307694,
+      "baseline_d_na02_left_spikes_sum": 5340,
+      "baseline_d_na02_right_spikes_sum": 7539
+    },
+    "Exp6": {
+      "trial_count": 744,
+      "applied_trial_count": 366,
+      "choice_flip_count": 25,
+      "choice_flip_rate_over_all_rows": 0.033602150537634407,
+      "same_direction_flip_count": 23,
+      "reverse_direction_flip_count": 2
+    },
+    "Exp7": {
+      "feature_row_count": 43,
+      "model_row_count": 36,
+      "choice_flip_any_count": 5,
+      "no_flip_count": 31,
+      "best_simple_model": "small_decision_tree",
+      "best_simple_model_roc_auc": 0.6774193548387096
+    }
+  },
+  "comparison": {
+    "fixed_simulation_outputs": "not generated because no Exp3B-Exp7 path was affected",
+    "choice_changes": 0,
+    "d_na02_count_changes": 0,
+    "flip_rate_changes": 0,
+    "core_statistic_changes": 0,
+    "comparison_basis": "static initializer audit plus exact historical spec/data structure audit; no model simulation was started"
+  },
+  "exp8_verification": {
+    "condition_spec_count": 14,
+    "fixed_initializer_spec_count": 4,
+    "fixed_unique_rate_pair_count": 4,
+    "duplicate_registration": false,
+    "source_function": "experiments/matched_context_sensitivity.py::unique_rate_specs"
+  }
+}

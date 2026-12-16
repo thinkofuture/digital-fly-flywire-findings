@@ -1,0 +1,38 @@
+{
+  "success": true,
+  "completed_at": "2026-09-13T03:18:25.846528+00:00",
+  "validated_files": [
+    "environment_and_data.json",
+    "brian2_smoke.json",
+    "smoke_test_summary.json",
+    "A1.parquet",
+    "A2.parquet",
+    "B.parquet",
+    "experiment_comparison.json",
+    "per_neuron_comparison.csv",
+    "divergence_over_time.csv",
+    "activity_comparison.png",
+    "divergence.png",
+    "seed_audit.json",
+    "A1_summary.json",
+    "A2_summary.json",
+    "B_summary.json"
+  ],
+  "sha256": {
+    "environment_and_data.json": "e2b02e8e9d78dc9b32eadb26ffc4a3772a54249b85fee5757d88deb794a6d008",
+    "brian2_smoke.json": "bfb3a9e6c806083322139d1e6e344330bf7238ebce19e7da31e2fb7e12c444cc",
+    "smoke_test_summary.json": "f829177a6fe351f24625c67c1a879d17d35272b6927c823aa5cc0779b713aaa0",
+    "A1.parquet": "fa62b96c16b9ab56a1992ffea7c66d0b385cc413165c9df6f092fa0376143ab6",
+    "A2.parquet": "801c593a8d40494c368a69dea2f7d5cbd568b25426e98446930c445526a97ec9",
+    "B.parquet": "7b4b3e8e50226e56be668452007127097a2f4f5d42f975309ca713bcefb0a356",
+    "experiment_comparison.json": "4e8c7de087978a72a4ad443e19152fdb822e3338a4a479dcedd4b40b468580d7",
+    "per_neuron_comparison.csv": "6b3dcdba490d0597af922857a14ebfc01e3d11cf70d7c7833ebbe4931bfd3217",
+    "divergence_over_time.csv": "ca7c2605da409d38096bd2c297d46beeaa0a8a059e0e303817745cd01e8b244e",
+    "activity_comparison.png": "9eac6c66205ad38db55643844778e3da28ae5e3b2d7334e94503709aad3dff09",
+    "divergence.png": "388567ee673ec92ce33a4e99823236cf1d632b1f9e3870ea307c476e6712c93d",
+    "seed_audit.json": "8d46f5e063eaf9a2e2dfcd6aac910f2fdac3f39d7f5f9c0ca5edfdfd39232e43",
+    "A1_summary.json": "2e004eebdb03cb3279b587a61634229ce5425ea22e71325fae88f515783aed71",
+    "A2_summary.json": "aac1c912eea3d12695858622edb06f6ed9070a9a69d68daa532c4836811f0947",
+    "B_summary.json": "76d56cc9440f591081e1b71c57e6be6a8a3c30c77c9975aac11719d2e2d47fcf"
+  }
+}

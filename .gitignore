@@ -1,0 +1,43 @@
+# Python / macOS / Matplotlib caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.DS_Store
+.mplconfig/
+
+# Brian2 standalone build outputs
+code/output*/
+experiments/build_*/
+
+# Large binary snapshots, raw spike dumps, and local checkpoints
+**/brain_snapshot.pkl
+**/python_random_snapshot.pkl
+**/baseline_population_samples.npz
+experiments/results/exp2/spikes/
+experiments/results/exp3/spikes/
+experiments/results/exp3/pilots/*/spikes/
+experiments/results/exp3/flywire_annotations_v2.1.0.tsv
+experiments/results/exp10b/checkpoints/
+experiments/results/per_neuron_comparison.csv
+experiments/logs/
+
+# Large Parquet files (keep only tiny Exp 1 A1/A2/B parquets for audit)
+*.parquet
+!experiments/results/A1.parquet
+!experiments/results/A2.parquet
+!experiments/results/B.parquet
+
+# External FlyWire connectome & official annotation TSVs (fetched via SHA256 manifests)
+data/2025_Connectivity_783.parquet
+data/2025_Completeness_783.csv
+data/annotations/v2.1.0/*.tsv
+data/annotations/v3.1.0/*.tsv
+data/archive/
+data/weight_coo.pkl
+data/weight_csr.pkl
+data/ground-truth-comparison.json
+data/results/*
+!data/results/nature_2026_07/
+data/results/nature_2026_07/analysis*
+data/results/nature_2026_07/logs*
+data/results/nature_2026_07/archive*

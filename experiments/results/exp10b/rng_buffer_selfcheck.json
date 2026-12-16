@@ -1,0 +1,9 @@
+{
+  "success": true,
+  "brian2_version": "2.8.0.4",
+  "uniform_draws_after_snapshot": 30000,
+  "normal_draws_after_snapshot": 30000,
+  "checkpoint_serialized_roundtrip": true,
+  "exact_equality": true,
+  "output_path": "<REPO_ROOT>/experiments/results/exp10b/rng_buffer_selfcheck.json"
+}

@@ -1,0 +1,66 @@
+{
+  "total_spikes": 17058,
+  "active_neurons": 408,
+  "first_spike_ms": 0.1,
+  "last_spike_ms": 999.8000000000001,
+  "top_10": [
+    {
+      "neuron_index": 29281,
+      "flywire_id": "720575940617000768",
+      "spikes": 222
+    },
+    {
+      "neuron_index": 122795,
+      "flywire_id": "720575940637568838",
+      "spikes": 219
+    },
+    {
+      "neuron_index": 100605,
+      "flywire_id": "720575940630797113",
+      "spikes": 214
+    },
+    {
+      "neuron_index": 32863,
+      "flywire_id": "720575940617937543",
+      "spikes": 204
+    },
+    {
+      "neuron_index": 92298,
+      "flywire_id": "720575940629176663",
+      "spikes": 201
+    },
+    {
+      "neuron_index": 126752,
+      "flywire_id": "720575940639259967",
+      "spikes": 201
+    },
+    {
+      "neuron_index": 111357,
+      "flywire_id": "720575940633143833",
+      "spikes": 197
+    },
+    {
+      "neuron_index": 90589,
+      "flywire_id": "720575940628853239",
+      "spikes": 197
+    },
+    {
+      "neuron_index": 14842,
+      "flywire_id": "720575940612670570",
+      "spikes": 197
+    },
+    {
+      "neuron_index": 108426,
+      "flywire_id": "720575940632425919",
+      "spikes": 197
+    }
+  ],
+  "duration_s": 1.0,
+  "parquet": "data/results/mac_extension/round_01/brian2cpp_t1.0s_n1.parquet",
+  "timing": {
+    "setup_time": 1.022,
+    "build_time": 6.904,
+    "sim_time": 2.14,
+    "total_time": 10.363
+  }
+}
